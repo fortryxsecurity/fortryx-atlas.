@@ -1,0 +1,5448 @@
+{
+ "note": "Historical incidents before the live tracking window. Static; the live file is incidents.json.",
+ "incidents": [
+  {
+   "id": "stuxnet-2010",
+   "title": "Stuxnet sabotages Iran's uranium enrichment centrifuges",
+   "org": "Natanz enrichment facility",
+   "type": "attack",
+   "gov": true,
+   "sector": "Nuclear",
+   "ci": "Nuclear",
+   "place": "Natanz, Iran",
+   "lat": 33.724,
+   "lon": 51.727,
+   "start": "2010-06-17",
+   "last": "2010-06-17",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A worm built to target Siemens industrial controllers damaged centrifuges at Iran's Natanz facility. It's widely believed to have been a joint US-Israeli operation.",
+   "impact": "Considered the first major cyberweapon to physically damage industrial equipment.",
+   "timeline": [
+    {
+     "d": "2010-06-17",
+     "t": "Worm first uncovered by Belarusian antivirus firm VirusBlokAda."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Stuxnet",
+     "u": "https://en.wikipedia.org/wiki/Stuxnet"
+    }
+   ],
+   "region": "Middle East",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "US and Israel (widely reported, never acknowledged)",
+   "actor_conf": "suspected",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "IR"
+   ]
+  },
+  {
+   "id": "shamoon-aramco-2012",
+   "title": "Shamoon wiper cripples Saudi Aramco",
+   "org": "Saudi Aramco",
+   "type": "attack",
+   "gov": false,
+   "sector": "Oil & gas",
+   "ci": "Energy",
+   "place": "Dhahran, Saudi Arabia",
+   "lat": 26.288,
+   "lon": 50.114,
+   "start": "2012-08-15",
+   "last": "2012-08-15",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Wiper malware destroyed data on roughly 30,000 to 35,000 Aramco workstations. A group calling itself the Cutting Sword of Justice claimed it; it's tied to Iranian attackers.",
+   "impact": "Business operations hit for months; oil production networks were not directly affected, Aramco said.",
+   "timeline": [
+    {
+     "d": "2012-08-15",
+     "t": "Shamoon starts erasing Aramco computers."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Shamoon",
+     "u": "https://en.wikipedia.org/wiki/Shamoon"
+    },
+    {
+     "n": "Wikipedia: Saudi Aramco",
+     "u": "https://en.wikipedia.org/wiki/Saudi_Aramco"
+    }
+   ],
+   "region": "Middle East",
+   "affected": 35000,
+   "affected_unit": "devices",
+   "affected_q": "max",
+   "actor": "Iran-linked ('Cutting Sword of Justice' claim)",
+   "actor_conf": "assessed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "SA"
+   ]
+  },
+  {
+   "id": "yahoo-2013",
+   "title": "Yahoo breach exposes all 3 billion accounts",
+   "org": "Yahoo",
+   "type": "breach",
+   "gov": false,
+   "sector": "Internet services",
+   "ci": null,
+   "place": "Sunnyvale, California, US",
+   "lat": 37.369,
+   "lon": -122.036,
+   "start": "2013-08-01",
+   "last": "2017-10-03",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers took data tied to every Yahoo account, about 3 billion. Yahoo first disclosed it in 2016 as over 1 billion accounts and raised the count to all accounts the following year.",
+   "impact": "Largest known data breach by account count.",
+   "timeline": [
+    {
+     "d": "2013-08-01",
+     "t": "Breach occurs.",
+     "approx": true
+    },
+    {
+     "d": "2016-12-14",
+     "t": "Yahoo discloses a breach affecting more than 1 billion accounts.",
+     "approx": true
+    },
+    {
+     "d": "2017-10-03",
+     "t": "Count revised to all 3 billion accounts.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: List of security hacking incidents",
+     "u": "https://en.wikipedia.org/wiki/List_of_security_hacking_incidents"
+    },
+    {
+     "n": "Wikipedia: List of data breaches",
+     "u": "https://en.wikipedia.org/wiki/List_of_data_breaches"
+    }
+   ],
+   "region": "North America",
+   "affected": 3000000000,
+   "affected_unit": "accounts",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "opm-2015",
+   "title": "US personnel office breach exposes 22 million clearance records",
+   "org": "Office of Personnel Management",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Washington, DC, US",
+   "lat": 38.895,
+   "lon": -77.04,
+   "start": "2015-06-04",
+   "last": "2015-06-04",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Hackers working for China's Ministry of State Security took about 22.1 million records, including detailed security clearance forms and 5.6 million fingerprints.",
+   "impact": "One of the largest breaches of US government data.",
+   "timeline": [
+    {
+     "d": "2015-06-04",
+     "t": "OPM announces the breach.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2015 OPM data breach",
+     "u": "https://en.wikipedia.org/wiki/2015_Office_of_Personnel_Management_data_breach"
+    }
+   ],
+   "region": "North America",
+   "affected": 22100000,
+   "affected_unit": "records",
+   "affected_q": "approx",
+   "actor": "China's Ministry of State Security",
+   "actor_conf": "assessed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "ukraine-grid-2015",
+   "title": "First cyberattack to black out a power grid",
+   "org": "Three Ukrainian power distributors",
+   "type": "attack",
+   "gov": false,
+   "sector": "Electricity",
+   "ci": "Energy",
+   "place": "Ivano-Frankivsk, Ukraine",
+   "lat": 48.922,
+   "lon": 24.711,
+   "start": "2015-12-23",
+   "last": "2015-12-23",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers using BlackEnergy malware remotely cut power at three distribution companies. It's attributed to Russia's Sandworm group.",
+   "impact": "About 230,000 people lost power for 1 to 6 hours.",
+   "timeline": [
+    {
+     "d": "2015-12-23",
+     "t": "Substations switched off remotely."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2015 Ukraine power grid hack",
+     "u": "https://en.wikipedia.org/wiki/2015_Ukraine_power_grid_hack"
+    }
+   ],
+   "region": "Europe",
+   "affected": 230000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": "Russia's Sandworm",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 6,
+   "duration_q": "max",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "kyiv-grid-2016",
+   "title": "Industroyer malware cuts power in Kyiv",
+   "org": "Ukrenergo",
+   "type": "attack",
+   "gov": true,
+   "sector": "Electricity transmission",
+   "ci": "Energy",
+   "place": "Kyiv, Ukraine",
+   "lat": 50.45,
+   "lon": 30.523,
+   "start": "2016-12-17",
+   "last": "2016-12-17",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The first malware built specifically to attack electrical grids hit the Pivnichna substation outside Kyiv.",
+   "impact": "Cut about a fifth of the city's power consumption for just over an hour.",
+   "timeline": [
+    {
+     "d": "2016-12-17",
+     "t": "Attack just before midnight; power restored in about an hour."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2016 Kyiv cyberattack",
+     "u": "https://en.wikipedia.org/wiki/2016_Kyiv_cyberattack"
+    },
+    {
+     "n": "Wikipedia: Industroyer",
+     "u": "https://en.wikipedia.org/wiki/Industroyer"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Russia's Sandworm",
+   "actor_conf": "assessed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 1.25,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "wannacry-2017",
+   "title": "WannaCry ransomware worm hits 150 countries and the NHS",
+   "org": "NHS and organizations worldwide",
+   "type": "attack",
+   "gov": true,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "place": "London, UK (global)",
+   "lat": 51.507,
+   "lon": -0.128,
+   "start": "2017-05-12",
+   "last": "2017-05-12",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A self-spreading ransomware worm using the leaked EternalBlue exploit hit unpatched Windows machines in more than 150 countries.",
+   "impact": "At least 81 of 236 NHS trusts in England affected; some ambulances diverted. Damage estimated above $8 billion worldwide.",
+   "timeline": [
+    {
+     "d": "2017-05-12",
+     "t": "Worm spreads globally in a day."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: WannaCry",
+     "u": "https://en.wikipedia.org/wiki/WannaCry_ransomware"
+    },
+    {
+     "n": "Wikipedia: EternalBlue",
+     "u": "https://en.wikipedia.org/wiki/EternalBlue"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "North Korea (US and UK governments)",
+   "actor_conf": "official",
+   "vector": "vulnerability",
+   "vector_detail": "EternalBlue / MS17-010 in Windows SMB",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": 8000000000,
+   "cost_note": "Estimated worldwide damage, at least",
+   "legal": null,
+   "topics": [
+    "massexploit",
+    "ransomware"
+   ],
+   "cves": [
+    "CVE-2017-0144"
+   ],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "notpetya-2017",
+   "title": "NotPetya wiper spreads from Ukraine to global firms",
+   "org": "Ukrainian institutions, Maersk and others",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Kyiv, Ukraine",
+   "lat": 50.45,
+   "lon": 30.523,
+   "start": "2017-06-27",
+   "last": "2017-06-30",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Malware disguised as ransomware but built to destroy data spread through a hijacked update to Ukrainian accounting software M.E.Doc.",
+   "impact": "Banks, ministries and power firms in Ukraine hit; 17 Maersk terminals including Rotterdam and New York stopped handling cargo.",
+   "timeline": [
+    {
+     "d": "2017-06-27",
+     "t": "Attack begins."
+    },
+    {
+     "d": "2017-06-30",
+     "t": "Experts conclude it was designed for damage, not ransom."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2017 Ukraine ransomware attacks",
+     "u": "https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks"
+    },
+    {
+     "n": "The Loadstar",
+     "u": "https://theloadstar.com/?p=325030"
+    }
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     55.69,
+     12.6,
+     "Copenhagen: Maersk"
+    ],
+    [
+     51.95,
+     4.14,
+     "Rotterdam terminal"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Russia's GRU (US and UK governments)",
+   "actor_conf": "official",
+   "vector": "supply-chain",
+   "vector_detail": "Hijacked update to M.E.Doc accounting software",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "UA",
+    "DK",
+    "NL"
+   ]
+  },
+  {
+   "id": "equifax-2017",
+   "title": "Equifax breach exposes 143 million people",
+   "org": "Equifax",
+   "type": "breach",
+   "gov": false,
+   "sector": "Credit reporting",
+   "ci": "Financial services",
+   "place": "Atlanta, Georgia, US",
+   "lat": 33.749,
+   "lon": -84.388,
+   "start": "2017-05-13",
+   "last": "2017-09-07",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers spent months inside Equifax and took names, birth dates, Social Security numbers and other details.",
+   "impact": "About 143 million people affected at the initial count.",
+   "timeline": [
+    {
+     "d": "2017-05-13",
+     "t": "Intrusion begins (May-July).",
+     "approx": true
+    },
+    {
+     "d": "2017-09-07",
+     "t": "Breach disclosed.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: List of data breaches",
+     "u": "https://en.wikipedia.org/wiki/List_of_data_breaches"
+    },
+    {
+     "n": "Wikipedia: List of security hacking incidents",
+     "u": "https://en.wikipedia.org/wiki/List_of_security_hacking_incidents"
+    }
+   ],
+   "region": "North America",
+   "affected": 143000000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Unpatched Apache Struts web framework",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [
+    "CVE-2017-5638"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "triton-2017",
+   "title": "TRITON malware targets plant safety systems",
+   "org": "Saudi petrochemical facility",
+   "type": "attack",
+   "gov": false,
+   "sector": "Petrochemical",
+   "ci": "Chemical",
+   "place": "Saudi Arabia",
+   "lat": 27.0,
+   "lon": 49.66,
+   "start": "2017-06-01",
+   "last": "2017-06-01",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Malware designed to reprogram Triconex safety instrumented systems, which protect people from explosions and leaks, was found at a Saudi plant.",
+   "impact": "First known malware aimed at industrial safety systems.",
+   "timeline": [
+    {
+     "d": "2017-06-01",
+     "t": "TRITON (TRISIS) discovered.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: List of security hacking incidents",
+     "u": "https://en.wikipedia.org/wiki/List_of_security_hacking_incidents"
+    }
+   ],
+   "region": "Middle East",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "SA"
+   ]
+  },
+  {
+   "id": "solarwinds-2020",
+   "title": "SolarWinds supply-chain hack breaches US agencies",
+   "org": "US federal agencies and thousands of organizations",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government / IT",
+   "ci": "Government",
+   "place": "Washington, DC, US",
+   "lat": 38.9,
+   "lon": -77.03,
+   "start": "2020-12-13",
+   "last": "2020-12-13",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers linked to Russia's SVR slipped a trojan into SolarWinds Orion updates, gaining access to Treasury, Commerce and many other networks.",
+   "impact": "Thousands of organizations received the tainted update.",
+   "timeline": [
+    {
+     "d": "2020-12-08",
+     "t": "FireEye discloses theft of its tools."
+    },
+    {
+     "d": "2020-12-13",
+     "t": "Agency breaches through SolarWinds reported; CISA emergency directive."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2020 US federal government data breach",
+     "u": "https://en.wikipedia.org/wiki/2020_United_States_federal_government_data_breach"
+    }
+   ],
+   "region": "North America",
+   "extra": [
+    [
+     30.27,
+     -97.74,
+     "Austin, TX: SolarWinds"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Russia's SVR",
+   "actor_conf": "official",
+   "vector": "supply-chain",
+   "vector_detail": "Trojanized SolarWinds Orion updates",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "oldsmar-2021",
+   "title": "Intruder tampers with Florida town's water treatment",
+   "org": "City of Oldsmar water plant",
+   "type": "attack",
+   "gov": true,
+   "sector": "Water",
+   "ci": "Water",
+   "place": "Oldsmar, Florida, US",
+   "lat": 28.034,
+   "lon": -82.665,
+   "start": "2021-02-05",
+   "last": "2021-02-05",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Someone accessed the plant's control system and raised the sodium hydroxide setting from 100 to 11,100 parts per million.",
+   "impact": "An operator reversed the change before any harm.",
+   "timeline": [
+    {
+     "d": "2021-02-05",
+     "t": "SCADA system accessed and setting changed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Blended threat",
+     "u": "https://en.wikipedia.org/wiki/Blended_threat"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "colonial-2021",
+   "title": "Ransomware shuts the Colonial Pipeline",
+   "org": "Colonial Pipeline Co.",
+   "type": "attack",
+   "gov": false,
+   "sector": "Fuel pipeline",
+   "ci": "Energy",
+   "place": "Alpharetta, Georgia, US",
+   "lat": 34.075,
+   "lon": -84.294,
+   "start": "2021-05-07",
+   "last": "2021-05-13",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "DarkSide ransomware led the company to shut the pipeline that carries about 45% of East Coast fuel, for the first time ever.",
+   "impact": "Five-day shutdown, fuel shortages and panic buying; about 12,000 gas stations directly affected. About $4.4 million in bitcoin paid; the FBI later recovered roughly half.",
+   "timeline": [
+    {
+     "d": "2021-05-07",
+     "t": "Attack; pipeline shut down."
+    },
+    {
+     "d": "2021-05-13",
+     "t": "Operations restored."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Colonial Pipeline",
+     "u": "https://en.wikipedia.org/wiki/Colonial_Pipeline"
+    },
+    {
+     "n": "Wikipedia: DarkSide",
+     "u": "https://en.wikipedia.org/wiki/DarkSide_(hacker_group)"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "DarkSide",
+   "actor_conf": "official",
+   "vector": "credentials",
+   "vector_detail": "Compromised password for an old VPN account (company testimony to Congress)",
+   "restored": "2021-05-12",
+   "duration_h": 120,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": 4400000,
+   "ransom_note": "About 75 bitcoin; the FBI later recovered roughly half",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "hse-ireland-2021",
+   "title": "Conti ransomware shuts Ireland's health service IT",
+   "org": "Health Service Executive",
+   "type": "attack",
+   "gov": true,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "place": "Dublin, Ireland",
+   "lat": 53.35,
+   "lon": -6.26,
+   "start": "2021-05-14",
+   "last": "2021-05-14",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers who got in through a phishing email in March deployed Conti ransomware, and the HSE shut down all of its IT systems nationwide.",
+   "impact": "Hospital disruption, cancelled appointments, and patient and staff data stolen.",
+   "timeline": [
+    {
+     "d": "2021-03-18",
+     "t": "Malicious email opened."
+    },
+    {
+     "d": "2021-05-14",
+     "t": "Ransomware deployed; national IT shutdown."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: HSE ransomware attack",
+     "u": "https://en.wikipedia.org/wiki/Health_Service_Executive_ransomware_attack"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Conti",
+   "actor_conf": "official",
+   "vector": "phishing",
+   "vector_detail": "Phishing email opened in March 2021",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "IE"
+   ]
+  },
+  {
+   "id": "jbs-2021",
+   "title": "Ransomware halts JBS meat plants",
+   "org": "JBS USA",
+   "type": "attack",
+   "gov": false,
+   "sector": "Food processing",
+   "ci": "Food & agriculture",
+   "place": "Greeley, Colorado, US",
+   "lat": 40.423,
+   "lon": -104.709,
+   "start": "2021-05-30",
+   "last": "2021-06-02",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An attack on the world's largest meat processor temporarily stopped all of its US beef plants.",
+   "impact": "Plants in the US, Canada and Australia shut for at least a day. JBS later said it paid about $11 million.",
+   "timeline": [
+    {
+     "d": "2021-05-30",
+     "t": "JBS USA discovers the attack; plants in the US, Canada and Australia shut."
+    },
+    {
+     "d": "2021-06-02",
+     "t": "FBI attributes it to REvil; most plants back the next day."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: JBS S.A. ransomware attack",
+     "u": "https://en.wikipedia.org/wiki/JBS_S.A._ransomware_attack"
+    },
+    {
+     "n": "NBC News",
+     "u": "https://www.nbcnews.com/tech/security/meat-supplier-jbs-paid-ransomware-hackers-11-million-n1270271"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "REvil",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": 11000000,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "kaseya-2021",
+   "title": "REvil hits hundreds of businesses through Kaseya VSA",
+   "org": "Kaseya and its MSP customers",
+   "type": "attack",
+   "gov": false,
+   "sector": "IT management software",
+   "ci": "IT",
+   "place": "Miami, Florida, US",
+   "lat": 25.77,
+   "lon": -80.19,
+   "start": "2021-07-02",
+   "last": "2021-07-02",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers abused Kaseya's remote management tool to push ransomware through managed service providers to their customers.",
+   "impact": "Fewer than 60 Kaseya customers were hit directly, and fewer than 1,500 businesses downstream, by Kaseya's count.",
+   "timeline": [
+    {
+     "d": "2021-07-02",
+     "t": "Ransomware pushed through VSA."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Kaseya VSA ransomware attack",
+     "u": "https://en.wikipedia.org/wiki/Kaseya_VSA_ransomware_attack"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/kaseya-more-than-1500-downstream-businesses-impacted-by-ransomware-attack"
+    }
+   ],
+   "region": "North America",
+   "affected": 1500,
+   "affected_unit": "organizations",
+   "affected_q": "max",
+   "actor": "REvil",
+   "actor_conf": "official",
+   "vector": "supply-chain",
+   "vector_detail": "Kaseya VSA remote management tool",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit",
+    "ransomware"
+   ],
+   "cves": [
+    "CVE-2021-30116"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "transnet-2021",
+   "title": "Cyberattack disrupts South Africa's port terminals",
+   "org": "Transnet",
+   "type": "attack",
+   "gov": true,
+   "sector": "Ports & logistics (state-owned)",
+   "ci": "Transportation",
+   "place": "Durban, South Africa",
+   "lat": -29.87,
+   "lon": 31.03,
+   "start": "2021-07-22",
+   "last": "2021-08-01",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A cyberattack on the state-owned ports and freight-rail operator forced container terminals onto manual processes.",
+   "impact": "Force majeure declared at four key container terminals for about a week.",
+   "timeline": [
+    {
+     "d": "2021-07-22",
+     "t": "Attack hits Transnet on Thursday morning; ports switch to manual systems."
+    },
+    {
+     "d": "2021-07-26",
+     "t": "Force majeure declared at Durban, Ngqura, Port Elizabeth and Cape Town container terminals."
+    },
+    {
+     "d": "2021-08-01",
+     "t": "Force majeure lifted after phased restoration of terminal systems."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/articles/2021-07-27/s-africa-port-operator-declares-force-majeure-over-cyber-attack-krln4ku6"
+    },
+    {
+     "n": "Daily Maverick",
+     "u": "https://www.dailymaverick.co.za/article/2021-08-01-transnet-lifts-force-majeure-on-ports-after-operations-normalise-following-cyberattack/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/safricas-port-terminals-still-disrupted-days-after-cyber-attack"
+    }
+   ],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 168,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ZA"
+   ]
+  },
+  {
+   "id": "viasat-2022",
+   "title": "Russian hack knocks out Viasat satellite modems as war begins",
+   "org": "Viasat KA-SAT network",
+   "type": "attack",
+   "gov": false,
+   "sector": "Satellite communications",
+   "ci": "Communications",
+   "place": "Ukraine and Europe",
+   "lat": 50.45,
+   "lon": 30.523,
+   "start": "2022-02-24",
+   "last": "2022-05-10",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "AcidRain wiper malware disabled thousands of KA-SAT modems on the morning Russia invaded Ukraine, including ones used by Ukraine's military.",
+   "impact": "Thousands of European customers offline for a month or more. The EU attributed it to Russia in May 2022.",
+   "timeline": [
+    {
+     "d": "2022-02-24",
+     "t": "Modems wiped between 5 and 9 a.m. local time."
+    },
+    {
+     "d": "2022-05-10",
+     "t": "EU attributes the attack to Russia."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Viasat hack",
+     "u": "https://en.wikipedia.org/wiki/Viasat_hack"
+    },
+    {
+     "n": "Wikipedia: Viasat",
+     "u": "https://en.wikipedia.org/wiki/Viasat_(American_company)"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Russia (EU attribution)",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 720,
+   "duration_q": "min",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "costa-rica-2022",
+   "title": "Conti ransomware cripples Costa Rica's government",
+   "org": "Government of Costa Rica",
+   "type": "attack",
+   "gov": true,
+   "sector": "National government",
+   "ci": "Government",
+   "place": "San José, Costa Rica",
+   "lat": 9.93,
+   "lon": -84.08,
+   "start": "2022-04-17",
+   "last": "2022-05-08",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Conti ransomware hit nearly 30 Costa Rican government institutions, starting with the finance ministry. The new president declared a national emergency.",
+   "impact": "Tax and customs systems paralysed; the Treasury worked manually for weeks.",
+   "timeline": [
+    {
+     "d": "2022-04-17",
+     "t": "Ransomware attacks begin against nearly 30 government institutions, starting with the Finance Ministry."
+    },
+    {
+     "d": "2022-05-08",
+     "t": "New President Rodrigo Chaves declares a national emergency."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2022 Costa Rican ransomware attack",
+     "u": "https://wikipedia.com/wiki/2022_Costa_Rican_ransomware_attack"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/costa-ricas-new-president-declares-state-of-emergency-after-conti-ransomware-attack/"
+    }
+   ],
+   "region": "Latin America & Caribbean",
+   "affected": 30,
+   "affected_unit": "organizations",
+   "affected_q": "approx",
+   "actor": "Conti",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "CR"
+   ]
+  },
+  {
+   "id": "optus-2022",
+   "title": "Optus breach exposes a third of Australia",
+   "org": "Optus",
+   "type": "breach",
+   "gov": false,
+   "sector": "Telecom",
+   "ci": "Communications",
+   "place": "Sydney, Australia",
+   "lat": -33.87,
+   "lon": 151.21,
+   "start": "2022-09-22",
+   "last": "2022-09-22",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Data on up to 10 million current and former customers was taken, including passport and driver's licence numbers. Optus called it a sophisticated attack; the government pointed to a human error that left an API exposed.",
+   "impact": "Up to 10 million people affected.",
+   "timeline": [
+    {
+     "d": "2022-09-22",
+     "t": "Breach disclosed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2022 Optus data breach",
+     "u": "https://en.wikipedia.org/wiki/2022_Optus_data_breach"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": 10000000,
+   "affected_unit": "people",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "misconfiguration",
+   "vector_detail": "Exposed API (per the government)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "AU"
+   ]
+  },
+  {
+   "id": "faa-notam-2023",
+   "title": "FAA NOTAM failure grounds all US domestic departures",
+   "org": "Federal Aviation Administration",
+   "type": "aviation",
+   "gov": true,
+   "sector": "Air traffic control",
+   "ci": "Transportation",
+   "place": "Washington, DC, US",
+   "lat": 38.887,
+   "lon": -77.023,
+   "start": "2023-01-11",
+   "last": "2023-01-11",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The system that issues Notices to Air Missions failed after a file was accidentally deleted, and the FAA paused every domestic departure.",
+   "impact": "Nationwide ground stop from about 7:30 to 9 a.m. ET; delays through the day.",
+   "timeline": [
+    {
+     "d": "2023-01-11",
+     "t": "NOTAM outage and ground stop."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2023 FAA system outage",
+     "u": "https://en.wikipedia.org/wiki/2023_FAA_system_outage"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "A file was accidentally deleted",
+   "restored": "2023-01-11",
+   "duration_h": 1.5,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "volt-typhoon-2023",
+   "title": "Chinese hackers found pre-positioned in US critical infrastructure",
+   "org": "Volt Typhoon targets (US and Guam)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Guam and US",
+   "lat": 13.444,
+   "lon": 144.794,
+   "start": "2023-05-24",
+   "last": "2023-05-24",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Five Eyes governments identified a Chinese state group quietly hiding in networks that run critical infrastructure, positioned for potential disruption rather than data theft.",
+   "impact": "Long-running access across multiple sectors; remediation continued for years.",
+   "timeline": [
+    {
+     "d": "2023-05-24",
+     "t": "Five Eyes and Microsoft publicly identify the campaign.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Cyberwarfare and China",
+     "u": "https://en.wikipedia.org/wiki/Cyberwarfare_and_China"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "China state-sponsored (Five Eyes governments)",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US",
+    "GU"
+   ]
+  },
+  {
+   "id": "moveit-2023",
+   "title": "Cl0p mass-exploits MOVEit file transfer software",
+   "org": "Progress Software and 2,700+ organizations",
+   "type": "breach",
+   "gov": false,
+   "sector": "File transfer software",
+   "ci": "IT",
+   "place": "Burlington, Massachusetts, US",
+   "lat": 42.5,
+   "lon": -71.2,
+   "start": "2023-05-28",
+   "last": "2023-06-06",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The Cl0p gang exploited a zero-day in MOVEit Transfer to steal data from thousands of organizations across government, healthcare and finance.",
+   "impact": "About 93 million people's data exposed.",
+   "timeline": [
+    {
+     "d": "2023-05-28",
+     "t": "Vulnerability reported after unusual activity."
+    },
+    {
+     "d": "2023-06-06",
+     "t": "Cl0p claims responsibility."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2023 MOVEit data breach",
+     "u": "https://en.wikipedia.org/wiki/2023_MOVEit_data_breach"
+    }
+   ],
+   "region": "North America",
+   "affected": 93000000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": "Cl0p",
+   "actor_conf": "claimed",
+   "vector": "vulnerability",
+   "vector_detail": "Zero-day in MOVEit Transfer",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2023-34362"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "nagoya-port-2023",
+   "title": "LockBit ransomware stops Japan's busiest port",
+   "org": "Port of Nagoya",
+   "type": "attack",
+   "gov": true,
+   "sector": "Port",
+   "ci": "Transportation",
+   "place": "Nagoya, Japan",
+   "lat": 35.08,
+   "lon": 136.88,
+   "start": "2023-07-04",
+   "last": "2023-07-06",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Ransomware paralysed the container terminal management system at Japan's biggest port.",
+   "impact": "Container loading and unloading stopped for about two and a half days.",
+   "timeline": [
+    {
+     "d": "2023-07-04",
+     "t": "Terminal system found encrypted at about 6:30 a.m.; container handling halted."
+    },
+    {
+     "d": "2023-07-06",
+     "t": "Container operations fully restart."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Industrial Cyber",
+     "u": "https://industrialcyber.co/news/operations-at-japans-port-of-nagoya-resume-after-probable-lockbit-ransomware-attack/"
+    },
+    {
+     "n": "Lloyd's List",
+     "u": "https://lloydslist.com/LL1145794/Japans-largest-port-Nagoya-gradually-resumes-operation-after-hacker-attack"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "LockBit",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2023-07-06",
+   "duration_h": 60,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "JP"
+   ]
+  },
+  {
+   "id": "british-library-2023",
+   "title": "Rhysida ransomware takes down the British Library",
+   "org": "British Library",
+   "type": "attack",
+   "gov": true,
+   "sector": "Public institution",
+   "ci": "Government",
+   "place": "London, UK",
+   "lat": 51.53,
+   "lon": -0.127,
+   "start": "2023-10-28",
+   "last": "2023-10-31",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "A ransomware attack knocked out the national library's website, catalogue and services for months, and stolen data was published.",
+   "impact": "Months-long outage of core services; Rhysida demanded 20 bitcoin and put stolen data up for sale.",
+   "timeline": [
+    {
+     "d": "2023-10-28",
+     "t": "Ransomware attack identified; website and catalogue go down."
+    },
+    {
+     "d": "2023-10-31",
+     "t": "Library confirms a cyberattack."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: British Library cyberattack",
+     "u": "https://en.wikipedia.org/wiki/British_Library_cyberattack"
+    },
+    {
+     "n": "British Library incident review (PDF)",
+     "u": "https://www.bl.uk/home/british-library-cyber-incident-review-8-march-2024.pdf"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Rhysida",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": "20 bitcoin demanded; not paid",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "dp-world-australia-2023",
+   "title": "Cyber incident shuts DP World's Australian ports",
+   "org": "DP World Australia",
+   "type": "attack",
+   "gov": false,
+   "sector": "Port operator",
+   "ci": "Transportation",
+   "place": "Sydney, Australia",
+   "lat": -33.97,
+   "lon": 151.21,
+   "start": "2023-11-10",
+   "last": "2023-11-13",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The operator that handles nearly 40% of goods moving in and out of Australia suspended terminal operations in Sydney, Melbourne and Brisbane.",
+   "impact": "Port operations restricted for about two to three days; government called it nationally significant.",
+   "timeline": [
+    {
+     "d": "2023-11-10",
+     "t": "Operations suspended Friday evening."
+    },
+    {
+     "d": "2023-11-13",
+     "t": "Systems expected back within days."
+    }
+   ],
+   "sources": [
+    {
+     "n": "CSO Online",
+     "u": "https://www.csoonline.com/article/1246710/major-australian-ports-shut-down-following-cyber-incident.html?mid=1"
+    },
+    {
+     "n": "Maritime Executive",
+     "u": "https://www.maritime-executive.com/article/cybersecurity-incident-prompts-shutdown-of-dp-world-australia-terminals?rand=17996"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "extra": [
+    [
+     -37.84,
+     144.92,
+     "Melbourne"
+    ],
+    [
+     -27.38,
+     153.17,
+     "Brisbane"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2023-11-13",
+   "duration_h": 72,
+   "duration_q": "max",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "AU"
+   ]
+  },
+  {
+   "id": "kyivstar-2023",
+   "title": "Cyberattack knocks out Ukraine's largest mobile operator",
+   "org": "Kyivstar",
+   "type": "attack",
+   "gov": false,
+   "sector": "Telecom",
+   "ci": "Communications",
+   "place": "Kyiv, Ukraine",
+   "lat": 50.45,
+   "lon": 30.523,
+   "start": "2023-12-12",
+   "last": "2023-12-14",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A powerful attack took down Kyivstar's mobile and internet service across Ukraine.",
+   "impact": "About 24 million mobile subscribers lost service for roughly two days; some air-raid alert systems were affected.",
+   "timeline": [
+    {
+     "d": "2023-12-12",
+     "t": "Mobile and internet service knocked out nationwide."
+    },
+    {
+     "d": "2023-12-14",
+     "t": "Most services restored."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/ukraine-kyivstar-hack-high-impact"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/cyberattack-cripples-ukraines-largest-telcom-operator/"
+    },
+    {
+     "n": "Wikipedia: 2023 Kyivstar cyberattack",
+     "u": "https://en.wikipedia.org/wiki/2023_Kyivstar_cyberattack"
+    }
+   ],
+   "region": "Europe",
+   "affected": 24000000,
+   "affected_unit": "customers",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 48,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "id": "texas-water-2024",
+   "title": "Hack makes Muleshoe, Texas water tower overflow",
+   "org": "City of Muleshoe water system",
+   "type": "attack",
+   "gov": true,
+   "sector": "Water",
+   "ci": "Water",
+   "place": "Muleshoe, Texas, US",
+   "lat": 34.226,
+   "lon": -102.723,
+   "start": "2024-01-18",
+   "last": "2024-04-17",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Hackers logged into the remote control system for a water tank in this town of about 5,000 and caused it to overflow. A Russian hacktivist group, CARR, claimed it; Mandiant later tied the persona to Sandworm.",
+   "impact": "Tank overflowed for 30 to 45 minutes; drinking water not affected. Nearby towns were targeted too.",
+   "timeline": [
+    {
+     "d": "2024-01-18",
+     "t": "City alerted to an overflowing tank; hack discovered."
+    },
+    {
+     "d": "2024-04-17",
+     "t": "Mandiant links the claim to a Russian government-tied group."
+    }
+   ],
+   "sources": [
+    {
+     "n": "GovTech",
+     "u": "https://govtech.com/security/overflowing-water-tank-linked-to-russian-cyber-attack"
+    },
+    {
+     "n": "Lubbock Avalanche-Journal (via AOL)",
+     "u": "https://www.aol.com/feds-sanction-russian-hackers-infiltrated-083223077.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/rural-texas-towns-report-cyberattacks-that-caused-one-water-system-to-overflow/amp/"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "CARR persona; Mandiant ties it to Sandworm",
+   "actor_conf": "assessed",
+   "vector": "credentials",
+   "vector_detail": "Remote login to the tank's control system",
+   "restored": null,
+   "duration_h": 0.75,
+   "duration_q": "max",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "change-healthcare-2024",
+   "title": "Change Healthcare ransomware freezes US medical payments",
+   "org": "Change Healthcare (UnitedHealth Group)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Healthcare payments",
+   "ci": "Healthcare",
+   "place": "Nashville, Tennessee, US",
+   "lat": 36.16,
+   "lon": -86.78,
+   "start": "2024-02-21",
+   "last": "2024-02-22",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers spent nine days inside, took about 6 TB of data, then deployed ransomware, halting claims and payment processing across the US.",
+   "impact": "Providers lost up to $100 million a day; many patients paid out of pocket. UnitedHealth confirmed paying a $22 million ransom.",
+   "timeline": [
+    {
+     "d": "2024-02-12",
+     "t": "Attackers first get in."
+    },
+    {
+     "d": "2024-02-21",
+     "t": "Ransomware deployed."
+    },
+    {
+     "d": "2024-02-22",
+     "t": "UnitedHealth files SEC notice."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Change Healthcare",
+     "u": "https://en.wikipedia.org/wiki/Change_Healthcare"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "ALPHV/BlackCat",
+   "actor_conf": "official",
+   "vector": "credentials",
+   "vector_detail": "Stolen login to a remote-access portal without multi-factor authentication (UnitedHealth testimony)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": 22000000,
+   "ransom_note": "UnitedHealth confirmed paying the ransom",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware",
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "ascension-2024",
+   "title": "Ransomware disrupts Ascension hospitals for weeks",
+   "org": "Ascension",
+   "type": "attack",
+   "gov": false,
+   "sector": "Hospital system",
+   "ci": "Healthcare",
+   "place": "St. Louis, Missouri, US",
+   "lat": 38.63,
+   "lon": -90.2,
+   "start": "2024-05-08",
+   "last": "2024-05-08",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An attack blamed on Black Basta cut access to records at one of the biggest US hospital systems.",
+   "impact": "Weeks of disruption to patient care operations.",
+   "timeline": [
+    {
+     "d": "2024-05-08",
+     "t": "Attack becomes public."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Ascension",
+     "u": "https://en.wikipedia.org/wiki/Ascension_(healthcare_system)"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Black Basta (reported)",
+   "actor_conf": "suspected",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "synnovis-2024",
+   "title": "Qilin ransomware hits NHS pathology supplier Synnovis",
+   "org": "Synnovis",
+   "type": "attack",
+   "gov": false,
+   "sector": "Pathology services",
+   "ci": "Healthcare",
+   "place": "London, UK",
+   "lat": 51.503,
+   "lon": -0.087,
+   "start": "2024-06-03",
+   "last": "2024-06-03",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Ransomware at the lab services provider disrupted NHS hospitals in London; patient data was later published.",
+   "impact": "Thousands of appointments and procedures disrupted.",
+   "timeline": [
+    {
+     "d": "2024-06-03",
+     "t": "Attack hits Synnovis."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Synnovis",
+     "u": "https://en.wikipedia.org/wiki/Synnovis"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Qilin",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "crowdstrike-2024",
+   "title": "Faulty CrowdStrike update crashes 8.5 million Windows PCs",
+   "org": "CrowdStrike",
+   "type": "outage",
+   "gov": false,
+   "sector": "Security software",
+   "ci": "IT",
+   "place": "Austin, Texas, US",
+   "lat": 30.27,
+   "lon": -97.74,
+   "start": "2024-07-19",
+   "last": "2024-07-19",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A bad Falcon Sensor update sent Windows machines into boot loops worldwide, in what's been called the largest IT outage in history.",
+   "impact": "Airlines, banks, hospitals and broadcasters disrupted worldwide.",
+   "timeline": [
+    {
+     "d": "2024-07-19",
+     "t": "Faulty update pushed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2024 CrowdStrike-related IT outages",
+     "u": "https://en.wikipedia.org/wiki/2024_CrowdStrike-related_IT_outages"
+    }
+   ],
+   "region": "North America",
+   "affected": 8500000,
+   "affected_unit": "devices",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "Faulty Falcon Sensor content update",
+   "restored": "2024-07-19",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "delta-2024",
+   "title": "Delta cancels 7,000 flights after CrowdStrike crash",
+   "org": "Delta Air Lines",
+   "type": "aviation",
+   "gov": false,
+   "sector": "Airline",
+   "ci": "Transportation",
+   "place": "Atlanta, Georgia, US",
+   "lat": 33.64,
+   "lon": -84.43,
+   "start": "2024-07-19",
+   "last": "2024-07-25",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Delta's systems took nearly a week to recover from the CrowdStrike outage.",
+   "impact": "Over 7,000 flights cancelled, affecting 1.3 million passengers.",
+   "timeline": [
+    {
+     "d": "2024-07-19",
+     "t": "Systems crash."
+    },
+    {
+     "d": "2024-07-25",
+     "t": "Operations normalize."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2024 Delta Air Lines disruption",
+     "u": "https://en.wikipedia.org/wiki/2024_Delta_Air_Lines_disruption"
+    }
+   ],
+   "region": "North America",
+   "affected": 1300000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "Knock-on from the CrowdStrike update",
+   "restored": "2024-07-25",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "american-water-2024",
+   "title": "Cyberattack shuts American Water's billing and portal",
+   "org": "American Water Works",
+   "type": "attack",
+   "gov": false,
+   "sector": "Water utility",
+   "ci": "Water",
+   "place": "Camden, New Jersey, US",
+   "lat": 39.94,
+   "lon": -75.12,
+   "start": "2024-10-03",
+   "last": "2024-10-10",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The largest US water utility shut down customer systems, including billing, to protect data.",
+   "impact": "Revenue processes interrupted; water service not affected.",
+   "timeline": [
+    {
+     "d": "2024-10-03",
+     "t": "Unauthorized activity detected; systems disconnected."
+    },
+    {
+     "d": "2024-10-07",
+     "t": "Disclosed; customer portal offline and billing paused."
+    },
+    {
+     "d": "2024-10-10",
+     "t": "Portal back online and billing resumes."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/american-water-confirms-hack-customer-portal-and-billing-services-suspended/"
+    },
+    {
+     "n": "CBS News",
+     "u": "https://www.cbsnews.com/news/american-water-hack-systems-restored"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "salt-typhoon-2024",
+   "title": "Chinese spies found inside US telecom networks",
+   "org": "US telecom carriers",
+   "type": "breach",
+   "gov": false,
+   "sector": "Telecom",
+   "ci": "Communications",
+   "place": "United States (multiple carriers)",
+   "lat": null,
+   "lon": null,
+   "start": "2024-10-01",
+   "last": "2024-10-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Salt Typhoon, believed to be run by China's Ministry of State Security, broke into major US carriers for espionage and counterintelligence.",
+   "impact": "Long-running espionage access to multiple major US carriers.",
+   "timeline": [
+    {
+     "d": "2024-10-01",
+     "t": "Intrusions become public.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Salt Typhoon",
+     "u": "https://en.wikipedia.org/wiki/Salt_Typhoon"
+    }
+   ],
+   "region": "Global / multi-region",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "China's Ministry of State Security (US government)",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "iberian-blackout-2025",
+   "title": "Iberian Peninsula blackout",
+   "org": "Red Eléctrica (Spain) and Portugal grid",
+   "type": "outage",
+   "gov": false,
+   "sector": "Electricity grid",
+   "ci": "Energy",
+   "place": "Madrid, Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "start": "2025-04-28",
+   "last": "2025-04-29",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Spain and Portugal lost 31 GW of load in one of Europe's biggest blackouts. The grid operator ruled out a cyberattack.",
+   "impact": "At least eight deaths may be linked to outage-related circumstances.",
+   "timeline": [
+    {
+     "d": "2025-04-28",
+     "t": "Blackout."
+    },
+    {
+     "d": "2025-04-29",
+     "t": "REE rules out a cyberattack; points to a grid disconnection in south-west Spain."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2025 Iberian Peninsula blackout",
+     "u": "https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout"
+    }
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     38.72,
+     -9.14,
+     "Lisbon"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": null,
+   "restored": "2025-04-29",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ES",
+    "PT"
+   ]
+  },
+  {
+   "id": "cellcom-2025",
+   "title": "Cyberattack causes week-long Cellcom outage",
+   "org": "Cellcom",
+   "type": "attack",
+   "gov": false,
+   "sector": "Wireless carrier",
+   "ci": "Communications",
+   "place": "Green Bay, Wisconsin, US",
+   "lat": 44.51,
+   "lon": -88.01,
+   "start": "2025-05-14",
+   "last": "2025-05-20",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The regional carrier confirmed that a widespread voice and text outage lasting about a week was caused by a cyberattack.",
+   "impact": "Customers in northeastern Wisconsin and Upper Michigan lost calls and texts for about a week; 911 stayed available.",
+   "timeline": [
+    {
+     "d": "2025-05-14",
+     "t": "Voice and text outage begins around 9 p.m."
+    },
+    {
+     "d": "2025-05-19",
+     "t": "Partial restoration of texting and Cellcom-to-Cellcom calls."
+    },
+    {
+     "d": "2025-05-20",
+     "t": "Company confirms a cyberattack caused the outage."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/midwestern-cellcom-telcom-cyberattack"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/cellcom-service-disruption-caused-by-cyberattack/"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2025-05-20",
+   "duration_h": 144,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "jlr-2025",
+   "title": "Cyberattack halts Jaguar Land Rover production",
+   "org": "Jaguar Land Rover",
+   "type": "attack",
+   "gov": false,
+   "sector": "Automotive",
+   "ci": "Critical manufacturing",
+   "place": "Coventry, UK",
+   "lat": 52.41,
+   "lon": -1.51,
+   "start": "2025-08-31",
+   "last": "2025-11-15",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An attack shut down JLR's factories for weeks; output didn't return to normal until mid-November.",
+   "impact": "Estimated cost to the UK economy around $2.5 billion.",
+   "timeline": [
+    {
+     "d": "2025-08-31",
+     "t": "Attack hits JLR systems.",
+     "approx": true
+    },
+    {
+     "d": "2025-11-15",
+     "t": "Output back to normal levels.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Jaguar Land Rover cyberattack",
+     "u": "https://en.wikipedia.org/wiki/Jaguar_Land_Rover_cyberattack"
+    },
+    {
+     "n": "The Next Web",
+     "u": "https://thenextweb.com/news/uk-power-plant-cyber-attack-iran-linked-hackers"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2025-11-15",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": 2500000000,
+   "cost_note": "Estimated cost to the UK economy",
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "collins-muse-2025",
+   "title": "Attack on Collins Aerospace check-in software hits European airports",
+   "org": "Collins Aerospace (MUSE)",
+   "type": "aviation",
+   "gov": false,
+   "sector": "Airport systems",
+   "ci": "Transportation",
+   "place": "Brussels Airport, Belgium",
+   "lat": 50.9,
+   "lon": 4.48,
+   "start": "2025-09-19",
+   "last": "2025-09-20",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A cyberattack on the MUSE shared check-in and boarding platform forced airports to process passengers by hand.",
+   "impact": "Delays and cancellations at Brussels, Heathrow, Berlin and Dublin.",
+   "timeline": [
+    {
+     "d": "2025-09-19",
+     "t": "Airports switch to manual check-in."
+    },
+    {
+     "d": "2025-09-20",
+     "t": "Disruption continues into the weekend at Brussels, Heathrow and Berlin."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Collins Aerospace cyberattack",
+     "u": "https://en.wikipedia.org/wiki/Collins_Aerospace_cyberattack"
+    }
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     51.47,
+     -0.45,
+     "Heathrow"
+    ],
+    [
+     52.36,
+     13.5,
+     "Berlin Brandenburg"
+    ],
+    [
+     53.43,
+     -6.25,
+     "Dublin"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "BE",
+    "GB",
+    "DE",
+    "IE"
+   ]
+  },
+  {
+   "id": "asahi-2025",
+   "title": "Ransomware stops Asahi's breweries",
+   "org": "Asahi Group",
+   "type": "attack",
+   "gov": false,
+   "sector": "Beverages",
+   "ci": "Food & agriculture",
+   "place": "Tokyo, Japan",
+   "lat": 35.71,
+   "lon": 139.8,
+   "start": "2025-09-29",
+   "last": "2025-10-03",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A ransomware attack forced Asahi to halt production at most of its 30 factories in Japan.",
+   "impact": "Shortages of its best-selling beer within days.",
+   "timeline": [
+    {
+     "d": "2025-09-29",
+     "t": "Systems go down.",
+     "approx": true
+    },
+    {
+     "d": "2025-10-03",
+     "t": "Company says it's days from running out of Super Dry."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Asahi Breweries",
+     "u": "https://en.wikipedia.org/wiki/Asahi_Breweries"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "JP"
+   ]
+  },
+  {
+   "id": "aws-us-east-1-2025",
+   "title": "AWS us-east-1 outage takes down major apps",
+   "org": "Amazon Web Services",
+   "type": "outage",
+   "gov": false,
+   "sector": "Cloud",
+   "ci": "IT",
+   "place": "Ashburn, Virginia, US",
+   "lat": 39.04,
+   "lon": -77.49,
+   "start": "2025-10-20",
+   "last": "2025-10-20",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A bug in DynamoDB's DNS management system caused errors across many AWS services in Northern Virginia.",
+   "impact": "Roblox, Snapchat, Fortnite, Duolingo and many others went down.",
+   "timeline": [
+    {
+     "d": "2025-10-20",
+     "t": "Errors begin at 12:11 a.m. PDT."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Timeline of AWS",
+     "u": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "Bug in DynamoDB DNS management",
+   "restored": "2025-10-20",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "cloudflare-2025",
+   "title": "Global Cloudflare outage",
+   "org": "Cloudflare",
+   "type": "outage",
+   "gov": false,
+   "sector": "Internet infrastructure",
+   "ci": "IT",
+   "place": "San Francisco, California, US",
+   "lat": 37.78,
+   "lon": -122.39,
+   "start": "2025-11-18",
+   "last": "2025-11-18",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A Cloudflare failure caused widespread 500 errors across sites that rely on it.",
+   "impact": "X, ChatGPT, Spotify, Uber and many news sites affected.",
+   "timeline": [
+    {
+     "d": "2025-11-18",
+     "t": "Outage."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Cloudflare",
+     "u": "https://en.wikipedia.org/wiki/Cloudflare"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": null,
+   "restored": "2025-11-18",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "almaviva-fs-2025",
+   "title": "Almaviva breach exposes Italian railway data",
+   "org": "Almaviva / Ferrovie dello Stato",
+   "type": "breach",
+   "gov": true,
+   "sector": "Rail (state-owned)",
+   "ci": "Transportation",
+   "place": "Rome, Italy",
+   "lat": 41.9,
+   "lon": 12.5,
+   "start": "2025-11-20",
+   "last": "2025-11-24",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "IT provider Almaviva confirmed a cyberattack in which data from Italy's national railway operator was stolen.",
+   "impact": "Railway operations not affected.",
+   "timeline": [
+    {
+     "d": "2025-11-24",
+     "t": "Breach confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Check Point Research",
+     "u": "https://research.checkpoint.com/2025/24th-november-threat-intelligence-report/"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "IT provider Almaviva",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "rail"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "IT"
+   ]
+  },
+  {
+   "id": "codered-2025",
+   "title": "Cyberattack disrupts CodeRED emergency alerts across the US",
+   "org": "OnSolve CodeRED",
+   "type": "attack",
+   "gov": true,
+   "sector": "Emergency notification",
+   "ci": "Emergency services",
+   "place": "United States (nationwide)",
+   "lat": null,
+   "lon": null,
+   "start": "2025-11-25",
+   "last": "2025-11-25",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "An attack on the CodeRED platform disrupted emergency alert systems used by local governments nationwide.",
+   "impact": "Local agencies lost a key way to warn residents.",
+   "timeline": [
+    {
+     "d": "2025-11-25",
+     "t": "Disruption reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/onsolve-codered-cyberattack-disrupts-emergency-alert-systems-nationwide/"
+    }
+   ],
+   "region": "Global / multi-region",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "emergency"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "london-councils-2025",
+   "title": "Cyberattack hits shared IT of three London councils",
+   "org": "Westminster, Kensington & Chelsea, Hammersmith & Fulham",
+   "type": "attack",
+   "gov": true,
+   "sector": "Local government",
+   "ci": "Government",
+   "place": "London, UK",
+   "lat": 51.499,
+   "lon": -0.192,
+   "start": "2025-11-24",
+   "last": "2026-01-23",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers hit IT shared by three west London boroughs; data was copied and services such as phone lines and payments went down.",
+   "impact": "Some services still recovering two months later.",
+   "timeline": [
+    {
+     "d": "2025-11-24",
+     "t": "Attack detected; Met Police referral."
+    },
+    {
+     "d": "2025-12-19",
+     "t": "Westminster confirms sensitive data stolen."
+    },
+    {
+     "d": "2026-01-23",
+     "t": "Boroughs still restoring payments and records."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/2025/11/26/cyberattack_london_councils/"
+    },
+    {
+     "n": "Computer Weekly",
+     "u": "https://www.computerweekly.com/news/366636738/Sensitive-data-stolen-in-Westminster-City-Council-cyber-attack"
+    },
+    {
+     "n": "The Register (Jan 2026)",
+     "u": "https://www.theregister.com/2026/01/23/landmark_milestone_as_hammersmith_fulham/"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "coupang-2025",
+   "title": "Coupang breach exposes tens of millions of accounts",
+   "org": "Coupang",
+   "type": "breach",
+   "gov": false,
+   "sector": "E-commerce",
+   "ci": null,
+   "place": "Seoul, South Korea",
+   "lat": 37.51,
+   "lon": 127.1,
+   "start": "2025-06-01",
+   "last": "2026-06-11",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A breach at South Korea's largest online retailer began in June 2025 and was disclosed that November; about 33.7 million accounts were exposed.",
+   "impact": "Record $409 million fine in Korea.",
+   "timeline": [
+    {
+     "d": "2025-06-01",
+     "t": "Breach occurs.",
+     "approx": true
+    },
+    {
+     "d": "2025-11-30",
+     "t": "Disclosed.",
+     "approx": true
+    },
+    {
+     "d": "2026-06-11",
+     "t": "Hit with record $409 million fine.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Privacy Guides breach roundup",
+     "u": "https://www.privacyguides.org/news/2026/06/12/data-breach-roundup-june-5-11-2026/"
+    },
+    {
+     "n": "ID Tech Wire",
+     "u": "https://idtechwire.com/kepco-leak-allegations-include-facial-data-for-408-employees/"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": 33700000,
+   "affected_unit": "accounts",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Record $409 million fine in South Korea.",
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "KR"
+   ]
+  },
+  {
+   "id": "poland-grid-2025",
+   "title": "Wiper attack hits Polish power and heat plants",
+   "org": "Polish energy facilities",
+   "type": "attack",
+   "gov": false,
+   "sector": "Electricity & heat",
+   "ci": "Energy",
+   "place": "Poland",
+   "lat": 52.23,
+   "lon": 21.01,
+   "start": "2025-12-29",
+   "last": "2026-08-08",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An attack hit both IT and industrial devices at Polish energy sites, including a large combined heat and power plant. Dragos attributed it to Russia's Sandworm.",
+   "impact": "A later CERT Polska report found a second, previously undisclosed plant was also hit.",
+   "timeline": [
+    {
+     "d": "2025-12-29",
+     "t": "Attack begins; continues into next day."
+    },
+    {
+     "d": "2026-01-30",
+     "t": "CERT Polska publishes incident report."
+    },
+    {
+     "d": "2026-08-08",
+     "t": "Follow-up report reveals a second plant attack."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2025 cyberattack on the Polish power grid",
+     "u": "https://en.wikipedia.org/wiki/2025_cyberattack_on_the_Polish_power_grid"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Russia's Sandworm (Dragos)",
+   "actor_conf": "assessed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "PL"
+   ]
+  },
+  {
+   "id": "berlin-grid-arson-2026",
+   "title": "Arson on Berlin power cable causes longest blackout since 1945",
+   "org": "Berlin power grid",
+   "type": "attack",
+   "gov": false,
+   "sector": "Electricity",
+   "ci": "Energy",
+   "place": "Berlin, Germany",
+   "lat": 52.43,
+   "lon": 13.31,
+   "start": "2026-01-03",
+   "last": "2026-01-07",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A cable bridge at the Lichterfelde power station was set on fire, cutting power to part of the city. Federal prosecutors took over citing suspected terrorism.",
+   "impact": "Power not fully restored for four days.",
+   "timeline": [
+    {
+     "d": "2026-01-03",
+     "t": "Fire set around 6 a.m."
+    },
+    {
+     "d": "2026-01-06",
+     "t": "Federal prosecutor takes over the case."
+    },
+    {
+     "d": "2026-01-07",
+     "t": "Power fully restored."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2026 Berlin power grid arson",
+     "u": "https://en.wikipedia.org/wiki/2026_arson_attack_on_the_Berlin_power_grid"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Not named; federal prosecutors cite suspected terrorism",
+   "actor_conf": "suspected",
+   "vector": "physical",
+   "vector_detail": "Arson on a cable bridge",
+   "restored": "2026-01-07",
+   "duration_h": 96,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "DE"
+   ]
+  },
+  {
+   "id": "az-monica-2026",
+   "title": "Cyberattack shuts down Antwerp hospital's systems",
+   "org": "AZ Monica",
+   "type": "attack",
+   "gov": false,
+   "sector": "Hospital",
+   "ci": "Healthcare",
+   "place": "Antwerp, Belgium",
+   "lat": 51.2,
+   "lon": 4.4,
+   "start": "2026-01-13",
+   "last": "2026-01-13",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The hospital shut its servers at both campuses after detecting a serious disruption.",
+   "impact": "At least 70 surgeries cancelled; seven patients transferred.",
+   "timeline": [
+    {
+     "d": "2026-01-13",
+     "t": "Disruption detected; servers shut down."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2026 Belgian hospital cyberattack",
+     "u": "https://en.wikipedia.org/wiki/2026_Belgian_hospital_cyberattack"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "BE"
+   ]
+  },
+  {
+   "id": "iran-war-cyber-2026",
+   "title": "Cyberattacks hit Iran's infrastructure as war begins",
+   "org": "Iranian infrastructure, state media and apps",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Tehran, Iran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "start": "2026-02-28",
+   "last": "2026-02-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Coordinated cyberattacks targeted Iranian infrastructure, state media and mobile apps as US and Israeli strikes began. Iran later imposed the longest nationwide internet shutdown on record.",
+   "impact": "Wide disruption inside Iran; retaliatory Iranian cyber campaigns followed abroad.",
+   "timeline": [
+    {
+     "d": "2026-02-28",
+     "t": "Cyberattacks coincide with the start of airstrikes."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: Cyberwarfare during the 2026 Iran war",
+     "u": "https://en.wikipedia.org/wiki/Cyberwarfare_during_the_2026_Iran_war"
+    },
+    {
+     "n": "Wikipedia: Internet outage",
+     "u": "https://en.wikipedia.org/wiki/Internet_outage"
+    }
+   ],
+   "region": "Middle East",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "IR"
+   ]
+  },
+  {
+   "id": "gulf-datacenter-strikes-2026",
+   "title": "Strikes damage Amazon and Oracle data centers in the Gulf",
+   "org": "AWS and Oracle (Middle East regions)",
+   "type": "outage",
+   "gov": false,
+   "sector": "Cloud",
+   "ci": "IT",
+   "place": "United Arab Emirates",
+   "lat": 25.2,
+   "lon": 55.27,
+   "start": "2026-03-01",
+   "last": "2026-03-01",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 3,
+   "summary": "Iranian strikes during the war hit cloud data centers in the Gulf, including Amazon and Oracle facilities.",
+   "impact": "Cloud services in the region disrupted.",
+   "timeline": [
+    {
+     "d": "2026-03-01",
+     "t": "Data centers struck.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/tech-industry/cyber-security/us-cybersecurity-agency-issues-an-urgent-alert-as-iranian-hackers-attack-critical-infrastructure-cisa-guidance-warns-organizations-to-immediately-shield-certain-programmable-logic-controllers-from-the-internet-to-thwart-future-attacks"
+    }
+   ],
+   "region": "Middle East",
+   "extra": [
+    [
+     26.07,
+     50.56,
+     "Bahrain"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Iran (military strikes)",
+   "actor_conf": "official",
+   "vector": "physical",
+   "vector_detail": "Missile and drone strikes",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "AE",
+    "BH"
+   ]
+  },
+  {
+   "id": "stryker-2026",
+   "title": "Iran-linked wiper attack hits Stryker worldwide",
+   "org": "Stryker",
+   "type": "attack",
+   "gov": false,
+   "sector": "Medical technology",
+   "ci": "Healthcare",
+   "place": "Portage, Michigan, US",
+   "lat": 42.2,
+   "lon": -85.58,
+   "start": "2026-03-11",
+   "last": "2026-03-18",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The Handala group, linked to Iran's intelligence ministry, abused Stryker's device management tools to wipe devices across its global network, citing a Feb. 28 strike on an Iranian school.",
+   "impact": "Reportedly more than 200,000 devices wiped; CISA issued hardening guidance on March 18.",
+   "timeline": [
+    {
+     "d": "2026-03-11",
+     "t": "Devices wiped overnight; Handala claims it."
+    },
+    {
+     "d": "2026-03-18",
+     "t": "CISA alert on securing endpoint management."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/iran-linked-hackers-disrupt-us-critical-infrastructure-via-plc-attacks/amp/"
+    },
+    {
+     "n": "KrebsOnSecurity",
+     "u": "https://krebsonsecurity.com/?p=73316"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/medtech-giant-stryker-offline-after-iran-linked-wiper-malware-attack/amp/"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/189304/hacktivism/pro-palestinian-hacktivist-group-handala-targets-stryker-in-global-disruption.html"
+    }
+   ],
+   "region": "North America",
+   "extra": [
+    [
+     51.9,
+     -8.47,
+     "Cork, Ireland site"
+    ]
+   ],
+   "affected": 200000,
+   "affected_unit": "devices",
+   "affected_q": "min",
+   "actor": "Handala, linked to Iran's intelligence ministry",
+   "actor_conf": "assessed",
+   "vector": "credentials",
+   "vector_detail": "Abused the company's device-management tools",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US",
+    "IE"
+   ]
+  },
+  {
+   "id": "fbi-surveillance-2026",
+   "title": "FBI declares surveillance system breach a 'major incident'",
+   "org": "FBI (Virgin Islands systems)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Law enforcement",
+   "ci": "Government",
+   "place": "St. Thomas, US Virgin Islands",
+   "lat": 18.34,
+   "lon": -64.93,
+   "start": "2026-04-03",
+   "last": "2026-04-03",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Suspected China-linked hackers breached an FBI surveillance system, exposing sensitive investigation data including targets' phone numbers.",
+   "impact": "Congress notified; White House convened officials.",
+   "timeline": [
+    {
+     "d": "2026-04-03",
+     "t": "FBI confirms it labeled the breach a major incident."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechRepublic",
+     "u": "https://techrepublic.com/article/news-china-linked-fbi-surveillance-breach-major-incident"
+    },
+    {
+     "n": "The Hill (via AOL)",
+     "u": "https://www.aol.com/articles/fbi-labels-data-breach-major-182037071.html"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "China-linked (suspected)",
+   "actor_conf": "suspected",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "VI"
+   ]
+  },
+  {
+   "id": "iran-plc-campaign-2026",
+   "title": "Iran-linked hackers disrupt US water, energy and city control systems",
+   "org": "US critical infrastructure operators",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "United States (multiple sites)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-03-15",
+   "last": "2026-07-22",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Iran-affiliated actors exploited internet-exposed Rockwell/Allen-Bradley controllers and HMIs at water, energy and municipal sites, changing settings and displays.",
+   "impact": "Real-world disruption at multiple sites; six US agencies issued joint warnings.",
+   "timeline": [
+    {
+     "d": "2026-03-15",
+     "t": "Campaign active since at least March.",
+     "approx": true
+    },
+    {
+     "d": "2026-04-07",
+     "t": "FBI, CISA, NSA, EPA, DOE and Cyber Command issue joint advisory."
+    },
+    {
+     "d": "2026-07-22",
+     "t": "Advisory updated to include Schneider Electric and Siemens equipment."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/2026/04/07/iran_hackers_disrupting_us_water_energy/"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/04/08/iran-targets-us-critical-infrastructure/"
+    },
+    {
+     "n": "CISA bulletin",
+     "u": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/4219689"
+    }
+   ],
+   "region": "Global / multi-region",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Iran-affiliated actors (six US agencies)",
+   "actor_conf": "official",
+   "vector": "misconfiguration",
+   "vector_detail": "Internet-exposed Rockwell/Allen-Bradley controllers and HMIs",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "canvas-2026",
+   "title": "Canvas breach hits nearly 9,000 schools",
+   "org": "Instructure (Canvas LMS)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Education technology",
+   "ci": null,
+   "place": "Utah, US",
+   "lat": 40.53,
+   "lon": -111.89,
+   "start": "2026-04-25",
+   "last": "2026-05-12",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "ShinyHunters exploited Canvas's free teacher accounts to reach the platform, stealing names, emails, student IDs and some messages, then defaced logins.",
+   "impact": "8,809 institutions affected; Canvas taken offline May 7 during exams.",
+   "timeline": [
+    {
+     "d": "2026-04-25",
+     "t": "Unauthorized activity begins."
+    },
+    {
+     "d": "2026-05-07",
+     "t": "Canvas taken offline; restored next day."
+    },
+    {
+     "d": "2026-05-12",
+     "t": "Extortion deadline passes."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Wikipedia: 2026 Canvas data breach",
+     "u": "https://en.wikipedia.org/wiki/2026_Canvas_data_breach"
+    }
+   ],
+   "region": "North America",
+   "affected": 8809,
+   "affected_unit": "organizations",
+   "affected_q": null,
+   "actor": "ShinyHunters",
+   "actor_conf": "claimed",
+   "vector": "misconfiguration",
+   "vector_detail": "Abuse of free teacher accounts",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "kyushu-electric-2026",
+   "title": "Kyushu Electric loses drive with 10.9 million customers' data",
+   "org": "Kyushu Electric Power",
+   "type": "breach",
+   "gov": false,
+   "sector": "Electric utility",
+   "ci": "Energy",
+   "place": "Fukuoka, Japan",
+   "lat": 33.59,
+   "lon": 130.4,
+   "start": "2026-06-08",
+   "last": "2026-06-08",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A drive holding backups of customer data went missing.",
+   "impact": "Data of more than 10 million customers potentially exposed.",
+   "timeline": [
+    {
+     "d": "2026-06-08",
+     "t": "Physical security incident disclosed.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Privacy Guides breach roundup",
+     "u": "https://www.privacyguides.org/news/2026/06/12/data-breach-roundup-june-5-11-2026/"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": 10900000,
+   "affected_unit": "customers",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": null,
+   "vector": "physical",
+   "vector_detail": "Backup drive went missing",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "JP"
+   ]
+  },
+  {
+   "id": "minnesota-water-2026",
+   "title": "Coordinated cyberattack hits 30+ Minnesota water systems",
+   "org": "Minnesota community water systems",
+   "type": "attack",
+   "gov": true,
+   "sector": "Water & wastewater",
+   "ci": "Water",
+   "place": "Plymouth, Minnesota, US",
+   "lat": 45.01,
+   "lon": -93.46,
+   "start": "2026-07-26",
+   "last": "2026-08-25",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Attackers reached the controls of pumps, wells, towers and lift stations at more than 30 Minnesota systems. In Braham, the well and treatment plant went offline and the town ran on stored water. Investigators suspect Iran.",
+   "impact": "CISA later said over 100 internet-exposed water systems were targeted in July; incidents reported in at least 12 states.",
+   "timeline": [
+    {
+     "d": "2026-07-26",
+     "t": "Attacks overnight into July 27."
+    },
+    {
+     "d": "2026-07-28",
+     "t": "Minnesota activates statewide cyber response."
+    },
+    {
+     "d": "2026-07-30",
+     "t": "Officials say no drinking-water advisories needed."
+    },
+    {
+     "d": "2026-08-25",
+     "t": "Federal officials confirm the campaign was far wider than first reported.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "Minnesota IT Services",
+     "u": "https://mn.gov/mnit/media/blog/index.jsp?id=38-761869"
+    },
+    {
+     "n": "AJC / AP",
+     "u": "https://www.ajc.com/news/2026/07/cyberattacks-on-minnesota-water-systems-investigated-as-officials-warn-about-iranian-hackers/"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/7/30/us-authorities-probe-cyberattack-on-water-systems-in-minnesota"
+    },
+    {
+     "n": "NBC Chicago",
+     "u": "https://www.nbcchicago.com/investigations/government-admits-water-system-cyberattacks-were-worse-than-first-reported/3980961/"
+    }
+   ],
+   "region": "North America",
+   "extra": [
+    [
+     45.72,
+     -93.17,
+     "Braham, MN"
+    ]
+   ],
+   "affected": 30,
+   "affected_unit": "organizations",
+   "affected_q": "min",
+   "actor": "Iran (suspected by investigators)",
+   "actor_conf": "suspected",
+   "vector": "misconfiguration",
+   "vector_detail": "Internet-exposed pump and well controls",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "uk-power-plant-2026",
+   "title": "Iran-linked hackers shut a UK power plant for four days",
+   "org": "Small UK gas-fired power plant (unnamed)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Electricity generation",
+   "ci": "Energy",
+   "place": "United Kingdom (site not disclosed)",
+   "lat": 53.8,
+   "lon": -1.9,
+   "start": "2026-07-25",
+   "last": "2026-08-23",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "A small gas-fired peaking plant was knocked offline in what's believed to be the first cyberattack to stop a British power plant. The government confirmed the incident but hasn't formally named who did it.",
+   "impact": "Offline four days; national supply not affected.",
+   "timeline": [
+    {
+     "d": "2026-07-25",
+     "t": "Plant shut down in late July.",
+     "approx": true
+    },
+    {
+     "d": "2026-08-22",
+     "t": "The Telegraph discloses the attack."
+    },
+    {
+     "d": "2026-08-23",
+     "t": "UK officials confirm the incident."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/iran-linked-hackers-shut-down-uk-power-plant-for-four-days/"
+    },
+    {
+     "n": "The Irish Times",
+     "u": "https://www.irishtimes.com/world/uk/2026/08/23/iran-linked-hackers-accused-of-cyberattack-that-shut-down-british-power-plant/"
+    },
+    {
+     "n": "Cybernews",
+     "u": "https://cybernews.com/news/iran-linked-hackers-shut-down-uk-power-plant/"
+    }
+   ],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Iran-linked (not formally named by the government)",
+   "actor_conf": "suspected",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": 96,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "unitel-angola-2026",
+   "title": "Cyberattack knocks out Angola's largest telecom",
+   "org": "Unitel",
+   "type": "attack",
+   "gov": false,
+   "sector": "Telecom",
+   "ci": "Communications",
+   "place": "Luanda, Angola",
+   "lat": -8.84,
+   "lon": 13.23,
+   "start": "2026-07-28",
+   "last": "2026-07-29",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An attack detected just after 2 a.m. took down voice, mobile data, internet and card terminals on Unitel's network, less than a day before its stock market debut.",
+   "impact": "Millions of the operator's 21 million+ subscribers lost service.",
+   "timeline": [
+    {
+     "d": "2026-07-28",
+     "t": "Attack detected; network down."
+    },
+    {
+     "d": "2026-07-29",
+     "t": "Services still disrupted as trading begins."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/angola-unitel-cyberattack-outage"
+    }
+   ],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "AO"
+   ]
+  },
+  {
+   "id": "nc-ports-2026",
+   "title": "Cyberattack slows all three North Carolina ports",
+   "org": "North Carolina Ports Authority",
+   "type": "attack",
+   "gov": true,
+   "sector": "Ports",
+   "ci": "Transportation",
+   "place": "Wilmington, North Carolina, US",
+   "lat": 34.21,
+   "lon": -77.95,
+   "start": "2026-08-04",
+   "last": "2026-08-07",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "An attack on the ports' IT systems hit gate operations at Wilmington, Morehead City and the Charlotte Inland Port.",
+   "impact": "Truck delays; Coast Guard monitoring.",
+   "timeline": [
+    {
+     "d": "2026-08-04",
+     "t": "Attack detected late Tuesday."
+    },
+    {
+     "d": "2026-08-07",
+     "t": "Operations gradually returning to normal."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://bleepingcomputer.com/news/security/north-carolina-ports-confirms-cyberattack-disrupting-operations"
+    },
+    {
+     "n": "WECT",
+     "u": "https://www.wect.com/2026/08/05/cyberattack-disrupts-operations-nc-ports-wilmington-morehead-city-charlotte/"
+    }
+   ],
+   "region": "North America",
+   "extra": [
+    [
+     34.72,
+     -76.71,
+     "Morehead City"
+    ],
+    [
+     35.23,
+     -80.84,
+     "Charlotte Inland Port"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "tanjung-pelepas-2026",
+   "title": "Cyber incident halts Malaysia's Tanjung Pelepas port",
+   "org": "Port of Tanjung Pelepas",
+   "type": "attack",
+   "gov": false,
+   "sector": "Container port",
+   "ci": "Transportation",
+   "place": "Johor, Malaysia",
+   "lat": 1.362,
+   "lon": 103.55,
+   "start": "2026-09-09",
+   "last": "2026-09-10",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A cyber incident hit terminal operating systems at one of the world's largest transhipment hubs shortly before midnight.",
+   "impact": "Operations paused for several hours; phased restart Sept 10.",
+   "timeline": [
+    {
+     "d": "2026-09-09",
+     "t": "Incident detected at 23:34 local time."
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Controlled restart begins."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Lloyd's List",
+     "u": "https://www.lloydslist.com/LL1158420/Cyber-attack-disrupts-operations-at-Malaysia%E2%80%99s-Port-of-Tanjung-Pelepas"
+    },
+    {
+     "n": "The Loadstar",
+     "u": "https://theloadstar.com/cyber-attack-halts-operations-at-malaysias-tanjung-pelepas-port/"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2026-09-10",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "MY"
+   ]
+  },
+  {
+   "id": "citrix-netscaler-2026",
+   "title": "NetScaler flaws mass-exploited before a patch existed",
+   "org": "Citrix NetScaler users",
+   "type": "attack",
+   "gov": false,
+   "sector": "IT",
+   "ci": "IT",
+   "place": "North America and Europe",
+   "lat": null,
+   "lon": null,
+   "start": "2026-08-21",
+   "last": "2026-09-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers exploited two critical NetScaler ADC and Gateway flaws for weeks before Citrix disclosed them. Google's threat team traced activity to at least Sept 3; Palo Alto Networks to Aug 21. Google and Mandiant think the attackers have state links.",
+   "impact": "Arctic Wolf counted at least 78 compromised organizations in the US, Canada and Europe. Shadowserver saw 20,000+ exposed instances (exposure, not confirmed victims).",
+   "timeline": [
+    {
+     "d": "2026-08-21",
+     "t": "Earliest exploitation found by Palo Alto Networks."
+    },
+    {
+     "d": "2026-09-27",
+     "t": "Citrix publishes fixes; CISA adds CVE-2026-88771 and -88772 to its exploited list."
+    },
+    {
+     "d": "2026-09-30",
+     "t": "Cybersecurity Dive tallies dozens of victims across North America and Europe."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/exploitation-citrix-netscaler-what-we-know/831780/"
+    }
+   ],
+   "extra": [],
+   "region": "Global / multi-region",
+   "affected": 78,
+   "affected_unit": "organizations",
+   "affected_q": "min",
+   "actor": "Unattributed; Google/Mandiant suspect state links",
+   "actor_conf": "suspected",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-88771 and CVE-2026-88772 (NetScaler ADC/Gateway)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-88771",
+    "CVE-2026-88772"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": []
+  },
+  {
+   "id": "vcenter-59310-2026",
+   "title": "vCenter flaw exploited worldwide within days of disclosure",
+   "org": "VMware vCenter users",
+   "type": "attack",
+   "gov": false,
+   "sector": "IT",
+   "ci": "IT",
+   "place": "47 countries",
+   "lat": null,
+   "lon": null,
+   "start": "2026-08-03",
+   "last": "2026-08-13",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Broadcom disclosed a critical directory-traversal flaw in vCenter's Syslog server on July 29. Exploitation began Aug 3, with attackers planting reverse SSH backdoors; at least one victim got Babuk-derived ransomware. Researchers suspect a China-nexus group.",
+   "impact": "Cloud Security Alliance counted 361 victim IP addresses in 47 countries. CISA lists it as exploited by ransomware.",
+   "timeline": [
+    {
+     "d": "2026-07-29",
+     "t": "Broadcom discloses CVE-2026-59310 and a companion auth-bypass flaw."
+    },
+    {
+     "d": "2026-08-03",
+     "t": "Exploitation begins."
+    },
+    {
+     "d": "2026-08-13",
+     "t": "BleepingComputer and the Cloud Security Alliance report a global campaign: 361 victim IPs across 47 countries."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/critical-vmware-vcenter-rce-flaw-exploited-for-reverse-ssh-access/"
+    },
+    {
+     "n": "Cloud Security Alliance",
+     "u": "https://labs.cloudsecurityalliance.org/research/csa-research-note-vmware-vcenter-cve-2026-59310-exploitation/"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://darkreading.com/vulnerabilities-threats/global-threat-campaign-critical-vmware-vcenter-flaw"
+    }
+   ],
+   "extra": [],
+   "region": "Global / multi-region",
+   "affected": 361,
+   "affected_unit": "devices",
+   "affected_q": "min",
+   "actor": "Suspected China-nexus group (QUIRSO research)",
+   "actor_conf": "suspected",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-59310 (vCenter Syslog server)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit",
+    "ransomware"
+   ],
+   "cves": [
+    "CVE-2026-59310"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": []
+  },
+  {
+   "id": "xwiki-2025",
+   "title": "Botnets pile onto an XWiki flaw",
+   "org": "XWiki server operators",
+   "type": "attack",
+   "gov": false,
+   "sector": "IT",
+   "ci": null,
+   "place": "Worldwide",
+   "lat": null,
+   "lon": null,
+   "start": "2025-10-28",
+   "last": "2025-11-14",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "A critical XWiki flaw patched in February 2025 went from one attacker to many within days. The RondoDox botnet added it on Nov 3, followed by crypto-miners and custom scanners.",
+   "impact": "Internet-exposed XWiki servers hijacked for botnets and mining; no victim count published.",
+   "timeline": [
+    {
+     "d": "2025-10-28",
+     "t": "VulnCheck reports CVE-2025-24893 exploited in the wild."
+    },
+    {
+     "d": "2025-10-30",
+     "t": "CISA adds it to the exploited-vulnerabilities catalog."
+    },
+    {
+     "d": "2025-11-03",
+     "t": "RondoDox botnet starts exploiting it."
+    },
+    {
+     "d": "2025-11-14",
+     "t": "VulnCheck says exploitation has widened to many actors."
+    }
+   ],
+   "sources": [
+    {
+     "n": "VulnCheck",
+     "u": "https://www.vulncheck.com/blog/xwiki-under-increased-attack"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2025/11/rondodox-exploits-unpatched-xwiki.html"
+    }
+   ],
+   "extra": [],
+   "region": "Global / multi-region",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "RondoDox botnet and others",
+   "actor_conf": "assessed",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2025-24893 (XWiki SolrSearch)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2025-24893"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": []
+  },
+  {
+   "id": "laclede-911-2026",
+   "title": "Laclede County 911 down for five hours",
+   "org": "Laclede County Central Dispatch",
+   "type": "outage",
+   "gov": true,
+   "sector": "Emergency services",
+   "ci": "Emergency services",
+   "place": "Lebanon, Missouri, US",
+   "lat": 37.681,
+   "lon": -92.664,
+   "start": "2026-09-16",
+   "last": "2026-09-17",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "A telecom provider's network failure took out every 911 and administrative line at the county's dispatch center. The FCC and local providers are looking into the cause.",
+   "impact": "36,000 residents without 911 from about 10 a.m. to 3 p.m.; backup numbers issued.",
+   "timeline": [
+    {
+     "d": "2026-09-16",
+     "t": "911 and admin lines fail; county posts backup numbers. Service back about five hours later."
+    },
+    {
+     "d": "2026-09-17",
+     "t": "County says the FCC and providers are investigating."
+    }
+   ],
+   "sources": [
+    {
+     "n": "KY3",
+     "u": "https://www.ky3.com/2026/09/17/outage-laclede-county-leads-911-phone-system-going-down-5-hours/"
+    },
+    {
+     "n": "KY3 (during the outage)",
+     "u": "https://www.ky3.com/2026/09/16/telephone-outage-disrupts-laclede-county-911-lines-backup-emergency-numbers-issued/"
+    }
+   ],
+   "extra": [],
+   "region": "North America",
+   "affected": 36000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "Telecom provider network failure",
+   "restored": "2026-09-16",
+   "duration_h": 5,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "emergency"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "merced-911-2026",
+   "title": "AT&T outage disrupts 911 in Merced County",
+   "org": "Merced County",
+   "type": "outage",
+   "gov": true,
+   "sector": "Emergency services",
+   "ci": "Emergency services",
+   "place": "Merced, California, US",
+   "lat": 37.302,
+   "lon": -120.483,
+   "start": "2026-06-30",
+   "last": "2026-06-30",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "An AT&T outage left Merced County unable to take 911 calls normally. Calls were routed to Stanislaus County's regional 911 center and a temporary number was issued; text-to-911 kept working.",
+   "impact": "911 calls rerouted to a neighboring county for much of the day.",
+   "timeline": [
+    {
+     "d": "2026-06-30",
+     "t": "City of Merced issues an advisory; by 9:50 p.m. calls are still going to Stanislaus County."
+    }
+   ],
+   "sources": [
+    {
+     "n": "City of Merced",
+     "u": "https://www.cityofmerced.gov/Home/Components/News/News/2039/17"
+    },
+    {
+     "n": "KMPH FOX26",
+     "u": "https://kmph.com/news/local/911-service-outage-reported-in-parts-of-the-central-valley"
+    }
+   ],
+   "extra": [],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "AT&T network outage",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "emergency"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "brazil-defesa-civil-2026",
+   "title": "Intruders send fake disaster alerts through Brazil's warning system",
+   "org": "Defesa Civil Nacional",
+   "type": "attack",
+   "gov": true,
+   "sector": "Emergency services",
+   "ci": "Emergency services",
+   "place": "Brasília, Brazil",
+   "lat": -15.8,
+   "lon": -47.86,
+   "extra": [
+    [
+     -19.917,
+     -43.934,
+     "Belo Horizonte"
+    ]
+   ],
+   "start": "2026-06-19",
+   "last": "2026-06-22",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "At least ten unauthorized logins to the national civil defence alert platform sent false warnings to phones in several states, including a tornado alert with an 'alien attack' message in Belo Horizonte. The system was pulled offline and Federal Police opened an investigation.",
+   "impact": "Disaster-warning system offline; the government brought it back on June 21 but kept state access blocked. Credentials belonging to Pará state were used.",
+   "timeline": [
+    {
+     "d": "2026-06-19",
+     "t": "False alerts go out; IT team takes the system offline."
+    },
+    {
+     "d": "2026-06-20",
+     "t": "Civil defence confirms ten improper accesses and suspects a hack."
+    },
+    {
+     "d": "2026-06-22",
+     "t": "System back since June 21 with states still blocked; Pará's credentials identified."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Times Brasil (CNBC)",
+     "u": "https://timesbrasil.com.br/brasil/defesa-civil-confirma-dez-acessos-indevidos-e-investiga-ataque-hacker-sistema-segue-fora-do-ar/"
+    },
+    {
+     "n": "Correio Braziliense",
+     "u": "https://edicao.correiobraziliense.com.br/correiobraziliense/2026/06/22/145416/pdf/A06-BRA-2206-DIG.pdf"
+    },
+    {
+     "n": "Los Andes",
+     "u": "https://www.losandes.com.ar/mundo/ataque-extraterrestre-el-sistema-defensa-brasil-sufrio-un-hackeo-y-debio-suspender-su-servicio-n5995578"
+    }
+   ],
+   "region": "Latin America & Caribbean",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Logins issued to Pará state's civil defence",
+   "restored": "2026-06-21",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "emergency"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "BR"
+   ]
+  },
+  {
+   "id": "manchester-roc-2026",
+   "title": "Power cut at Manchester rail control centre halts trains across the North West",
+   "org": "Network Rail",
+   "type": "outage",
+   "gov": false,
+   "sector": "Transportation",
+   "ci": "Transportation",
+   "place": "Manchester, UK",
+   "lat": 53.476,
+   "lon": -2.196,
+   "start": "2026-08-06",
+   "last": "2026-08-07",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "A high-voltage cable fault cut power to the Manchester Rail Operating Centre, which controls signalling for much of north-west England, just before 2 p.m. Backup systems didn't take over straight away.",
+   "impact": "Widespread cancellations across the North West and Midlands; Northern and TransPennine told people not to travel. Signalling restored late that evening; most trains ran the next morning.",
+   "timeline": [
+    {
+     "d": "2026-08-06",
+     "t": "Power cut at 1:40 p.m. knocks out signalling; signalling fully restored late in the evening."
+    },
+    {
+     "d": "2026-08-07",
+     "t": "Most services running again; Network Rail opens an investigation."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Network Rail",
+     "u": "https://www.networkrailmediacentre.co.uk/news/rail-services-largely-restored-across-north-west-following-manchester-power-outage"
+    },
+    {
+     "n": "ITV News",
+     "u": "https://www.itv.com/news/2026-08-06/rail-disruption-expected-into-morning-after-power-outage-grinds-trains-to-halt"
+    },
+    {
+     "n": "Irish News (PA)",
+     "u": "https://www.irishnews.com/news/uk/second-day-of-rail-disruption-caused-by-power-outage-NA36XP4DQRNA5L2SCELQ3QWVLI/"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "High-voltage cable incident cut power to the control centre",
+   "restored": "2026-08-07",
+   "duration_h": 20,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "rail"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "db-gsmr-2026",
+   "title": "Train radio failure stops rail traffic across Germany",
+   "org": "Deutsche Bahn",
+   "type": "outage",
+   "gov": false,
+   "sector": "Transportation",
+   "ci": "Transportation",
+   "place": "Germany",
+   "lat": 50.11,
+   "lon": 8.68,
+   "start": "2026-06-23",
+   "last": "2026-06-24",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "A malfunction in GSM-R, the digital radio network that links drivers, dispatchers and signalling, brought trains nationwide to a standstill overnight. Deutsche Bahn calls it a technical failure and no evidence of a cyberattack has emerged.",
+   "impact": "Long-distance, regional and S-Bahn services halted for roughly two hours.",
+   "timeline": [
+    {
+     "d": "2026-06-23",
+     "t": "GSM-R fails late Tuesday; trains stop nationwide."
+    },
+    {
+     "d": "2026-06-24",
+     "t": "Service resumes early Wednesday after about two hours."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/deutsche-bahn-railroad-gsmr-outage"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/194117/security/one-railway-radio-outage-stopped-trains-across-germany-and-nobody-knew-why.html"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": null,
+   "vector": "technical",
+   "vector_detail": "GSM-R railway radio malfunction",
+   "restored": "2026-06-24",
+   "duration_h": 2,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "rail"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "DE"
+   ]
+  },
+  {
+   "id": "db-ddos-2026",
+   "title": "DDoS attack disrupts Deutsche Bahn ticketing and timetables",
+   "org": "Deutsche Bahn",
+   "type": "attack",
+   "gov": false,
+   "sector": "Transportation",
+   "ci": "Transportation",
+   "place": "Berlin, Germany",
+   "lat": 52.525,
+   "lon": 13.369,
+   "start": "2026-02-17",
+   "last": "2026-02-18",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "A distributed denial-of-service attack knocked out Deutsche Bahn's website, ticket sales and timetable information for several hours. Trains kept running.",
+   "impact": "Online ticketing and journey information unavailable for several hours.",
+   "timeline": [
+    {
+     "d": "2026-02-17",
+     "t": "DDoS hits the railway's website and digital services."
+    },
+    {
+     "d": "2026-02-18",
+     "t": "Deutsche Bahn discloses the attack; services restored."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Arab News (AFP)",
+     "u": "https://www.arabnews.pk/node/2633547"
+    },
+    {
+     "n": "INCIBE-CERT",
+     "u": "https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/digital-services-restored-after-cyberattack-german-rail-network"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "ddos",
+   "vector_detail": "Traffic flood against web services",
+   "restored": "2026-02-18",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "rail",
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "DE"
+   ]
+  },
+  {
+   "id": "atns-2026",
+   "title": "Ransomware found in South Africa's air traffic agency systems",
+   "org": "Air Traffic and Navigation Services (ATNS)",
+   "type": "attack",
+   "gov": true,
+   "sector": "Transportation",
+   "ci": "Transportation",
+   "place": "Johannesburg, South Africa",
+   "lat": -26.139,
+   "lon": 28.246,
+   "start": "2026-09-26",
+   "last": "2026-09-26",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "South Africa's state air traffic agency brought in forensic investigators after preliminary findings pointed to ransomware in an operational-technology network. The agency said the attack could have halted commercial aviation.",
+   "impact": "No flight stoppage reported. Investigation under way.",
+   "timeline": [
+    {
+     "d": "2026-09-26",
+     "t": "ATNS confirms it is investigating a cyberattack; ransomware found in an OT environment."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TimesLIVE / Sunday Times",
+     "u": "https://www.timeslive.co.za/news/business/2026-09-26-air-traffic-agency-probes-cyberattack/"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://darkreading.com/cyberattacks-data-breaches/south-africa-help-cyberattack-air-traffic-control"
+    }
+   ],
+   "extra": [],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ZA"
+   ]
+  },
+  {
+   "id": "cartrack-2026",
+   "title": "Ransomware hits vehicle-tracking firm Cartrack",
+   "org": "Cartrack",
+   "type": "attack",
+   "gov": false,
+   "sector": "IT",
+   "ci": null,
+   "place": "Johannesburg, South Africa",
+   "lat": -26.146,
+   "lon": 28.041,
+   "start": "2026-08-26",
+   "last": "2026-09-15",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Cartrack confirmed a ransomware attack on Aug 26. The Dire Wolf group listed it on its leak site and claimed 500 GB of data.",
+   "impact": "Company has about 2.2 million subscribers; how much customer data was taken isn't confirmed.",
+   "timeline": [
+    {
+     "d": "2026-08-26",
+     "t": "Ransomware attack confirmed."
+    },
+    {
+     "d": "2026-09-15",
+     "t": "TimesLIVE reports on the breach amid a run of South African incidents; Dire Wolf claims 500 GB."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TimesLIVE",
+     "u": "https://www.timeslive.co.za/news/sci-tech/2026-09-15-cyberattacks-put-south-africans-personal-data-in-the-spotlight/"
+    },
+    {
+     "n": "MyBroadband",
+     "u": "https://mybroadband.co.za/news/security/666362-top-vehicle-tracking-company-in-south-africa-with-2-2-million-subscribers-hit-by-cyberattack.html"
+    }
+   ],
+   "extra": [],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Dire Wolf",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ZA"
+   ]
+  },
+  {
+   "id": "hungry-lion-2026",
+   "title": "MeduzaLocker demands $50,000 from Hungry Lion",
+   "org": "Hungry Lion",
+   "type": "attack",
+   "gov": false,
+   "sector": "Food & agriculture",
+   "ci": null,
+   "place": "Cape Town, South Africa",
+   "lat": -33.925,
+   "lon": 18.424,
+   "start": "2026-08-27",
+   "last": "2026-08-27",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "claimed",
+   "severity": 1,
+   "summary": "The MeduzaLocker ransomware group listed the fast-food chain, which runs 111 outlets across eight southern African countries, and demanded $50,000. The same group was behind the Courier Guy breach.",
+   "impact": "Extent of any disruption or data theft not confirmed by the company.",
+   "timeline": [
+    {
+     "d": "2026-08-27",
+     "t": "MeduzaLocker lists Hungry Lion with a $50,000 demand."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Daily Maverick",
+     "u": "https://dailymaverick.co.za/article/2026-08-27-hungry-lion-latest-victim-in-concerning-rise-of-cyberattacks"
+    }
+   ],
+   "extra": [],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "MeduzaLocker",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": 50000,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ZA"
+   ]
+  },
+  {
+   "id": "uae-csc-2026",
+   "title": "UAE says it stopped coordinated attacks on aviation, energy and education",
+   "org": "UAE Cyber Security Council",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Abu Dhabi, UAE",
+   "lat": 24.453,
+   "lon": 54.377,
+   "start": "2026-08-10",
+   "last": "2026-08-10",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "The council said national teams detected advanced, coordinated intrusion attempts against the aviation, energy and education sectors and contained them before they reached their goals. It was the second major campaign in two months; a July attempt was linked to Iran.",
+   "impact": "No disruption to critical services, the council says.",
+   "timeline": [
+    {
+     "d": "2026-08-10",
+     "t": "Council statement via WAM: attacks contained before disrupting vital systems."
+    }
+   ],
+   "sources": [
+    {
+     "n": "AGBI",
+     "u": "https://www.agbi.com/cybersecurity/2026/08/uae-thwarts-cyberattacks-on-aviation-energy-and-education/"
+    },
+    {
+     "n": "Emirates 24|7",
+     "u": "https://emirates247.com/uae/uae-thwarts-coordinated-cyberattacks-targeting-aviation-energy-and-education-sectors/4387"
+    }
+   ],
+   "extra": [],
+   "region": "Middle East",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Not named (a July attempt was linked to Iran)",
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "AE"
+   ]
+  },
+  {
+   "id": "noname-denmark-2025",
+   "title": "Pro-Russian DDoS wave hits Danish sites around local elections",
+   "org": "Danish government, parties and municipalities",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Copenhagen, Denmark",
+   "lat": 55.676,
+   "lon": 12.568,
+   "start": "2025-11-17",
+   "last": "2025-11-21",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "NoName057(16) took Danish government, political party, municipal and defence websites offline temporarily around the November municipal elections. Denmark's military intelligence service later confirmed the group was responsible.",
+   "impact": "Websites briefly unreachable; most restored quickly and the elections weren't disrupted.",
+   "timeline": [
+    {
+     "d": "2025-11-17",
+     "t": "DDoS attacks begin against Danish public sites.",
+     "approx": true
+    },
+    {
+     "d": "2025-11-21",
+     "t": "Government and defence sites reported knocked offline during the week."
+    }
+   ],
+   "sources": [
+    {
+     "n": "GCN",
+     "u": "https://gcn.com/pro-russia-ddos-noname05716-danish-attack/13836/"
+    },
+    {
+     "n": "The Moscow Times",
+     "u": "https://www.themoscowtimes.com/2026/07/22/pro-russian-hacker-group-gamifies-cyberattacks-on-europe-with-crypto-rewards-investigation"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "NoName057(16) (Danish military intelligence)",
+   "actor_conf": "official",
+   "vector": "ddos",
+   "vector_detail": "Volunteer botnet (DDoSia)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "DK"
+   ]
+  },
+  {
+   "id": "la-poste-ddos-2025",
+   "title": "Suspected DDoS knocks La Poste and its bank offline",
+   "org": "La Poste / La Banque Postale",
+   "type": "attack",
+   "gov": true,
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "place": "Paris, France",
+   "lat": 48.857,
+   "lon": 2.352,
+   "start": "2025-12-22",
+   "last": "2025-12-23",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "France's national postal service said a suspected distributed denial-of-service attack took its online services and banking arm offline on Monday, days before Christmas.",
+   "impact": "Parcel tracking and online banking unavailable during peak holiday shipping.",
+   "timeline": [
+    {
+     "d": "2025-12-22",
+     "t": "La Poste announces the outage and points to a suspected DDoS."
+    },
+    {
+     "d": "2025-12-23",
+     "t": "TechCrunch reports on the disruption."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2025/12/23/frances-postal-and-banking-services-disrupted-by-suspected-ddos-attack/"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "ddos",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos",
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "FR"
+   ]
+  },
+  {
+   "id": "ncsc-hacktivist-2026",
+   "title": "UK warns of steady pro-Russian DDoS on councils and infrastructure",
+   "org": "UK local government and CI operators",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "London, UK",
+   "lat": 51.507,
+   "lon": -0.128,
+   "start": "2026-01-19",
+   "last": "2026-01-20",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "The National Cyber Security Centre issued an alert on persistent denial-of-service attacks against UK local councils and critical infrastructure by Russia-aligned hacktivists, naming NoName057(16).",
+   "impact": "Websites knocked offline and services disabled at targeted bodies; NCSC urged councils to harden DoS defences.",
+   "timeline": [
+    {
+     "d": "2026-01-19",
+     "t": "NCSC alert on continued hacktivist DDoS against UK organisations."
+    },
+    {
+     "d": "2026-01-20",
+     "t": "Security Affairs and others report the warning."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/uk-govt-warns-about-ongoing-russian-hacktivist-group-attacks/"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/187095/hacktivism/uk-ncsc-warns-of-russia-linked-hacktivists-ddos-attacks.html"
+    }
+   ],
+   "extra": [],
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "NoName057(16) and other Russia-aligned groups (NCSC)",
+   "actor_conf": "official",
+   "vector": "ddos",
+   "vector_detail": "Volunteer botnet (DDoSia)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "GB"
+   ]
+  },
+  {
+   "id": "iran-war-ddos-2026",
+   "title": "Hacktivists launch DDoS wave as Iran war begins",
+   "org": "Government, bank and military sites in 16 countries",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Middle East and allies",
+   "lat": null,
+   "lon": null,
+   "start": "2026-02-28",
+   "last": "2026-03-09",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "claimed",
+   "severity": 2,
+   "summary": "Within days of the US and Israeli strikes on Iran, hacktivist groups claimed 149 DDoS attacks against 110 organizations in 16 countries. Pro-Iran groups claimed hits on military and government sites in Bahrain and Saudi Arabia, among others.",
+   "impact": "Mostly brief website outages; many claims unverified.",
+   "timeline": [
+    {
+     "d": "2026-02-28",
+     "t": "First DDoS claim (Hider Nex) as strikes begin."
+    },
+    {
+     "d": "2026-03-09",
+     "t": "Intel 471 reports a sustained level of DDoS claims."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/03/149-hacktivist-ddos-attacks-hit-110.html"
+    },
+    {
+     "n": "Intel 471",
+     "u": "https://www.intel471.com/blog/israeli-us-strikes-against-iran-triggers-a-surge-in-hacktivist-activity"
+    }
+   ],
+   "extra": [],
+   "region": "Global / multi-region",
+   "affected": 110,
+   "affected_unit": "organizations",
+   "affected_q": "approx",
+   "actor": "Pro-Iran and allied hacktivist groups",
+   "actor_conf": "claimed",
+   "vector": "ddos",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": []
+  },
+  {
+   "id": "ngcert-ddos-2026",
+   "title": "Nigeria's CERT warns of sustained DDoS wave on critical services",
+   "org": "Nigerian government and critical-sector platforms",
+   "type": "attack",
+   "gov": true,
+   "sector": "Multiple",
+   "ci": "Multiple",
+   "place": "Abuja, Nigeria",
+   "lat": 9.076,
+   "lon": 7.398,
+   "start": "2026-05-02",
+   "last": "2026-05-03",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "ngCERT issued a nationwide alert that a sustained and intensifying wave of DDoS attacks, using botnets, amplification and known flaws, was disrupting digital infrastructure. It came weeks after the data protection commission warned of coordinated threats to the financial system.",
+   "impact": "Government and private platforms at risk of being knocked offline; no specific victims listed.",
+   "timeline": [
+    {
+     "d": "2026-05-02",
+     "t": "ngCERT DDoS alert reported by Nairametrics and The Guardian Nigeria."
+    },
+    {
+     "d": "2026-05-03",
+     "t": "ngCERT advisory ngCERT-2026-040007 on escalating attacks on Nigerian organisations."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Nairametrics",
+     "u": "https://nairametrics.com/2026/05/02/ngcert-warns-of-escalating-ddos-attacks-targeting-nigerias-critical-infrastructure/"
+    },
+    {
+     "n": "The Guardian Nigeria",
+     "u": "https://guardian.ng/news/fg-alerts-citizens-organisations-to-escalating-ddos-attacks-targeting-critical-infrastructure/"
+    },
+    {
+     "n": "ngCERT advisory",
+     "u": "https://csirt.ncc.gov.ng/index.php/resources/security-advisories/420-ngcert-security-advisory-on-escalating-cybersecurity-threats-and-ongoing-attacks-targeting-organisations-in-nigeria"
+    }
+   ],
+   "extra": [],
+   "region": "Africa",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "ddos",
+   "vector_detail": "Botnets, amplification and known vulnerabilities",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "NG"
+   ]
+  },
+  {
+   "id": "mexico-chronus-2026",
+   "title": "Chronus leak exposes data on 36 million people in Mexico",
+   "org": "SAT, IMSS, SEP, health ministry, state and local governments",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Mexico City, Mexico",
+   "lat": 19.433,
+   "lon": -99.133,
+   "start": "2026-01-25",
+   "last": "2026-02-10",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 3,
+   "summary": "In late January a group calling itself Chronus (or Cronus) hacked and leaked 2.3 TB of data from federal agencies including the tax service, social security institute and education ministry, plus state and municipal governments and political parties.",
+   "impact": "More than 36 million people affected, according to the report.",
+   "timeline": [
+    {
+     "d": "2026-01-25",
+     "t": "Chronus leaks 2.3 TB of Mexican government data.",
+     "approx": true
+    },
+    {
+     "d": "2026-02-10",
+     "t": "TV Azteca report details the agencies hit.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "TV Azteca",
+     "u": "https://tvazteca.brightspotcdn.com/8d/ae/893354374e8595fee4e1f3b8f388/ciberataque-filtro-datos-de-instituciones-federales-estatales-y-partidistas-en-mexico-vf-2.pdf"
+    }
+   ],
+   "extra": [],
+   "region": "North America",
+   "affected": 36000000,
+   "affected_unit": "people",
+   "affected_q": "min",
+   "actor": "Chronus",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "MX"
+   ]
+  },
+  {
+   "id": "mexico-ai-hack-2026",
+   "title": "Hacker uses AI to steal data from Mexico's tax and election agencies",
+   "org": "SAT, INE, state governments, CDMX registry, Monterrey water utility",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Mexico City, Mexico",
+   "lat": 19.42,
+   "lon": -99.15,
+   "extra": [
+    [
+     25.686,
+     -100.316,
+     "Monterrey water and drainage"
+    ]
+   ],
+   "start": "2026-02-25",
+   "last": "2026-02-25",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Bloomberg, citing security firm Gambit, reported that a hacker used Anthropic's Claude to help break into Mexico's federal tax authority and electoral institute, four state governments, Mexico City's civil registry and Monterrey's water and drainage utility.",
+   "impact": "Government data stolen; most agencies didn't respond to requests for comment.",
+   "timeline": [
+    {
+     "d": "2026-02-25",
+     "t": "Bloomberg reports the breaches, citing Gambit Security."
+    }
+   ],
+   "sources": [
+    {
+     "n": "El Financiero (Bloomberg)",
+     "u": "https://www.elfinanciero.com.mx/bloomberg/2026/02/25/como-fue-el-robo-de-informacion-a-dependencias-del-gobierno-con-ayuda-de-claude-plataforma-con-ia/"
+    }
+   ],
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Unnamed individual (per Gambit Security)",
+   "actor_conf": "assessed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Researchers at Gambit Security say the hacker used Anthropic's Claude to help plan and carry out the intrusions.",
+   "ai_conf": "assessed",
+   "countries": [
+    "MX"
+   ]
+  }
+ ]
+}
