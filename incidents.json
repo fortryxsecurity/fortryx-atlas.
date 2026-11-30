@@ -1,8 +1,234 @@
 {
- "updated": "2026-11-30T09:14:47-05:00",
+ "updated": "2026-11-30T17:41:31-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
+  {
+   "id": "vcenter-armory-castle-2026",
+   "title": "China-linked Armory Castle exploits critical VMware vCenter flaw since September",
+   "org": "Broadcom (VMware vCenter customers)",
+   "type": "breach",
+   "gov": false,
+   "sector": "IT / virtualization software",
+   "place": "Palo Alto, California, US",
+   "lat": 37.4419,
+   "lon": -122.143,
+   "start": "2026-09-01",
+   "last": "2026-11-20",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Google's Mandiant team reports that a suspected China-nexus espionage group it calls Armory Castle has been exploiting an authentication-bypass flaw in VMware vCenter (CVE-2026-123890, CVSS 9.8) since early September. Broadcom shipped fixes on Nov. 19 and CISA added the flaw to its exploited-vulnerabilities list on Nov. 20.",
+   "impact": "No victim organization is named. The intrusion reportedly began with an exploited BeyondTrust Remote Support flaw (CVE-2026-102764), then moved to internal Linux systems and VMware infrastructure. Broadcom lists no workaround; unsupported vSphere 6.5, 6.7 and 7.0 should be presumed affected.",
+   "timeline": [
+    {
+     "d": "2026-09-01",
+     "t": "Exploitation of the vCenter flaw begins, per Mandiant's report.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Broadcom publishes advisory VMSA-2026-0009 with fixes for the vCenter authentication bypass and four lower-severity flaws; BleepingComputer and The Hacker News report Mandiant's findings and attribute the activity to Armory Castle (formerly UNC5221)."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "CISA adds CVE-2026-123890 to its Known Exploited Vulnerabilities catalog."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
+    },
+    {
+     "n": "CISA Known Exploited Vulnerabilities catalog (kev-data)",
+     "u": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "ci": "IT",
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Armory Castle (formerly UNC5221)",
+   "actor_conf": "assessed",
+   "vector": "vulnerability",
+   "vector_detail": "Initial access reportedly through BeyondTrust Remote Support auth bypass CVE-2026-102764, then VMware vCenter authentication bypass CVE-2026-123890 for access to virtualization infrastructure.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-123890",
+    "CVE-2026-102764"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "wolters-kluwer-direwolf",
+   "title": "Wolters Kluwer investigates incident after Direwolf extortion group claims 17.9 TB",
+   "org": "Wolters Kluwer",
+   "type": "breach",
+   "gov": false,
+   "sector": "Information services / software",
+   "place": "Alphen aan den Rijn, Netherlands",
+   "lat": 52.129,
+   "lon": 4.657,
+   "start": "2026-11-27",
+   "last": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "The Direwolf extortion group listed Wolters Kluwer on its leak site on Nov. 27, claiming about 17.9 TB of source code, contracts, legal documents and customer data. The company says it is aware of a potential incident, is investigating urgently with outside specialists, and that all systems used by it and its customers are working.",
+   "impact": "No service disruption reported. Wolters Kluwer says it will contact customers directly if they are affected; the claimed data is unverified and Direwolf published no proof files, per Cyber Daily.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "Direwolf lists Wolters Kluwer on its leak site, claiming 17.92 TB across 13 datasets."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Cyber Daily: a spokesperson confirms the company is aware of a potential incident and is investigating; business continues as normal. The company has not said what data, if any, was taken or whether its Australian arm is involved."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Cyber Daily",
+     "u": "https://cyberdaily.au/security/14509-exclusive-wolters-kluwer-investigating-potential-cyber-incident-following-ransomware-claims"
+    }
+   ],
+   "ci": null,
+   "region": "Europe",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Direwolf",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "NL"
+   ]
+  },
+  {
+   "id": "msft-agent-framework-pypi",
+   "title": "Microsoft's Agent Framework Python package hijacked on PyPI to steal credentials",
+   "org": "Microsoft",
+   "type": "attack",
+   "gov": false,
+   "sector": "Software / AI developer tools",
+   "place": "Redmond, Washington, US",
+   "lat": 47.674,
+   "lon": -122.121,
+   "start": "2026-11-17",
+   "last": "2026-11-30",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Two poisoned releases (1.26.1 and 1.26.2) of Microsoft's agent-framework Python package were uploaded to PyPI on Nov. 17 and carried a credential stealer that ran at Python startup. PyPI quarantined and removed both versions, but Microsoft is still keeping the project's code repository offline as a precaution, with no date for bringing it back.",
+   "impact": "Anyone who installed the two versions is told to treat the host or CI job as compromised and rotate every credential it could reach. The package gets roughly 200,000 downloads a month; no count of affected installs is public. Other Microsoft Agent Framework Python and .NET packages and Semantic Kernel were not affected, per The Register.",
+   "timeline": [
+    {
+     "d": "2026-11-17",
+     "t": "Versions 1.26.1 and 1.26.2 of the agent-framework package appear on PyPI within minutes of each other and are quarantined; the second was uploaded while the attacker still had publishing access."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "BleepingComputer and The Register report the compromise. The malware reads cloud, CI and developer credentials and sends them to an attacker-controlled web endpoint; Socket, StepSecurity and OX Security are credited with catching it."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Microsoft says both bad versions are removed from PyPI, keeps the repository offline until it can confirm it is safe, tells users to rotate credentials, rebuild from a clean image and pin to 1.26.0, and says the framework has not been discontinued."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The Register: the repository is still offline with no restoration date. No report explains how the attacker got PyPI publishing rights and no actor is named; no CVE has been assigned."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/19/microsoft-agent-framework-package-pypi-compromised/"
+    },
+    {
+     "n": "CSO Online",
+     "u": "https://www.csoonline.com/article/4250156/attackers-hijack-microsofts-agent-framework-package-to-steal-azure-and-ci-credentials.html"
+    }
+   ],
+   "ci": "IT",
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Attacker obtained publishing access to the package on PyPI (how is not explained); malicious code ran through a .pth startup hook. No CVE named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
   {
    "id": "usaf-cloud-one",
    "title": "Hackers breach US Air Force's Cloud One platform",
@@ -139,6 +365,10 @@
     {
      "d": "2026-11-30",
      "t": "Monday morning: State Pension, Universal Credit and PIP online services are still offline and outside access to the portals stays suspended. Extra staff are on phone lines for urgent queries; DWP says it expects payments to go out as normal and no personal details are thought to have been accessed."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Northern Ireland's Department for Communities publishes an outage FAQ confirming that DWP systems also used to pay benefits and pensions in Northern Ireland were taken offline, and says new claims that cannot be made online now can be backdated where appropriate once services return. Inside Housing reports social landlords are still locked out of the Universal Credit landlord portal with no effective manual workaround."
     }
    ],
    "sources": [
@@ -197,6 +427,14 @@
     {
      "n": "BusinessCloud",
      "u": "https://businesscloud.co.uk/news/dwp-portals-remain-down-after-cyber-attack/"
+    },
+    {
+     "n": "Department for Communities (Northern Ireland)",
+     "u": "https://communities-ni.gov.uk/articles/dwp-online-services-outage-faqs"
+    },
+    {
+     "n": "Inside Housing",
+     "u": "https://insidehousing.co.uk/news/social-landlords-tell-of-service-impact-following-dwp-cyberattack-99937"
     }
    ],
    "ci": "Government",
@@ -4528,7 +4766,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers used for initial access to steal stored secrets (credentials, client secrets, keys); no CVE published",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) used for initial access to steal stored secrets (access tokens, client secrets, keys and Named Values); Microsoft notified customers privately through Azure Service Health advisory MZK9-GH0 and assigned no CVE. Classic Consumption and APIM v2 tiers were not affected.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4601,6 +4839,10 @@
     {
      "n": "NSM (Norwegian National Security Authority)",
      "u": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"
     }
    ],
    "region": "Europe",
@@ -4619,7 +4861,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers used for initial access to steal stored secrets (credentials, client secrets, keys); no CVE published",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) used for initial access to steal stored secrets (access tokens, client secrets, keys and Named Values); Microsoft notified customers privately through Azure Service Health advisory MZK9-GH0 and assigned no CVE. Classic Consumption and APIM v2 tiers were not affected.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4676,6 +4918,10 @@
     {
      "n": "NSM (Norwegian National Security Authority)",
      "u": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"
     }
    ],
    "region": "Europe",
@@ -13985,6 +14231,10 @@
     {
      "d": "2026-11-30",
      "t": "App problems start just after 9am UK time according to Downdetector; HSBC acknowledges technical issues on X. No fix reported yet."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The Independent: HSBC's service status page shows mobile and online banking running as usual and describes the problem as limited, with not all customers affected; customers still report error messages and being unable to see pay or move money. No fix has been announced."
     }
    ],
    "sources": [
@@ -13995,6 +14245,308 @@
    ],
    "region": "Europe",
    "last": "2026-11-30"
+  },
+  {
+   "id": "rsa-alabama-cyberattack",
+   "title": "Alabama state pension system pulls member portal offline after attempted cyberattack",
+   "org": "Retirement Systems of Alabama (RSA)",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government / public pensions",
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Montgomery, Alabama, US",
+   "lat": 32.3757,
+   "lon": -86.3023,
+   "start": "2026-11-30",
+   "last": "2026-11-30",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The Retirement Systems of Alabama, which runs retirement plans for state and local public employees, said it identified an attempted cyberattack on Monday and temporarily took its Member Online Services website offline while it put extra security measures in place. RSA says it has not found unauthorized access to personal or financial information and has not said how the attempt was made.",
+   "impact": "Members cannot use the Member Online Services portal while it is down. RSA is telling members to ignore unexpected emails asking them to reset passwords or verify account details, and not to click links in them. The agency said it had no immediate information on where the attempt came from.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "RSA identifies an attempted cyberattack and temporarily takes the Member Online Services website offline while security measures are implemented; it urges members not to respond to unexpected password-reset or account-verification emails."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Alabama Reflector reports RSA legislative counsel Neah Scott saying the attempt asked members to reset their passwords, which is why staff pulled the member site down. RSA has not confirmed any compromise of member data and says it has no immediate information on the source."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Alabama Reflector",
+     "u": "https://alabamareflector.com/2026/11/30/retirement-systems-of-alabama-targeted-in-cyberattack/"
+    },
+    {
+     "n": "WSFA 12 News",
+     "u": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/"
+    },
+    {
+     "n": "WAFF 48",
+     "u": "https://www.waff.com/video/2026/11/30/retirement-systems-alabama-takes-system-offline-after-attempted-cyberattack/"
+    },
+    {
+     "n": "Yellowhammer News",
+     "u": "https://yellowhammernews.com/retirement-systems-of-alabama-takes-system-offline-after-attempted-cyberattack/"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "andorra-gov-police-websites",
+   "title": "Andorra keeps government and police websites offline after defacement and intrusion attempt",
+   "org": "Govern d'Andorra and Policia d'Andorra",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "Europe",
+   "countries": [
+    "AD"
+   ],
+   "place": "Andorra la Vella, Andorra",
+   "lat": 42.5063,
+   "lon": 1.5218,
+   "start": "2026-11-28",
+   "last": "2026-11-30",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Andorra's national police website was defaced over the weekend with an image of a pig in police uniform and a message signed \"Gothic Panda\"; the website of the newspaper Diari d'Andorra was altered the same way and restored within hours. Andorran authorities then took several official websites offline as a precaution after detecting an unsuccessful attempt to gain unauthorized access, and the sites were still down on Monday.",
+   "impact": "The main government portal, the agenda.ad site and the police website remained disconnected or showing maintenance pages two days on, with no official forecast for their return. Police said the page was still being reviewed in full. The same \"Gothic Panda\" signature appeared in the attack on the Czech citizen portal the following day, but no authority has attributed either incident.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "The Policia d'Andorra website is defaced with an image of a pig in a police uniform and a message signed \"Gothic Panda\"; the Diari d'Andorra news site is altered in the same campaign and is back up within hours."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Andorran authorities take several government websites offline as a precaution after detecting an unsuccessful attempt to gain unauthorized access.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Two days on, the government portal, agenda.ad and the police site are still disconnected or serving maintenance pages, with no official estimate for restoration; police say the site is still being thoroughly reviewed. Reporting notes it is unclear whether the Andorran, Czech and Portuguese incidents share the same attackers."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/czechia-cyberattack-europe-hackers"
+    },
+    {
+     "n": "Digital Andorra",
+     "u": "https://digitalandorra.com/successos/els-webs-del-govern-dandorra-i-de-la-policia-continuen-desconnectats-dos-dies-despres-del-ciberatac/"
+    },
+    {
+     "n": "Altaveu",
+     "u": "https://www.altaveu.com/actualitat/societat/govern-policia-mantenen-seus-llocs-web-inactius_81739_102.html"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Unattributed; the defacement was signed \"Gothic Panda\"",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "cairn-monai-label-zeroday",
+   "title": "Autonomous AI agents find and exploit a MONAI Label zero-day, now on CISA’s exploited list",
+   "org": "Project MONAI (MONAI Label) users; unnamed East Asian university",
+   "type": "breach",
+   "gov": false,
+   "sector": "Medical imaging software / higher education",
+   "ci": null,
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Global",
+   "lat": null,
+   "lon": null,
+   "start": "2026-09-08",
+   "last": "2026-11-23",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Amazon Threat Intelligence reported that AI agents running the open-source Cairn framework discovered and exploited a previously unknown path-traversal flaw in MONAI Label, a medical-imaging annotation server, against a university in East Asia. Amazon assesses with moderate confidence that a suspected China-linked operator ran the agents, which went from first mapping the server to writing arbitrary files on it in about 11 minutes and then obtained root.",
+   "impact": "At least one internet-facing university research server was fully compromised. The flaw, CVE-2026-133968 (CVSS 9.8), affects MONAI Label 0.8.5 and earlier and is fixed in 0.8.6; CISA added it to the Known Exploited Vulnerabilities catalog on Nov. 23 with a Nov. 26 federal patch deadline. Amazon found the operator's Cairn server because it was exposed on the internet without authentication.",
+   "timeline": [
+    {
+     "d": "2026-09-08",
+     "t": "The roughly 48-hour operation begins: Cairn agents probe internet-facing MONAI Label servers at East Asian universities and reach arbitrary file write on one about 11 minutes after first mapping it, then escalate to root.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Amazon Threat Intelligence discovers the operator's Cairn command server, which was reachable on the internet with no authentication."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "MONAI Label maintainers ship 0.8.6 with a fix for the path-traversal flaw."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Amazon publishes its account of the campaign; BleepingComputer reports that the agents found and exploited the flaw as a zero-day and that Amazon attributes the activity to a suspected China-linked operator with moderate confidence."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "CISA adds CVE-2026-133968 to its Known Exploited Vulnerabilities catalog, naming a Nov. 26 remediation deadline for federal agencies."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/"
+    },
+    {
+     "n": "Cloud Security Alliance (research note)",
+     "u": "https://labs.cloudsecurityalliance.org/research/csa-research-note-monai-label-agent-discovered-zero-day-2026/"
+    },
+    {
+     "n": "CISA Known Exploited Vulnerabilities catalog (kev-data)",
+     "u": "https://raw.githubusercontent.com/cisagov/kev-data/main/known_exploited_vulnerabilities.json"
+    }
+   ],
+   "topics": [],
+   "cves": [
+    "CVE-2026-133968"
+   ],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Autonomous agents running the open-source Cairn framework found the MONAI Label zero-day and exploited it without a human in the loop; the operator reportedly gave them only the goal of obtaining shell access.",
+   "ai_conf": "assessed",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Suspected China-linked operator running Cairn agents",
+   "actor_conf": "assessed",
+   "vector": "vulnerability",
+   "vector_detail": "Initial access by path traversal in MONAI Label (CVE-2026-133968, CVSS 9.8), used to write arbitrary files to an internet-facing annotation server, followed by escalation to root. Fixed in MONAI Label 0.8.6.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "sa-home-loans-breach-nov2026",
+   "title": "SA Home Loans reports a second breach in three months, with customer bank details exposed",
+   "org": "SA Home Loans",
+   "type": "breach",
+   "gov": false,
+   "sector": "Mortgage lending",
+   "ci": "Financial services",
+   "region": "Africa",
+   "countries": [
+    "ZA"
+   ],
+   "place": "Umhlanga Ridge, KwaZulu-Natal, South Africa",
+   "lat": -29.7272,
+   "lon": 31.0828,
+   "start": "2026-11-13",
+   "last": "2026-11-25",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "South Africa's largest specialist mortgage lender told customers that an unknown third party gained unauthorized access to some of its internal systems, including one used for collections, on 13 November 2026. Names, bank account numbers, branch codes and some details of payments the lender made may have been exposed. It is the company's second breach in about three months.",
+   "impact": "SA Home Loans says it contained the incident, removed the attacker's access, brought in independent forensic specialists and stepped up monitoring, and that it has no evidence home loan accounts were altered or that customers lost money. It has not said how many customers are affected or how the intruder got in, and has warned customers to check statements and dispute unfamiliar debit orders, since a name, account number and branch code can be enough to attempt a fraudulent debit.",
+   "timeline": [
+    {
+     "d": "2026-11-13",
+     "t": "Unauthorized access by an unknown third party is detected; affected systems include one used for collections."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "The lender notifies customers and the breach is reported by ITWeb, TechCentral and MyBroadband, which note it is the second incident in about three months after the September breach of compliance vendor RelyComply. SA Home Loans says it notified South Africa's Information Regulator and law enforcement."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ITWeb",
+     "u": "https://www.itweb.co.za/article/sa-home-loans-hit-by-second-data-breach/j5alrvQAXBzvpYQk"
+    },
+    {
+     "n": "TechCentral",
+     "u": "https://techcentral.co.za/sa-home-loans-data-breach/288689/"
+    },
+    {
+     "n": "MyBroadband",
+     "u": "https://mybroadband.co.za/news/security/679913-south-african-home-loans-giant-hit-by-second-data-breach-in-3-months-with-customer-bank-account-details-exposed.html"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Reported to South Africa's Information Regulator and to law enforcement."
   }
  ],
  "field_notes": {
