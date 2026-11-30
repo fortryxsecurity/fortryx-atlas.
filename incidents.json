@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:08:00-05:00",
+ "updated": "2026-11-29T21:11:13-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -8191,6 +8191,10 @@
     {
      "d": "2026-11-23",
      "t": "Plan blanc triggered and several days of disruption expected; RCI reports the Paris prosecutor has opened an investigation."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Santé publique France's weekly bulletin says the attack stopped the CHU's emergency and hospitalisation data reaching the national surveillance system for Nov 16-22, so bronchiolitis, flu and COVID-19 trends at the hospital can't be tracked; the Basse-Terre hospital, spared by the attack, is still reporting."
     }
    ],
    "sources": [
@@ -8209,10 +8213,14 @@
     {
      "n": "Ouest-France",
      "u": "https://www.ouest-france.fr/societe/cyberattaque/reportage-on-a-lhabitude-de-faire-face-apres-la-cyberattaque-du-chu-de-guadeloupe-les-employes-sont-revenus-au-temps-du-papier-d28ee442-e882-11f1-b706-1d273d1ab155"
+    },
+    {
+     "n": "RCI",
+     "u": "https://rci.fm/guadeloupe/infos/Sante/Bronchiolite-grippe-et-COVID-19-la-surveillance-sanitaire-freinee-par-la-cyberattaque"
     }
    ],
    "region": "North America",
-   "last": "2026-11-23"
+   "last": "2026-11-27"
   },
   {
    "affected": null,
@@ -10899,6 +10907,186 @@
     }
    ],
    "last": "2026-11-27"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2026-11-19",
+   "duration_h": 216,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "poland-epuap",
+   "title": "Cyberattack forces Poland's ePUAP e-government platform offline",
+   "org": "Ministry of Digital Affairs / Central Informatics Centre (COI) - ePUAP",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "Europe",
+   "countries": [
+    "PL"
+   ],
+   "place": "Warsaw, Poland",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "start": "2026-11-10",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Poland's Digital Affairs Minister Krzysztof Gawkowski said on Nov 10 that an attack on ePUAP, the national e-government platform, had been detected and stopped, and the system was partly taken offline as a precaution. He later said the attack came from abroad and that logs showed preparation for a wider operation meant to paralyse public administration in December; no perpetrator was named. The ministry says full functionality returned on Nov 19.",
+   "impact": "ePUAP electronic mailboxes between citizens and public offices and many e-forms were unavailable for days, and the Trusted Profile, e-signature and national node were briefly taken down overnight Nov 14-15 for work. The ministry, NASK and the ABW internal security agency found no sign the attack spread beyond the identified area, and no data theft has been reported.",
+   "timeline": [
+    {
+     "d": "2026-11-10",
+     "t": "Gawkowski posts on X that an attack on ePUAP was detected and stopped, stability restored and part of the system restricted as a precaution; the ABW internal security agency is brought in. He says the Central Informatics Centre's infrastructure is safe."
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Gawkowski says the attack came from abroad and was part of a broader plan to switch the system off during the December peak; no country or group is named. ePUAP mailboxes still unavailable to citizens and offices."
+    },
+    {
+     "d": "2026-11-14",
+     "t": "Trusted Profile, e-signature and the national node taken offline from 18:00 Saturday to 07:00 Sunday for restoration work; ePUAP still limited."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "COI says the main stage of restoring e-services is complete after a transitional solution brought back much of ePUAP on Nov 15; transactional services available through mObywatel, remaining functions still being restored."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Ministry of Digital Affairs says ePUAP is back to full functionality after a staged, security-tested restart and apologises for the long outage. Analysis with NASK and ABW found no sign the attack extended beyond the identified area; monitoring stays heightened."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/poland-shuts-down-government-services-platform-cyberattack"
+    },
+    {
+     "n": "PAP Samorząd",
+     "u": "https://samorzad.pap.pl/kategoria/e-urzad/udaremniono-cyberatak-na-epuap-trwa-przerwa-w-dostepie-do-systemu"
+    },
+    {
+     "n": "TVN24 Biznes",
+     "u": "https://tvn24.pl/biznes/z-kraju/chcieli-zrobic-polsce-krzywde-proba-cyberataku-na-system-epuap-st9336000"
+    },
+    {
+     "n": "CyberDefence24",
+     "u": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-epuap-mial-sparalizowac-polska-administracje-gawkowski-przyszedl-z-zagranicy"
+    },
+    {
+     "n": "Prawo.pl (PAP)",
+     "u": "https://www.prawo.pl/prawo/w-weekend-dostep-do-epuap-jest-ograniczony,1557538.html"
+    },
+    {
+     "n": "Antyweb",
+     "u": "https://antyweb.pl/wazny-komunikat-dla-milionow-polakow-wracaja-kluczowe-uslugi"
+    },
+    {
+     "n": "GSMONLINE (citing Ministry of Digital Affairs)",
+     "u": "https://gsmonline.pl/artykuly/koniec-utrudnien-z-epuap-po-cyberataku"
+    }
+   ],
+   "last": "2026-11-19"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Malware (type not disclosed)",
+   "restored": "2026-11-17",
+   "duration_h": 24,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "perry-local-schools-ohio",
+   "title": "Malware attack closes Perry Local Schools in Stark County, Ohio",
+   "org": "Perry Local School District",
+   "type": "attack",
+   "gov": true,
+   "sector": "Education (K-12)",
+   "ci": null,
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Perry Township (Massillon), Stark County, Ohio, US",
+   "lat": 40.8,
+   "lon": -81.45,
+   "start": "2026-11-16",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "A cyber incident knocked out the Perry Local School District's communications systems and much of its IT, forcing all buildings to close on Monday, Nov 16. The district later said malware caused it and that critical systems, including phones, were recovered before schools reopened on Nov 17.",
+   "impact": "Classes cancelled districtwide for one day; district says it does not believe any personal information was released.",
+   "timeline": [
+    {
+     "d": "2026-11-16",
+     "t": "District closes all buildings after a cyber incident takes down its communications systems and a large part of its IT platforms."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Critical systems including phones restored and building security systems tested; schools reopen. Restoration before the school day, exact time not given."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "District says malware caused the incident and that it does not believe personal information was released; Ohio's state cybersecurity volunteer force is reported to be investigating."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Cleveland 19",
+     "u": "https://www.cleveland19.com/2026/11/16/cyber-incident-closes-stark-county-school-district/"
+    },
+    {
+     "n": "Spectrum News 1",
+     "u": "https://spectrumnews1.com/oh/columbus/news/2026/11/16/perry-local-schools-warns-of-cybersecurity-incident"
+    },
+    {
+     "n": "News 5 Cleveland",
+     "u": "https://www.news5cleveland.com/news/local-news/state-cybersecurity-volunteer-force-investigating-incident-that-shut-down-perry-local-schools"
+    },
+    {
+     "n": "Cleveland 19",
+     "u": "https://www.cleveland19.com/2026/11/19/stark-county-school-district-says-malware-caused-cyber-incident/"
+    },
+    {
+     "n": "WKYC via Yahoo News",
+     "u": "https://www.yahoo.com/news/articles/perry-local-schools-identifies-cause-035110200.html"
+    }
+   ],
+   "last": "2026-11-18"
   }
  ],
  "field_notes": {
