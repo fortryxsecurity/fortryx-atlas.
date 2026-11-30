@@ -40,7 +40,7 @@ button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .mono,.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
 .gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.inner{max-width:1520px;margin:0 auto}
+.inner{max-width:1880px;margin:0 auto}
 
 /* status band */
 .band{position:sticky;top:env(safe-area-inset-top,0px);z-index:25;background:#03070f;border-bottom:1px solid var(--line);font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
@@ -92,10 +92,11 @@ button,select,input{font:inherit;color:inherit}
 .ph h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
 .ph .pm{margin-left:auto;font:500 11px/1.3 var(--mono);color:var(--dim);letter-spacing:.06em;text-transform:uppercase}
 .board{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(min-width:1700px){.board{grid-template-columns:minmax(0,7fr) minmax(0,3fr)}}
 
 /* map */
 .mapcard{position:relative;overflow:hidden}
-.fig{position:relative;height:min(64vh,620px);min-height:340px;background:radial-gradient(120% 90% at 50% 45%,#0a1730 0%,var(--sea) 70%)}
+.fig{position:relative;height:min(70vh,700px);min-height:360px;background:radial-gradient(120% 90% at 50% 45%,#0a1730 0%,var(--sea) 70%)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
 .fig>svg:active{cursor:grabbing}
 .fig .br{position:absolute;width:18px;height:18px;border-color:var(--line2);border-style:solid;pointer-events:none}
@@ -164,7 +165,7 @@ button,select,input{font:inherit;color:inherit}
 .tray .chips{display:flex;flex-wrap:wrap;gap:6px}
 
 /* log column */
-.side{display:flex;flex-direction:column;max-height:calc(var(--mapH,min(64vh,620px)) + 300px)}
+.side{display:flex;flex-direction:column;max-height:calc(var(--mapH,min(70vh,700px)) + 560px)}
 .filters{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:9px}
 .row{display:flex;flex-wrap:wrap;gap:5px}
 .chip{border:1px solid var(--line2);background:transparent;border-radius:2px;padding:0 10px;min-height:32px;cursor:pointer;font:500 12px/1 var(--mono);letter-spacing:.02em;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:var(--steel)}
@@ -755,7 +756,7 @@ function drawMap(){
   const land=topojson.feature(world,world.objects.countries);
   const fitF={type:"FeatureCollection",features:land.features.filter(f=>f.id!=="010")};
   const bb=d3.geoPath(d3.geoNaturalEarth1().fitWidth(W-16,fitF)).bounds(fitF);
-  const H=Math.round(Math.min(700,Math.max(W<640?200:300,bb[1][1]-bb[0][1]+16)));
+  const H=Math.round(Math.min(940,Math.max(W<640?200:360,bb[1][1]-bb[0][1]+16)));
   $("fig").style.height=H+"px";$("fig").style.minHeight="0";$("fig").style.aspectRatio="auto";document.documentElement.style.setProperty("--mapH",H+"px");
   svg.attr("viewBox",`0 0 ${W} ${H}`).selectAll("*").remove();
   proj=d3.geoNaturalEarth1().fitExtent([[8,8],[W-8,H-8]],fitF);path=d3.geoPath(proj);
