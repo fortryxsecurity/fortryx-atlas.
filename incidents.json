@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:11:00-05:00",
+ "updated": "2026-11-30T01:10:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -2734,12 +2734,20 @@
     {
      "d": "2026-11-13",
      "t": "SEGA's disclosure included in the weekly breach roundup (Nov 6-12)."
+    },
+    {
+     "d": "2026-11-13",
+     "t": "The newsletter provider is Arara, whose Arara Message platform breach exposed about 77 million addresses across Japanese clients (tracked separately)."
     }
    ],
    "sources": [
     {
      "n": "Privacy Guides breach roundup",
      "u": "https://www.privacyguides.org/news/2026/11/13/data-breach-roundup-nov-6-12-2026.md"
+    },
+    {
+     "n": "TechRadar",
+     "u": "https://techradar.com/pro/security/yet-another-massive-cyberattack-hits-japan-city-of-osaka-latest-to-be-hit-as-more-than-a-million-email-addresses-exposed"
     }
    ],
    "ci": null,
@@ -5720,6 +5728,10 @@
     {
      "d": "2026-11-27",
      "t": "Platform still unavailable; AFP investigating who was behind it."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "AFP says it isolated the platform, is analysing the attack with outside experts and has put backup delivery in place for clients; it has not confirmed any data theft and AFP Forum stays down until further notice."
     }
    ],
    "sources": [
@@ -5730,6 +5742,10 @@
     {
      "n": "Arab News",
      "u": "https://www.arabnews.com/media/afp-hit-by-cyberattack-3014189"
+    },
+    {
+     "n": "Le Monde Informatique",
+     "u": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne"
     }
    ],
    "region": "Europe",
@@ -8285,6 +8301,10 @@
     {
      "d": "2026-11-29",
      "t": "Services still off Sunday evening while DIA keeps analysing the incident; its spokesperson tells ČTK the agency hopes to bring them back as early as Monday morning and says data most likely did not leak. NÚKIB is working with DIA but gives no details."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Early Monday the portal is still unavailable and DIA has published no further details. A Hospodářské noviny analysis says the attackers altered the page code to show the \"Gothic Panda\" title and judges it unlikely the China-linked group of that name was behind it."
     }
    ],
    "sources": [
@@ -8323,10 +8343,14 @@
     {
      "n": "Česká justice",
      "u": "https://www.ceska-justice.cz/2026/11/portal-obcana-kyberutok-gothic-panda/"
+    },
+    {
+     "n": "Hospodářské noviny (analysis)",
+     "u": "https://tech.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny"
     }
    ],
    "region": "Europe",
-   "last": "2026-11-29"
+   "last": "2026-11-30"
   },
   {
    "affected": null,
@@ -11398,6 +11422,238 @@
     }
    ],
    "last": "2026-11-28"
+  },
+  {
+   "affected": 137500,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": "4me1",
+   "actor_conf": "claimed",
+   "vector": "supply-chain",
+   "vector_detail": "Access to data held by an unnamed external service provider; researchers think the files came from a logistics/delivery management tool, which Decathlon has not confirmed.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "decathlon-fr-provider-breach",
+   "title": "Decathlon confirms French customers' order and delivery data stolen at outside provider",
+   "org": "Decathlon",
+   "type": "breach",
+   "gov": false,
+   "sector": "Retail",
+   "ci": null,
+   "countries": [
+    "FR"
+   ],
+   "place": "Villeneuve-d'Ascq, France",
+   "lat": 50.623,
+   "lon": 3.145,
+   "start": "2026-11-22",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Decathlon confirmed that an attacker got into customer data for decathlon.fr orders held by an external service provider on Nov 22. Files posted on a cybercrime forum hold about 163,600 contact and delivery records (about 137,500 distinct email addresses) plus more than 250,000 order rows dating back to July 2021.",
+   "impact": "Names, emails, phone numbers, postal addresses, order history, delivery dates and some delivery instructions (door codes, building access) exposed; Decathlon says no bank data or passwords were taken. It has not given its own count of affected customers.",
+   "timeline": [
+    {
+     "d": "2026-11-22",
+     "t": "Unauthorized access to decathlon.fr customer data at an external provider, per Decathlon. Files are posted on a cybercrime forum by an actor calling itself \"4me1\" overnight into Monday."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Decathlon confirms the incident to Ouest-France, says it has blocked the access used, will email affected customers and will notify the CNIL; it says no bank details or passwords were taken.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Have I Been Pwned adds the breach, listing about 137,500 affected email addresses."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Clubic",
+     "u": "https://www.clubic.com/actualite-640699-decathlon-confirme-une-fuite-qui-touche-des-clients-de-son-site.html"
+    },
+    {
+     "n": "Cyber Security News",
+     "u": "https://cybersecuritynews.com/decathlon-data-breach/"
+    }
+   ],
+   "region": "Europe",
+   "last": "2026-11-29"
+  },
+  {
+   "affected": 164000,
+   "affected_unit": "records",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "japan-mext-procurement-breach",
+   "title": "Japan's education ministry discloses breach of its procurement system",
+   "org": "Ministry of Education, Culture, Sports, Science and Technology (MEXT)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "countries": [
+    "JP"
+   ],
+   "place": "Tokyo, Japan",
+   "lat": 35.672,
+   "lon": 139.75,
+   "start": "2026-10-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "MEXT said hackers broke into the system it uses to publish tenders and contract information and may have taken data from its database. The ministry found the intrusion on Oct 1 but disclosed it nearly two months later.",
+   "impact": "About 164,000 records with company names, employee names and other business details of firms eligible to bid, plus nearly 1,700 email addresses, may have been exposed. MEXT cut the system off from internal and external networks and says it has seen no sign of the data being published or misused.",
+   "timeline": [
+    {
+     "d": "2026-10-01",
+     "t": "MEXT detects unauthorized access to its procurement system."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Ministry statement discloses the breach; it has blocked the system's connections, reported to the data protection authority and is investigating with other government agencies. No attacker or entry method named.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "MEXT statement",
+     "u": "https://www.mext.go.jp/a_menu/mext_00012.html"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/japan-education-ministry-cyberattack"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-25"
+  },
+  {
+   "affected": 77000000,
+   "affected_unit": "records",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Arara says a web server vulnerability combined with weaknesses in its system environment let attackers in; no product or CVE named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "arara-message-breach",
+   "title": "Arara Message email-delivery platform breach exposes about 77 million addresses across Japan",
+   "org": "Arara (Paycloud Holdings)",
+   "type": "breach",
+   "gov": false,
+   "sector": "IT",
+   "ci": "IT",
+   "countries": [
+    "JP"
+   ],
+   "place": "Tokyo, Japan",
+   "lat": 35.666,
+   "lon": 139.757,
+   "extra": [
+    [
+     34.694,
+     135.502,
+     "Osaka City (about 1.08 million addresses via TKC)"
+    ]
+   ],
+   "start": "2026-10-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Intruders got into Arara Message, a bulk email service used by hundreds of Japanese companies and public bodies, and used it to send up to 7.13 million phishing emails posing as card companies before the service was shut on Oct 31. Arara says about 77 million email addresses held for its clients were exposed, with fuller personal data taken for some clients.",
+   "impact": "About 77 million addresses (may include duplicates); 3.39 million addresses with names, birth dates, phone numbers or addresses at 61 client companies. Clients disclosing exposure include Bic Camera group (14.9 million), Asoview (15.82 million), SEGA (2.2 million) and Osaka City (1,078,713). Service suspended with no reopening date reported.",
+   "timeline": [
+    {
+     "d": "2026-10-28",
+     "t": "Unauthorized access confirmed; up to 7.13 million phishing emails sent from news@arara.com between Oct 28 and 30."
+    },
+    {
+     "d": "2026-10-31",
+     "t": "Arara suspends the Arara Message service."
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Arara and parent Paycloud Holdings disclose that about 77 million email addresses were exposed, including 3.39 million with attribute data at 61 client companies; police and the Personal Information Protection Commission notified."
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Osaka City says 1,078,713 email addresses of users of its online administrative system, run by contractor TKC, were exposed through Arara."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "TechRadar reports a later Arara update adding another environment with 3.38 million more addresses, putting the total above 81 million; no restoration date for the service.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "INTERNET Watch (Impress)",
+     "u": "https://www.watch.impress.co.jp/docs/news/2153526.html"
+    },
+    {
+     "n": "eSecurity Planet",
+     "u": "https://www.esecurityplanet.com/threats/news-arara-message-breach-77-million-email-addresses-japan-apac/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/city-of-osaka-japan-email-data-breach"
+    },
+    {
+     "n": "TechRadar",
+     "u": "https://techradar.com/pro/security/yet-another-massive-cyberattack-hits-japan-city-of-osaka-latest-to-be-hit-as-more-than-a-million-email-addresses-exposed"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-16"
   }
  ],
  "field_notes": {
