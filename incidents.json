@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:10:00-05:00",
+ "updated": "2026-11-30T03:40:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -5964,6 +5964,10 @@
     {
      "d": "2026-11-29",
      "t": "New Balance Japan says about 3.74 million online-store customer records (customer numbers, gender, birth dates, purchased products and about 120,000 hashed emails) were exposed through KARTE; no names, phone numbers, cards or passwords."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Nikkei says data of 5,399,986 Nikkei ID users (gender, birth year and month, and converted email addresses and phone numbers) was exposed through KARTE; no cards or passwords."
     }
    ],
    "sources": [
@@ -5986,6 +5990,14 @@
     {
      "n": "BleepingComputer",
      "u": "https://bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records"
+    },
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261127de82772"
+    },
+    {
+     "n": "ITmedia NEWS (Nikkei)",
+     "u": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/"
     }
    ],
    "last": "2026-11-29",
@@ -8305,6 +8317,10 @@
     {
      "d": "2026-11-30",
      "t": "Early Monday the portal is still unavailable and DIA has published no further details. A Hospodářské noviny analysis says the attackers altered the page code to show the \"Gothic Panda\" title and judges it unlikely the China-linked group of that name was behind it."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Monday morning Portál občana, the Public Administration Portal and eDoklady are still down. DIA spokesman Jakub Palata tells ČTK the services are technically ready and are being reopened only once that is safe for user data; evidence is being secured for the investigation and data most likely did not leak."
     }
    ],
    "sources": [
@@ -8347,6 +8363,14 @@
     {
      "n": "Hospodářské noviny (analysis)",
      "u": "https://tech.hn.cz/c1-67966330-portal-obcana-pod-utokem-goticka-panda-napojena-na-cinu-u-nas-nejspise-neradila-utok-je-presto-zavazny"
+    },
+    {
+     "n": "Deník (ČTK)",
+     "u": "https://www.denik.cz/cesko/portal-obcana-edoklady-kyberutok/"
+    },
+    {
+     "n": "Deník N",
+     "u": "https://denikn.cz/minuta/2273617"
     }
    ],
    "region": "Europe",
@@ -9042,7 +9066,7 @@
    "gov": false,
    "sector": "Telecommunications",
    "ci": "Communications",
-   "region": "Latin America & Caribbean",
+   "region": "North America",
    "countries": [
     "MX"
    ],
@@ -11654,6 +11678,514 @@
    ],
    "region": "Asia-Pacific",
    "last": "2026-11-16"
+  },
+  {
+   "affected": 5940000,
+   "affected_unit": "people",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Unnamed system flaw in the development environment, then production cloud credentials taken from its admin page (per ZOZO)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "zozo-zozotown-breach",
+   "title": "ZOZOTOWN development-environment hack exposes order data of up to 5.94 million",
+   "org": "ZOZO, Inc. (ZOZOTOWN, WEAR)",
+   "type": "breach",
+   "gov": false,
+   "sector": "E-commerce (fashion)",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Chiba, Japan",
+   "lat": 35.637,
+   "lon": 140.093,
+   "start": "2026-10-21",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "An intruder exploited a flaw in the ZOZOTOWN development environment, took a copy of past production data, then used credentials found on its admin page to reach the cloud production environment and part of an on-premises production database. ZOZO detected it on Oct 21 and disclosed it on Nov 27.",
+   "impact": "Order histories, points, gender, postal code, prefecture and shoe size for up to about 5.94 million ZOZOTOWN customers (names and contacts masked), gift-message card images of up to about 456,000 people and data of up to 2,020 WEAR users may have leaked. ZOZO says no card, bank or password data was involved.",
+   "timeline": [
+    {
+     "d": "2026-10-21",
+     "t": "Security monitoring flags an anomaly; investigation finds unauthorized access to the ZOZOTOWN development environment, part of production and a WEAR verification environment."
+    },
+    {
+     "d": "2026-10-30",
+     "t": "ZOZO pauses storage of gift-message card images."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "ZOZO discloses the breach: up to about 5.94 million ZOZOTOWN customers, about 456,000 gift-card image senders and 2,020 WEAR users; credentials reset, the admin page removed and the flaw fixed. It says it will report to the Personal Information Protection Commission."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ITmedia NEWS",
+     "u": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/"
+    },
+    {
+     "n": "Techno Edge",
+     "u": "https://www.techno-edge.net/article/2026/11/30/5847.html"
+    }
+   ],
+   "last": "2026-11-27"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Unauthorized access to an internet-connected remote-management system for refrigeration; entry method not reported",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "alpija-tolmin-cooling",
+   "title": "Hackers set Slovenian meat plant freezers to 100°C",
+   "org": "Kmetijska zadruga Tolmin (Salamerija Alpija)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Meat processing",
+   "ci": "Food & agriculture",
+   "region": "Europe",
+   "countries": [
+    "SI"
+   ],
+   "place": "Tolmin, Slovenia",
+   "lat": 46.183,
+   "lon": 13.733,
+   "start": "2026-11-26",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Intruders got into the internet-connected remote-management system for the cooling units at Salamerija Alpija's plant in Tolmin and set a freezer chamber to 100°C and other fridges to 20°C. When the company's service technician tried to log in, the screen showed a picture of Italian minister Matteo Salvini with an Italian message.",
+   "impact": "Staff spotted the change around noon and products worth about €250,000 were saved; police say no material damage resulted. Cooling systems were disconnected from the network and are now set and checked by hand.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "Around noon an employee finds a freezer chamber set to 100°C; other units at the slaughterhouse and shop were set to 20°C. Systems are taken off the network and the company says it will report to SI-CERT."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Nova Gorica police say they are investigating a suspected attack on an information system; maintainers disabled web access and restored normal cooling, and no material damage resulted."
+    }
+   ],
+   "sources": [
+    {
+     "n": "RTV SLO",
+     "u": "https://rtvslo.si/slovenija/hladilniki-kmetijske-zadruge-tolmin-tarca-kibernetskega-napada/801416"
+    },
+    {
+     "n": "Večer (STA)",
+     "u": "https://vecer.com/slovenija/hladilniki-kmetijska-zadruga-tolmin-hekerski-napad-salamerija-alpija-10501087"
+    },
+    {
+     "n": "RTV SLO (police)",
+     "u": "https://www.rtvslo.si/crna-kronika/policisti-preiskujejo-kibernetski-napad-na-hladilnike-alpije/801530"
+    }
+   ],
+   "last": "2026-11-27"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Intrusion path not disclosed; ransomware not confirmed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "danawa-hack",
+   "title": "Hack takes Korea's Danawa price-comparison site offline for days",
+   "org": "Danawa (Connectwave)",
+   "type": "attack",
+   "gov": false,
+   "sector": "E-commerce / price comparison",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "KR"
+   ],
+   "place": "Seoul, South Korea",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "start": "2026-11-25",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Danawa, a South Korean price-comparison platform with about 13 million monthly users, suspended its whole service at 2 a.m. on Nov 26 after finding unauthorized access on Nov 25. The company later confirmed members' names, user IDs and phone numbers had leaked; it says passwords and payment data were not.",
+   "impact": "The site was fully down for about three days; PC price lists, catalog and login came back from Nov 28, with search, mobile, Shop Danawa and community features still restricted and no date for full recovery. Order histories and partner data, including encrypted ID-card copies, were still under investigation.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Danawa confirms suspected unauthorized access and isolates systems."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Whole service suspended from 2 a.m., first described as routine maintenance; the notice is later changed to a breach notice and the incident reported to KISA."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Danawa apologizes and confirms names, user IDs and phone numbers leaked; it will not disclose the number affected. PC price lists, catalog and login are restored; other services stay restricted."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Full restoration still has no schedule; order histories, installation-service addresses and partner settlement accounts and ID copies are under investigation."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Boannews",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=147585"
+    },
+    {
+     "n": "ZDNet Korea",
+     "u": "https://zdnet.co.kr/view/?no=20261127184035"
+    },
+    {
+     "n": "ETnews",
+     "u": "https://www.etnews.com/20261128000028"
+    },
+    {
+     "n": "Newsway",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026112818480044620"
+    },
+    {
+     "n": "DailySecu",
+     "u": "https://www.dailysecu.com/news/articleView.html?idxno=209832"
+    }
+   ],
+   "last": "2026-11-29"
+  },
+  {
+   "affected": 113855,
+   "affected_unit": "people",
+   "affected_q": "min",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Access from an overseas IP to the recipient delivery-location change service; method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "korea-post-registered-mail",
+   "title": "Hack of Korea Post's delivery-change service exposes registered-mail recipients",
+   "org": "Korea Post (Internet Post Office)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Postal service",
+   "ci": "Government",
+   "region": "Asia-Pacific",
+   "countries": [
+    "KR"
+   ],
+   "place": "Sejong, South Korea",
+   "lat": 36.48,
+   "lon": 127.289,
+   "start": "2026-11-17",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Between Nov 17 and 24, someone using an overseas IP address looked up the names, addresses and phone numbers of registered-mail recipients through the mobile Internet Post Office's delivery-location change service. Korea Post found it on Nov 25 and confirmed the leak on Nov 28.",
+   "impact": "One day of data alone covered 113,855 recipients, including companies; the full total is still being counted. The service and non-member login were suspended and overseas access to the mobile site blocked; officials warn of targeted phishing posing as postal carriers.",
+   "timeline": [
+    {
+     "d": "2026-11-17",
+     "t": "Unauthorized lookups of registered-mail recipient data begin and continue to Nov 24."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Korea Post detects the access around 10:30 a.m., suspends the delivery-change service and non-member login, and blocks overseas IPs from its mobile site."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Korea Post confirms 113,855 people in a single day of data were exposed, reports to the PIPC and asks police to investigate; its head apologizes."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ETnews",
+     "u": "https://www.etnews.com/20261128000047"
+    },
+    {
+     "n": "Hankyung",
+     "u": "https://www.hankyung.com/article/202611296600i"
+    },
+    {
+     "n": "News1",
+     "u": "https://news1.kr/it-science/security-hacking/6369523"
+    }
+   ],
+   "last": "2026-11-28"
+  },
+  {
+   "affected": 190000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Guessed password of an external collaborator's account on the outside accounting system (per Buda)",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "buda-accounting-breach",
+   "title": "Crypto exchange Buda.com breach exposes about 190,000 people in Chile, Colombia and Peru",
+   "org": "Buda.com",
+   "type": "breach",
+   "gov": false,
+   "sector": "Cryptocurrency exchange",
+   "ci": "Financial services",
+   "region": "Latin America & Caribbean",
+   "countries": [
+    "CL",
+    "CO",
+    "PE"
+   ],
+   "place": "Santiago, Chile",
+   "lat": -33.4489,
+   "lon": -70.6693,
+   "start": "2026-11-19",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Buda.com says an attacker guessed an external collaborator's password and got into its separate accounting system during November, copying names and national ID numbers. It detected and blocked the access on Nov 19 and disclosed it on Nov 26.",
+   "impact": "About 190,000 people in Chile, Colombia and Peru are affected; some Colombian clients also had email, phone and address exposed. Buda says the trading platform, wallets, funds, passwords and balances were not touched.",
+   "timeline": [
+    {
+     "d": "2026-11-19",
+     "t": "Buda detects and blocks unauthorized access to its accounting system."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Buda discloses the incident on its blog, says about 190,000 people are affected, notifies users and informs authorities in each country."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Buda.com (official statement)",
+     "u": "https://blog.buda.com/incidente-de-seguridad-nov-2026/"
+    },
+    {
+     "n": "CriptoNoticias",
+     "u": "https://criptonoticias.com/seguridad-bitcoin/buda-sufre-hackeo-expone-datos-190-000-personas"
+    },
+    {
+     "n": "DiarioBitcoin",
+     "u": "https://diariobitcoin.com/america-latina/buda-com-revela-brecha-de-seguridad-que-afecta-a-190-000-usuarios-cripto-en-america-latina"
+    }
+   ],
+   "last": "2026-11-26"
+  },
+  {
+   "affected": 3119000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Intrusion route identified by the company but not published",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "mitsui-shopping-park-app",
+   "title": "Breach shuts Mitsui Shopping Park app, exposing 3.1 million members",
+   "org": "Mitsui Fudosan (Mitsui Shopping Park app)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Retail property / loyalty app",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Nihonbashi, Tokyo, Japan",
+   "lat": 35.6866,
+   "lon": 139.7735,
+   "start": "2026-11-18",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Mitsui Fudosan confirmed unauthorized access to its Mitsui Shopping Park app on Nov 18 and suspended the app the same day. Its second report on Nov 26 put the exposure at about 3.12 million point-card members.",
+   "impact": "Member numbers, names, birth dates, addresses, emails, phone numbers and gender may have leaked; card data and passwords were not included. The app remains suspended with no restart date; malls and the online store operate normally.",
+   "timeline": [
+    {
+     "d": "2026-11-18",
+     "t": "Unauthorized access confirmed; the app is suspended."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Mitsui Fudosan publishes its first report."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Second report: about 3.12 million members affected; phone number and gender added to the exposed data. No misuse of app payments or points confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Mitsui Fudosan (second report, PDF)",
+     "u": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1126_03/download/sonota/20261126_03.pdf"
+    },
+    {
+     "n": "Mitsui Fudosan (first report, PDF)",
+     "u": "https://www.mitsuifudosan.co.jp/corporate/news/2026/1119/download/sonota/20261119.pdf"
+    },
+    {
+     "n": "Cybersecurity.com (Japan)",
+     "u": "https://cybersecurity-jp.com/news/119097"
+    }
+   ],
+   "last": "2026-11-26"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "eneos-app-access",
+   "title": "ENEOS halts its fuel app after unauthorized access",
+   "org": "ENEOS Corporation",
+   "type": "attack",
+   "gov": false,
+   "sector": "Fuel retail",
+   "ci": "Energy",
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Otemachi, Tokyo, Japan",
+   "lat": 35.6866,
+   "lon": 139.7638,
+   "start": "2026-11-25",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "ENEOS detected unauthorized third-party access to the system behind its official app and stopped the app at about 4 p.m. on Nov 25. It has not said what data may have leaked or how many users are affected.",
+   "impact": "App coupons and the mobile EneKey payment are unavailable; service stations keep operating and accept cash, cards and tag-type EneKey. No restart date given.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Unauthorized access detected; ENEOS stops the app around 4 p.m. and posts an apology notice."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ENEOS (official notice)",
+     "u": "https://www.eneos.co.jp/announcement/20261125.html"
+    },
+    {
+     "n": "Cybersecurity.com (Japan)",
+     "u": "https://cybersecurity-jp.com/news/118982"
+    }
+   ],
+   "last": "2026-11-25"
   }
  ],
  "field_notes": {
