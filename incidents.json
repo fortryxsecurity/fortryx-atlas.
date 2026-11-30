@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:40:00-05:00",
+ "updated": "2026-11-30T05:20:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -7109,6 +7109,10 @@
     {
      "d": "2026-11-24",
      "t": "Analysts estimate up to 140 aircraft were affected and place the source in the North Sea; a link to a nearby Russian naval convoy remains unconfirmed."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "UK reaction: about 40 of the affected aircraft were in or near UK-controlled airspace, per Hexbird analysis reported by The i Paper. NATS says it received no pilot reports of interference that day, the government declines to comment, and a senior defence source quoted by the Daily Mail disputes that the Russian convoy could have affected airliners."
     }
    ],
    "sources": [
@@ -7127,6 +7131,14 @@
     {
      "n": "Militarnyi",
      "u": "https://militarnyi.com/en/news/gps-jamming-russian-ship-140-flights-over-united-kingdom-and-north-sea/"
+    },
+    {
+     "n": "LBC",
+     "u": "https://www.lbc.co.uk/article/russian-warship-gps-jamming-hybrid-warfare-5HjdnSt_2/"
+    },
+    {
+     "n": "Anadolu Agency",
+     "u": "https://www.aa.com.tr/en/eurasia/russian-warship-accused-of-jamming-gps-signals-on-dozens-of-uk-flights/4137184"
     }
    ],
    "last": "2026-11-24"
@@ -8209,7 +8221,7 @@
     ]
    ],
    "start": "2026-11-21",
-   "status": "ongoing",
+   "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -8231,6 +8243,10 @@
     {
      "d": "2026-11-27",
      "t": "Santé publique France's weekly bulletin says the attack stopped the CHU's emergency and hospitalisation data reaching the national surveillance system for Nov 16-22, so bronchiolitis, flu and COVID-19 trends at the hospital can't be tracked; the Basse-Terre hospital, spared by the attack, is still reporting."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "A week on, the Health Ministry says operations remain heavily disrupted: radiotherapy is suspended because chemotherapy-preparation software is still down and oncology is particularly affected, while surgery is gradually resuming, phones are back at several sites and some IT tools are returning. Basse-Terre hospital is helping maintain care."
     }
    ],
    "sources": [
@@ -8253,10 +8269,14 @@
     {
      "n": "RCI",
      "u": "https://rci.fm/guadeloupe/infos/Sante/Bronchiolite-grippe-et-COVID-19-la-surveillance-sanitaire-freinee-par-la-cyberattaque"
+    },
+    {
+     "n": "Karibinfo",
+     "u": "https://www.karibinfo.com/news/guadeloupe-cyber-attaque-au-chug-la-mobilisation-se-poursuit-pour-assurer-la-continuite-des-soins/"
     }
    ],
    "region": "North America",
-   "last": "2026-11-27"
+   "last": "2026-11-29"
   },
   {
    "affected": null,
@@ -12186,6 +12206,536 @@
     }
    ],
    "last": "2026-11-25"
+  },
+  {
+   "affected": 1300000,
+   "affected_unit": "clients",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Reported to the Information Regulator and the FSCA; JSE SENS disclosure.",
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "easyequities-cyberattack",
+   "title": "Cyberattack takes South African investment platform EasyEquities offline",
+   "org": "EasyEquities (Purple Group)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "countries": [
+    "ZA"
+   ],
+   "place": "Johannesburg, South Africa",
+   "lat": -26.2041,
+   "lon": 28.0473,
+   "start": "2026-11-25",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "EasyEquities and parent Purple Group say an intruder got into their environment; the company found the incident on Nov 25, closed the access route and took the platform offline on Nov 26. It says a small number of client accounts were specifically looked up or targeted, that it was not ransomware and no data was encrypted, and that client funds and holdings are intact.",
+   "impact": "The EasyEquities platforms, used by about 1.3 million active clients, have been offline since Nov 26 with withdrawals paused. Purple says about 0.03% of registered accounts were accessed or targeted; it has not yet said whether personal information was taken. Restoration has begun in stages with no completion date.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Purple Group identifies the incident; EasyEquities closes the initial access route and cuts internet access to the affected server."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Platform goes offline; clients are first told of technical difficulties, then of a security incident."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "EasyEquities sends a POPIA section 22 notice saying a small number of accounts were specifically looked up or targeted, pauses automated withdrawals, rotates keys, passwords and partner credentials, and reports the incident to the Information Regulator and the FSCA. Purple tells shareholders via a JSE SENS notice that platforms stay offline until security checks finish."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Purple says forensic investigators are satisfied the environment is secure and restoration has begun in controlled stages, depending on suppliers and partners reconnecting. It says the attack was not ransomware, data was not encrypted, about 0.03% of registered accounts were accessed or targeted, and no client funds were affected. The login page still shows a maintenance notice; withdrawals remain paused."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCentral",
+     "u": "https://techcentral.co.za/easyequities-specific-client-accounts-targeted-attack/288820/"
+    },
+    {
+     "n": "MyBroadband",
+     "u": "https://mybroadband.co.za/news/security/680704-easyequities-hacker-targeted-specific-accounts.html"
+    },
+    {
+     "n": "TechCentral (restoration)",
+     "u": "https://techcentral.co.za/easyequities-phased-restoration-cyberattack/288837/"
+    },
+    {
+     "n": "The Citizen (Moneyweb)",
+     "u": "https://citizen.co.za/business/easyequities-remains-offline-as-it-rules-out-ransomware-attack"
+    }
+   ],
+   "region": "Africa",
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": "Technical issue during a routine system update, per SP Group.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "sp-group-app-outage",
+   "title": "SP Group app and utilities portal outage disrupts EV charging in Singapore",
+   "org": "SP Group",
+   "type": "outage",
+   "gov": false,
+   "sector": "Energy",
+   "ci": "Energy",
+   "countries": [
+    "SG"
+   ],
+   "place": "Singapore",
+   "lat": 1.3521,
+   "lon": 103.8198,
+   "start": "2026-11-30",
+   "status": "recovering",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "SP Group, Singapore's national grid operator, says a technical issue during a routine system update took its SP app and utilities portal down from 7am on Nov 30. The company says its electricity and gas networks were unaffected.",
+   "impact": "Customers could not use the app for EV charging at SP stations or pay utility bills online; SP pointed them to internet banking, AXS machines, 7-Eleven and ATMs. Services were progressively resuming by the afternoon.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "SP app and utilities portal go down from 7am; around 9:15am SP Group says EV charging through the app is affected and lists other ways to pay bills."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Around noon SP Group blames a technical issue during a routine system update and says electricity and gas networks are in order; by late afternoon services are progressively resuming, with full restoration not yet announced."
+    }
+   ],
+   "sources": [
+    {
+     "n": "AsiaOne",
+     "u": "https://www.asiaone.com/singapore/sp-group-app-services-utilities-portal-unavailable"
+    },
+    {
+     "n": "Goody Feed",
+     "u": "https://goodyfeed.com/sp-group-services-progressively-resume-after-outage-disrupts-ev-charging-bill-payments/"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": "Switch disruption in Rosh HaAyin following overnight infrastructure work, per the Ministry of Communications.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "019-mobile-outage",
+   "title": "Nationwide outage knocks out 019 Mobile network in Israel",
+   "org": "019 Mobile (Telzer)",
+   "type": "outage",
+   "gov": false,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "countries": [
+    "IL"
+   ],
+   "place": "Rosh HaAyin, Israel",
+   "lat": 32.0956,
+   "lon": 34.9566,
+   "start": "2026-11-30",
+   "status": "recovering",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Customers of Israeli mobile operator 019 Mobile lost calls, SMS and mobile data from early Monday morning. The Communications Ministry says a disruption at a switch in Rosh HaAyin after overnight infrastructure work caused a network-wide fault; the company says it was not a cyberattack.",
+   "impact": "Calls, texts and mobile internet were down nationwide for several hours, along with the company website and customer phone line; 019 has about half a million customers. Telzer says the fault was repaired by mid-morning and service is returning, with the ministry monitoring.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "From the early morning 019 Mobile subscribers cannot make or receive calls or use data; the company reports a general fault affecting all its services and says it is not a cyberattack."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The Ministry of Communications says a switch disruption in Rosh HaAyin after overnight work caused the fault; Telzer reports it repaired and service starting to return. The ministry will monitor and requires a full investigation report."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Globes",
+     "u": "https://www.globes.co.il/news/article.aspx?did=1001565495"
+    },
+    {
+     "n": "Calcalist",
+     "u": "https://www.calcalist.co.il/calcalistech/article/sy00u55jme"
+    },
+    {
+     "n": "ICE",
+     "u": "https://www.ice.co.il/media/news/article/1139608"
+    }
+   ],
+   "region": "Middle East",
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 138,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Malicious code inserted into the KIND disclosure system; KRX says it patched the system's vulnerabilities but has not named them.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "krx-kind-breach",
+   "title": "Hackers plant code in Korea Exchange disclosure system, exposing 138 contacts",
+   "org": "Korea Exchange (KRX)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "countries": [
+    "KR"
+   ],
+   "place": "Busan, South Korea",
+   "lat": 35.1466,
+   "lon": 129.0596,
+   "start": "2026-11-27",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The Korea Exchange says malicious code was inserted into KIND, its listed-company disclosure system, around Nov 27 and used to query registered users' details. It blocked the access route, patched the system and apologised on its website on Nov 29.",
+   "impact": "Names and office phone numbers of 138 people, mostly listed companies' disclosure officers, were exposed; no disruption to disclosures or trading was reported. The Financial Services Commission, Financial Supervisory Service and Financial Security Institute are inspecting the exchange on site.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "Malicious code is inserted into the KIND disclosure system and used to look up registered users; KRX blocks the route and preserves logs."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "KRX posts an apology on its website and starts notifying the 138 affected people by email."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Financial regulators and the Financial Security Institute carry out an on-site inspection; reports note the Korea Financial Investment Association was also hit, with no confirmed link between the attacks."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Newsis via Financial News",
+     "u": "https://www.fnnews.com/news/202611301138131665"
+    },
+    {
+     "n": "Seoul Shinmun",
+     "u": "https://www.seoul.co.kr/news/economy/2026/11/30/20261130500182"
+    },
+    {
+     "n": "SBS",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008870345"
+    },
+    {
+     "n": "Newsworks",
+     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=904994"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 16,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "kofia-breach",
+   "title": "Korea Financial Investment Association hacked; 16 member-firm contacts exposed",
+   "org": "Korea Financial Investment Association (KOFIA)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "countries": [
+    "KR"
+   ],
+   "place": "Seoul, South Korea",
+   "lat": 37.5219,
+   "lon": 126.9245,
+   "start": "2026-11-27",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 1,
+   "summary": "Korean outlets report that attackers got into KOFIA's business management system, used by member firms to submit data, between Nov 27 and the weekend, and that KOFIA blocked the attack within 10 minutes of a warning from the Financial Security Institute and reported it to the FSS on Nov 30.",
+   "impact": "Names, mobile numbers, emails and office numbers of 16 member-firm representatives were exposed; no service disruption reported. Some reports say the attackers used AI, citing unnamed sources; no official has confirmed that.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "Attack attempts on KOFIA's business management system begin; KOFIA blocks them after a Financial Security Institute alert."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "KOFIA reports the leak of 16 people's contact details to the FSS, per industry sources cited by Korean media."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Financial News",
+     "u": "https://fnnews.com/news/202611301650578146"
+    },
+    {
+     "n": "SBS",
+     "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008870345"
+    },
+    {
+     "n": "Newsworks",
+     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=904994"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "CNIL notified; criminal complaint filed.",
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "chu-bordeaux-breach",
+   "title": "Hackers steal about 30 GB, including patient-record data, from Bordeaux university hospital",
+   "org": "CHU de Bordeaux",
+   "type": "breach",
+   "gov": true,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "countries": [
+    "FR"
+   ],
+   "place": "Bordeaux, France",
+   "lat": 44.8256,
+   "lon": -0.61,
+   "start": "2026-11-23",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "CHU de Bordeaux says it detected an intrusion on Nov 23 and that about 30 GB of data was accessed and exfiltrated: about 28 GB from a server holding administrative, contractual and legal documents and about 2 GB from the electronic patient record.",
+   "impact": "The hospital has not yet determined what information was taken or how many patients are affected; care continues normally, with some partner connections suspended as a precaution. ANSSI and the CNIL were notified and a complaint filed.",
+   "timeline": [
+    {
+     "d": "2026-11-23",
+     "t": "Intrusion detected; crisis cell activated and some connections with outside partners suspended."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "CHU statement says about 30 GB was accessed and exfiltrated, including about 2 GB from the patient record system; ANSSI and the CNIL informed and a complaint filed. Patients will be told once those affected are identified."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Rue89 Bordeaux",
+     "u": "https://rue89bordeaux.com/2026/11/cyberattaque-au-chu-de-bordeaux-des-donnees-de-patients-ont-ete-exfiltrees/"
+    },
+    {
+     "n": "franceinfo",
+     "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-medicales-et-administratives-consultees-et-exfiltrees_8306634.html"
+    },
+    {
+     "n": "ICI (France Bleu)",
+     "u": "https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/le-chu-de-bordeaux-victime-d-une-cyberattaque-des-donnees-administratives-et-medicales-derobees-5596046"
+    },
+    {
+     "n": "Le Bonbon",
+     "u": "https://www.lebonbon.fr/bordeaux/news/polemique-chu-bordeaux-victime-vaste-cyberattaque-donnees-issues-dossiers-medicaux-derobees/"
+    }
+   ],
+   "region": "Europe",
+   "last": "2026-11-29"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2026-11-09",
+   "duration_h": 432,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Proposed class action filed (Nov 2026).",
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "university-hospitals-cleveland",
+   "title": "Cyber incident knocks University Hospitals MyChart and websites offline for weeks",
+   "org": "University Hospitals (Cleveland)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "countries": [
+    "US"
+   ],
+   "place": "Cleveland, Ohio, USA",
+   "lat": 41.5054,
+   "lon": -81.6053,
+   "start": "2026-10-22",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "University Hospitals detected unusual activity on its servers on Oct 22 and disconnected systems from the internet, taking its MyChart patient portal and most websites offline. UH confirmed a cybersecurity incident but has not said what kind of attack it was or whether patient data was accessed.",
+   "impact": "Patients lost MyChart for 16 days and some appointments and elective procedures were rescheduled; staff used phone calls and handwritten receipts while several provider apps were unavailable. MyChart returned Nov 7 and websites by Nov 9.",
+   "timeline": [
+    {
+     "d": "2026-10-22",
+     "t": "UH detects unusual activity on its servers and disconnects systems from the internet as a precaution; MyChart goes offline."
+    },
+    {
+     "d": "2026-10-26",
+     "t": "UH confirms a cybersecurity incident, is working with outside experts and law enforcement, and has rescheduled some appointments and elective procedures."
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Two weeks on, MyChart and websites are still down and UH gives no timeline; a proposed class action alleges personal data was compromised."
+    },
+    {
+     "d": "2026-11-07",
+     "t": "UH restores MyChart, 16 days after the incident."
+    },
+    {
+     "d": "2026-11-09",
+     "t": "UH says its websites are fully operational again. It has not disclosed the cause or whether patient data was involved."
+    }
+   ],
+   "sources": [
+    {
+     "n": "News 5 Cleveland",
+     "u": "https://www.news5cleveland.com/news/local-news/cleveland-metro/university-hospitals-confirms-cybersecurity-incident-caused-outage-some-services-still-disrupted"
+    },
+    {
+     "n": "Ideastream Public Media",
+     "u": "https://www.ideastream.org/health/2026-11-06/two-weeks-after-cybersecurity-breach-uh-says-its-unclear-when-systems-will-be-restored"
+    },
+    {
+     "n": "Becker's Hospital Review",
+     "u": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/university-hospitals-restores-mychart-16-days-after-cyber-incident/"
+    },
+    {
+     "n": "Ideastream Public Media (restored)",
+     "u": "https://www.ideastream.org/health/2026-11-09/university-hospitals-websites-mychart-restored-following-cybersecurity-incident"
+    }
+   ],
+   "region": "North America",
+   "last": "2026-11-09"
   }
  ],
  "field_notes": {
