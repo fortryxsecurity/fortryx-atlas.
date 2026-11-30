@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:11:13-05:00",
+ "updated": "2026-11-29T23:11:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -6312,7 +6312,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "Attackers used AI-driven tools to find a flaw in College Board's professional-account sign-up page, then reset some users' passwords and pulled names and emails from registration records. A separate breach at a vendor holding financial-aid data is believed to be connected.",
-   "impact": "College Board says only a small share of users were hit and its test-score and exam-question systems weren't touched. New registrations and the CSS Profile aid application are temporarily switched off, with the Dec 5 SAT and early aid deadlines approaching.",
+   "impact": "College Board says only a small share of users were hit and its test-score and exam-question systems weren't touched. New registrations and the CSS Profile aid application were switched off and the aid portal was still down Sunday night, with the Dec 5 SAT and early aid deadlines approaching.",
    "timeline": [
     {
      "d": "2026-11-27",
@@ -6321,18 +6321,26 @@
     {
      "d": "2026-11-28",
      "t": "BleepingComputer reports new sign-ups and CSS Profile are disabled; password resets planned; no group has claimed the attack."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "College Board tells ABC News its preliminary findings point to \"sophisticated AI tools\" and that a spokesperson says the attack has the \"markings\" of ARTEX or another agentic AI attack framework. The FBI is involved. The CSS Profile financial-aid portal is still unavailable Sunday night; no count of affected users given, and no evidence test scores or content were accessed."
     }
    ],
    "sources": [
     {
      "n": "BleepingComputer",
      "u": "https://bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837"
     }
    ],
-   "last": "2026-11-28",
+   "last": "2026-11-29",
    "hospital": false,
    "ai": "attacker",
-   "ai_detail": "College Board says attackers used AI-powered tools to find the flaw in its sign-up page.",
+   "ai_detail": "College Board says attackers used sophisticated AI tools to find the sign-up flaw; a spokesperson says it bears the markings of ARTEX or another agentic AI attack framework.",
    "ai_conf": "official",
    "countries": [
     "US"
@@ -11087,6 +11095,309 @@
     }
    ],
    "last": "2026-11-18"
+  },
+  {
+   "affected": 100000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "mycolorado-app-breach",
+   "title": "Breach forces Colorado to shut down its myColorado state app",
+   "org": "Colorado Governor's Office of Information Technology (myColorado app)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Denver, Colorado, US",
+   "lat": 39.739,
+   "lon": -104.985,
+   "start": "2026-11-18",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "An unauthorized user got into data on myColorado, the state's app for digital IDs and documents, and Colorado's Office of Information Technology shut the whole app down on Nov 18. The state says the access mainly hit the app's myDocuments section, where users store photos and PDFs of passports, vehicle registrations and insurance cards.",
+   "impact": "About 100,000 of the app's 2.1 million users had documents involved, by the state's latest estimate (earlier 50,000 to 150,000); payment information was not involved. The app has been offline since Nov 18 with no return date, so travelers were told to carry physical IDs over Thanksgiving; direct notifications start Nov 30.",
+   "timeline": [
+    {
+     "d": "2026-11-18",
+     "t": "Late Wednesday, threat detection in OIT's Amazon Web Services environment flags unusual usage; the state takes the whole app offline as a precaution."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "State CIO Sarah Tuneberg confirms an unauthorized user accessed platform data and estimates 50,000 to 150,000 users may be affected; travelers told to carry physical IDs. State services stay available through agency websites."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "OIT says the access mainly involved documents in the myDocuments section (passports, vehicle registrations, insurance cards) belonging to about 100,000 users, a figure it is still verifying; payment data not involved. No timetable for bringing the app back."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "State says direct notifications to affected users will begin Monday, Nov 30, later than first planned, so each person gets a verified list of documents involved. The app stays offline while security enhancements are tested; no restoration timeline. No attacker or entry method named."
+    }
+   ],
+   "sources": [
+    {
+     "n": "CBS News Colorado",
+     "u": "https://www.cbsnews.com/colorado/news/mycolorado-app-shut-down-protect-data-cybersecurity-incident/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/mycolorado-app-down-data-breach"
+    },
+    {
+     "n": "Denver7",
+     "u": "https://www.denver7.com/news/local-news/mycolorado-breach-affected-passport-registration-and-insurance-data-state-says"
+    },
+    {
+     "n": "9NEWS via Yahoo News",
+     "u": "https://www.yahoo.com/news/us/articles/state-details-data-accessed-mycolorado-230834144.html"
+    },
+    {
+     "n": "Colorado Springs Gazette",
+     "u": "https://gazette.com/2026/11/27/mycolorado-app-breach-targeted-documents-like-passports-oit-says/"
+    },
+    {
+     "n": "Colorado Springs Gazette",
+     "u": "https://gazette.com/2026/11/28/notifications-begin-for-100000-users-impacted-by-mycolorado-breach/"
+    }
+   ],
+   "last": "2026-11-28"
+  },
+  {
+   "affected": 1210000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "nhk-culture-center-breach",
+   "title": "NHK Culture Center website hack leaks data of about 1.21 million course members",
+   "org": "NHK Culture Center (NHK文化センター)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Education",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Tokyo, Japan",
+   "lat": 35.673,
+   "lon": 139.724,
+   "start": "2026-11-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "NHK Culture Center, the NHK group company that runs adult education courses, says attackers got into its website and downloaded the personal data it stored. It believes every stored record leaked: about 1.21 million people.",
+   "impact": "Names, addresses, phone numbers, birth dates, gender, email addresses and member numbers of everyone who applied for a course in the past five years or registered on the site; no bank account or credit card data. The website is down until safety is confirmed, and the company warns of fake calls, emails and letters using its name.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "Around 20:30 JST the site's maintenance vendor warns the company that the website is under cyberattack; the site is taken offline before 21:00."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Company confirms stored personal data was downloaded externally and announces that about 1.21 million people's data appears to have leaked; card and bank data not included. Cause and attacker not disclosed; the website stays suspended."
+    }
+   ],
+   "sources": [
+    {
+     "n": "NHK News",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261129de83350"
+    },
+    {
+     "n": "ITmedia NEWS",
+     "u": "https://www.itmedia.co.jp/news/article/2611/30/2000003549/"
+    }
+   ],
+   "last": "2026-11-29"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Third-party review provider Bazaarvoice, which receives dm order data, was breached; how the attackers got in is not disclosed.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "bazaarvoice-dm-breach",
+   "title": "Hack at review provider Bazaarvoice exposes dm drugstore customers' order data",
+   "org": "dm-drogerie markt / Bazaarvoice",
+   "type": "breach",
+   "gov": false,
+   "sector": "Retail",
+   "ci": null,
+   "region": "Europe",
+   "countries": [
+    "DE",
+    "AT"
+   ],
+   "place": "Karlsruhe, Germany",
+   "lat": 49.007,
+   "lon": 8.404,
+   "extra": [
+    [
+     30.267,
+     -97.743,
+     "Bazaarvoice headquarters, Austin, Texas"
+    ],
+    [
+     47.783,
+     12.967,
+     "dm Austria, Wals near Salzburg"
+    ]
+   ],
+   "start": "2026-10-15",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Europe's largest drugstore chain dm says attackers had access between Oct 15 and 22 to systems at Bazaarvoice, the US company that runs product reviews on dm's site and app and receives order data to send review invitations. Bazaarvoice told dm the incident affects numerous retailers and brands worldwide.",
+   "impact": "Customers' first names, email addresses, order numbers and order values (the Austrian notice adds surnames) in Germany, Austria and other dm countries; no passwords or payment data, and purchased products can't be read from the data. dm hasn't said how many customers are affected and warns of phishing such as fake payment demands.",
+   "timeline": [
+    {
+     "d": "2026-10-15",
+     "t": "Unauthorized access to Bazaarvoice systems begins; it lasts until Oct 22, when Bazaarvoice says it blocked the attackers and brought in security specialists."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Bazaarvoice informs dm overnight that dm customer data was affected."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "dm notifies customers in Germany and Austria and says customers of other country units are also affected; it has demanded a full explanation from Bazaarvoice and is considering a criminal complaint. No attacker named; no evidence of misuse so far."
+    }
+   ],
+   "sources": [
+    {
+     "n": "dm-drogerie markt newsroom (Germany)",
+     "u": "https://newsroom.dm.de/pressreleases/cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden-3484428"
+    },
+    {
+     "n": "dm Austria press release",
+     "u": "https://pr.dm.at/news-cyberangriff-auf-grossen-internationalen-dienstleister-dm-informiert-kundinnen-und-kunden?id=253112&menueid=5306&l=deutsch"
+    },
+    {
+     "n": "Berliner Kurier",
+     "u": "https://www.berliner-kurier.de/article/dm-datenleck-datenklau-cyberangriff-kundendaten-fake-mails-10647784"
+    }
+   ],
+   "last": "2026-11-29"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Official download channel served trojanized installers; how the channel was compromised is not disclosed.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "softwareok-qdir-desktopok",
+   "title": "Official Q-Dir and DesktopOK installers trojanized to spread a remote-access trojan",
+   "org": "SoftwareOK (developer Nenad Hrg)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Software supply chain",
+   "ci": "IT",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Online (software download site)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-12",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 1,
+   "summary": "Installers for the popular free Windows utilities Q-Dir and DesktopOK, served through the developer's official SoftwareOK download channels, were tampered with to carry a Python remote-access trojan. AhnLab's ASEC researchers confirmed the findings.",
+   "impact": "Anyone who installed Q-Dir 12.83 to 12.85 or DesktopOK 12.82 or 12.85 may have been infected; the malware persists through a scheduled task and a Run registry key and checks for 1,206 security-tool processes. The number of victims is unknown.",
+   "timeline": [
+    {
+     "d": "2026-11-12",
+     "t": "Researcher Bert de Jong of HOB ICT Security first publicly reports tampered installers; Aura follows on Nov 16."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "BleepingComputer reports AhnLab ASEC confirmed the official installers were modified to include malicious files; affected versions listed. The developer had not responded; no attacker or flaw named."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat"
+    }
+   ],
+   "last": "2026-11-28"
   }
  ],
  "field_notes": {
