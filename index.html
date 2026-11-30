@@ -165,7 +165,7 @@ button,select,input{font:inherit;color:inherit}
 .tray .chips{display:flex;flex-wrap:wrap;gap:6px}
 
 /* log column */
-.side{display:flex;flex-direction:column;max-height:calc(var(--mapH,min(70vh,700px)) + 560px)}
+.side{display:flex;flex-direction:column;max-height:calc(var(--mapH,min(70vh,700px)) + 400px)}
 .filters{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:9px}
 .row{display:flex;flex-wrap:wrap;gap:5px}
 .chip{border:1px solid var(--line2);background:transparent;border-radius:2px;padding:0 10px;min-height:32px;cursor:pointer;font:500 12px/1 var(--mono);letter-spacing:.02em;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:var(--steel)}
@@ -756,7 +756,7 @@ function drawMap(){
   const land=topojson.feature(world,world.objects.countries);
   const fitF={type:"FeatureCollection",features:land.features.filter(f=>f.id!=="010")};
   const bb=d3.geoPath(d3.geoNaturalEarth1().fitWidth(W-16,fitF)).bounds(fitF);
-  const H=Math.round(Math.min(940,Math.max(W<640?200:360,bb[1][1]-bb[0][1]+16)));
+  const H=Math.round(Math.min(940,Math.max(W<640?200:360,(bb[1][1]-bb[0][1])*(W<640?1:1.18)+16)));
   $("fig").style.height=H+"px";$("fig").style.minHeight="0";$("fig").style.aspectRatio="auto";document.documentElement.style.setProperty("--mapH",H+"px");
   svg.attr("viewBox",`0 0 ${W} ${H}`).selectAll("*").remove();
   proj=d3.geoNaturalEarth1().fitExtent([[8,8],[W-8,H-8]],fitF);path=d3.geoPath(proj);
