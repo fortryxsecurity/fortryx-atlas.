@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:20:00-05:00",
+ "updated": "2026-11-30T07:12:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -100,7 +100,7 @@
    "lat": 51.498,
    "lon": -0.135,
    "start": "2026-11-26",
-   "last": "2026-11-29",
+   "last": "2026-11-30",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -135,6 +135,10 @@
     {
      "d": "2026-11-29",
      "t": "DWP says its internal systems have been restored but external access to online services stays suspended, with no timeline. It will put extra staff on phone lines from Monday for urgent questions and says regular benefit and pension payments continue as normal. The ICO says it is in contact with the department."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Monday morning: State Pension, Universal Credit and PIP online services are still offline and outside access to the portals stays suspended. Extra staff are on phone lines for urgent queries; DWP says it expects payments to go out as normal and no personal details are thought to have been accessed."
     }
    ],
    "sources": [
@@ -189,6 +193,10 @@
     {
      "n": "BBC via Yahoo News",
      "u": "https://www.yahoo.com/news/world/articles/dwp-deploys-extra-staff-services-192041637.html"
+    },
+    {
+     "n": "BusinessCloud",
+     "u": "https://businesscloud.co.uk/news/dwp-portals-remain-down-after-cyber-attack/"
     }
    ],
    "ci": "Government",
@@ -1180,13 +1188,13 @@
    "lat": 50.843,
    "lon": 4.382,
    "start": "2026-10-22",
-   "last": "2026-11-20",
+   "last": "2026-11-24",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
    "summary": "Attackers misusing a publicly available AI testing tool (ARTEX, which CERT-EU had warned about) hit the Commission's internal IT. Payroll, timekeeping and medical reimbursement apps were offline for about ten days.",
-   "impact": "Sysper HR, medical reimbursement and translation services disrupted. The Commission says it has no evidence staff data was broadly compromised; the investigation continues.",
+   "impact": "Sysper HR, medical reimbursement and translation services disrupted. The Commission says it has no evidence staff data was broadly compromised; the investigation continues. The EU Academy learning platform was also breached and users' names and emails leaked; public access is disabled.",
    "timeline": [
     {
      "d": "2026-10-22",
@@ -1199,6 +1207,10 @@
     {
      "d": "2026-11-20",
      "t": "Spokesperson Thomas Regnier confirms the attack at the midday briefing."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Commission confirms the same Oct 22 campaign also breached its EU Academy learning platform, leaking users' names and email addresses; public access to EU Academy is disabled. No ransom demand was received, and attribution awaits the investigation."
     }
    ],
    "sources": [
@@ -1217,6 +1229,10 @@
     {
      "n": "Wikipedia: European Commission",
      "u": "https://en.wikipedia.org/wiki/European_Commission"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/"
     }
    ],
    "ci": "Government",
@@ -1806,7 +1822,7 @@
    "lat": 40.741,
    "lon": -73.99,
    "start": "2026-11-16",
-   "last": "2026-11-17",
+   "last": "2026-11-24",
    "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -1821,6 +1837,10 @@
     {
      "d": "2026-11-17",
      "t": "Optimizely publishes an incident report; vulnerability closed."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "CISA adds the Optimizely Web Experimentation flaw, CVE-2026-132224, to its Known Exploited Vulnerabilities catalog, noting attackers used it to plant malicious JavaScript on high-profile websites."
     }
    ],
    "sources": [
@@ -1831,6 +1851,14 @@
     {
      "n": "Report URI",
      "u": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/25/idunno-anticsrf-rce-cve-2026-131914-exploited/"
+    },
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
    ],
    "ci": "IT",
@@ -1841,7 +1869,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "supply-chain",
-   "vector_detail": "Flaw in Optimizely's signup process used to inject JavaScript into customer projects",
+   "vector_detail": "CVE-2026-132224, a flaw in Optimizely Web Experimentation's signup process, used for initial access to inject JavaScript into customer projects",
    "restored": "2026-11-17",
    "duration_h": null,
    "duration_q": null,
@@ -1854,7 +1882,9 @@
    "topics": [
     "massexploit"
    ],
-   "cves": [],
+   "cves": [
+    "CVE-2026-132224"
+   ],
    "hospital": false,
    "ai": null,
    "ai_detail": null,
@@ -4489,8 +4519,8 @@
    "affected_q": null,
    "actor": null,
    "actor_conf": "unknown",
-   "vector": "unknown",
-   "vector_detail": null,
+   "vector": "vulnerability",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers used for initial access to steal stored secrets (credentials, client secrets, keys); no CVE published",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4514,12 +4544,12 @@
    "lat": 58.97,
    "lon": 5.733,
    "start": "2026-11-17",
-   "last": "2026-11-20",
+   "last": "2026-11-24",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Europe's largest gas supplier detected an ongoing attack on some of its IT systems. The state-controlled company said it wasn't a virus and didn't appear to target Equinor specifically. Staff had trouble reaching corporate applications, and a Reuters source said internal email was down.",
+   "summary": "Europe's largest gas supplier detected an ongoing attack on some of its IT systems. The state-controlled company said it wasn't a virus and didn't appear to target Equinor specifically. Staff had trouble reaching corporate applications, and a Reuters source said internal email was down. Norway's NSM later named Equinor among victims of a campaign exploiting a flaw in Microsoft's Azure API Management service.",
    "impact": "Oil and gas production kept running and the company says there's no sign data was stolen or altered. Equinor said on Nov 20 the attack had been stopped; it hasn't said whether all systems are fully restored.",
    "timeline": [
     {
@@ -4537,6 +4567,10 @@
     {
      "d": "2026-11-20",
      "t": "Equinor says the attack has been stopped; production normal."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Norway's National Security Authority (NSM) says Equinor and Skagerak Energi were among the victims of attackers exploiting a flaw in Microsoft's Azure API Management (Classic tiers) to steal secrets stored in customer instances. Microsoft says it identified the issue on Nov 18 and fixed it the next day; customers must rotate secrets. No CVE has been published."
     }
    ],
    "sources": [
@@ -4551,6 +4585,14 @@
     {
      "n": "Dark Reading",
      "u": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/"
+    },
+    {
+     "n": "NSM (Norwegian National Security Authority)",
+     "u": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management"
     }
    ],
    "region": "Europe",
@@ -4568,8 +4610,8 @@
    "affected_q": null,
    "actor": null,
    "actor_conf": "unknown",
-   "vector": "unknown",
-   "vector_detail": null,
+   "vector": "vulnerability",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers used for initial access to steal stored secrets (credentials, client secrets, keys); no CVE published",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4593,12 +4635,12 @@
    "lat": 59.14,
    "lon": 9.656,
    "start": "2026-11-18",
-   "last": "2026-11-19",
+   "last": "2026-11-24",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
-   "summary": "A day after Equinor's announcement, the eastern Norwegian renewable power utility said an attack had hit its IT systems. There's no evidence yet that the two incidents are linked.",
+   "summary": "A day after Equinor's announcement, the eastern Norwegian renewable power utility said an attack had hit its IT systems. Norway's NSM later named both companies among victims of a campaign exploiting a flaw in Microsoft's Azure API Management service.",
    "impact": "Operations and power production not affected; no sign of data loss, the company says.",
    "timeline": [
     {
@@ -4608,12 +4650,24 @@
     {
      "d": "2026-11-19",
      "t": "Company says it has a better view of the situation; no further details."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Norway's National Security Authority (NSM) says Equinor and Skagerak Energi were among the victims of attackers exploiting a flaw in Microsoft's Azure API Management (Classic tiers) to steal secrets stored in customer instances. Microsoft says it identified the issue on Nov 18 and fixed it the next day; customers must rotate secrets. No CVE has been published."
     }
    ],
    "sources": [
     {
      "n": "Dark Reading",
      "u": "https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/24/azure-apim-vulnerability-credential-theft/"
+    },
+    {
+     "n": "NSM (Norwegian National Security Authority)",
+     "u": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management"
     }
    ],
    "region": "Europe",
@@ -12736,6 +12790,408 @@
    ],
    "region": "North America",
    "last": "2026-11-09"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Stolen credentials used to reach version control, then an employee work account used to reach cloud infrastructure",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "todoist-breach-nov2026",
+   "title": "Todoist confirms customer data stolen after break-in with stolen credentials",
+   "org": "Doist (Todoist)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Software / productivity app",
+   "ci": "IT",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Online service (worldwide users)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-22",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "An attacker used stolen credentials to get into Todoist's version control and source code, then changed employee access controls and reached production cloud infrastructure through an employee's work account. The company says data for about 6% of its customers was taken.",
+   "impact": "Stolen data includes email addresses, older-format password hashes, account creation dates, API tokens and Slack integration tokens; for a tiny share of users, tasks and comments were searched for credentials. The Todoist for Outlook add-on was disabled.",
+   "timeline": [
+    {
+     "d": "2026-11-22",
+     "t": "Attacker uses stolen credentials to access Todoist's version control system and source code (Nov 22-23)."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Todoist publishes a security incident notice and its CEO apologizes; about 6% of customers affected."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "TechCrunch reports the stolen data includes password hashes and API and Slack tokens."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/25/todoist-confirms-6-of-customers-details-were-stolen-in-data-breach/"
+    },
+    {
+     "n": "Todoist security notice",
+     "u": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
+    }
+   ],
+   "last": "2026-11-25"
+  },
+  {
+   "affected": 100000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Internal monitoring system that could run commands on servers; then the company AWS account",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "easydns-breach",
+   "title": "easyDNS breach exposes customer data, AWS keys and email password hashes",
+   "org": "easyDNS",
+   "type": "breach",
+   "gov": false,
+   "sector": "Domain registrar / DNS",
+   "ci": "IT",
+   "region": "North America",
+   "countries": [
+    "CA"
+   ],
+   "place": "Toronto, Canada",
+   "lat": 43.651,
+   "lon": -79.383,
+   "start": "2026-11-25",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers got into Canadian domain registrar easyDNS through an internal monitoring system that could run commands on several servers, then logged into its AWS account. Customer contact and limited billing data, customers' own AWS keys for its Route 53 service and easyMail password hashes were exposed.",
+   "impact": "About 100,000 active users notified; about 550 customers' AWS keys were exposed and some were misused. Password hashes for 28,941 easyMail mailboxes and 6,413 SMTP passwords for inactive accounts were taken; the company says full card numbers, account passwords and REST API keys were not.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Attacker gains access Wednesday morning through an internal monitoring system."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Customers report misuse of their AWS keys; easyDNS finds unauthorized AWS logins, confirms the entry point and notifies about 550 affected key holders."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "CEO Mark Jeftovic posts an update; about 100,000 active users notified of exposed personal and billing data."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "BleepingComputer details the breach; the monitoring system is offline and the access path closed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 177789,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "phishing",
+   "vector_detail": "Voice phishing (vishing) to reach cloud business applications",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "boston-scientific-breach",
+   "title": "Boston Scientific breach exposes health and SSN data of about 177,000",
+   "org": "Boston Scientific",
+   "type": "breach",
+   "gov": false,
+   "sector": "Medical devices",
+   "ci": "Healthcare",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Marlborough, Massachusetts, USA",
+   "lat": 42.346,
+   "lon": -71.552,
+   "start": "2026-05-07",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers used voice phishing to get into Boston Scientific's cloud-based business applications in May and downloaded personal data. State breach filings now put the number of people affected at about 177,000.",
+   "impact": "Names, contact details, dates of birth, Social Security and ID numbers, medical, insurance, device and financial account information exposed. The company says its LATITUDE remote monitoring, connected devices and patient record systems weren't affected.",
+   "timeline": [
+    {
+     "d": "2026-05-07",
+     "t": "Attackers access and download data from cloud-based business applications (May 7-12)."
+    },
+    {
+     "d": "2026-05-12",
+     "t": "Boston Scientific discovers the intrusion."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "State breach notices filed; SecurityWeek reports about 177,789 people affected (some reports say 117,789), including 12,269 in Texas."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+    },
+    {
+     "n": "Boston Scientific data incident notice",
+     "u": "https://www.bostonscientific.com/en-US/data-incident.html"
+    },
+    {
+     "n": "Massachusetts data breach filing",
+     "u": "https://www.mass.gov/doc/assigned-data-breach-number-27986-boston-scientific-corporation/download"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Third-party accommodation booking system; entry method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "flight-centre-booking-breach",
+   "title": "Flight Centre customer records accessed through outside hotel booking system",
+   "org": "Flight Centre Travel Group",
+   "type": "breach",
+   "gov": false,
+   "sector": "Travel",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "AU"
+   ],
+   "place": "Brisbane, Australia",
+   "lat": -27.468,
+   "lon": 153.028,
+   "start": "2026-11-26",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Flight Centre Travel Group told the Australian stock exchange that unknown people accessed customer records through a third-party accommodation booking system used by Flight Centre, Travel Associates, Cruiseabout and some independent agents.",
+   "impact": "A significant number of records may have been accessed, mostly names and basic travel details; a very small share include passport details, contact details, birth dates or health and mobility information. No payment data found so far; flight and corporate bookings unaffected.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "FLT discloses unusual activity in a third-party accommodation booking system to the ASX; working with the vendor and Mandiant and rotating keys and credentials."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ASX announcement",
+     "u": "https://announcements.asx.com.au/asxpdf/20261126/pdf/07731r59zrz6zd.pdf"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/"
+    }
+   ],
+   "last": "2026-11-26"
+  },
+  {
+   "affected": 166,
+   "affected_unit": "devices",
+   "affected_q": "min",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Compromised GoodCloud remote-management service used to push commands to devices; underlying flaw not named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "glinet-goodcloud-compromise",
+   "title": "Hackers hijack GL.iNet's GoodCloud service to plant malware on routers",
+   "org": "GL.iNet",
+   "type": "attack",
+   "gov": false,
+   "sector": "Networking",
+   "ci": "IT",
+   "region": "Asia-Pacific",
+   "countries": [
+    "CN"
+   ],
+   "place": "Shenzhen, China",
+   "lat": 22.543,
+   "lon": 114.058,
+   "start": "2026-11-20",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers compromised GoodCloud, the cloud remote-management service of travel-router maker GL.iNet, and used it to run commands as root and install malware on customers' routers and KVM devices. GL.iNet says the cloud flaw is fixed but infected devices must be cleaned separately.",
+   "impact": "Number of devices unknown. A GL.iNet partner found 166 of 199 routers it checked showed the Nov 20 attack, an older backdoor, or both; a root shell means keys, passwords and profiles on devices could be copied.",
+   "timeline": [
+    {
+     "d": "2026-11-20",
+     "t": "GL.iNet discovers the GoodCloud compromise and publishes a security notice; malware pushed to managed devices."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Partner RemoteToHome reports 166 of 199 routers checked show the attack or an older backdoor; it suspects a command-injection flaw in the GoodCloud client, which GL.iNet hasn't confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/"
+    },
+    {
+     "n": "GL.iNet security notice",
+     "u": "https://www.gl-inet.com/en-eu/blogs/blog/glinet-security-notice-2026-11-20"
+    }
+   ],
+   "last": "2026-11-23"
+  },
+  {
+   "affected": 8000,
+   "affected_unit": "customers",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2026-11-19",
+   "duration_h": 36,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "stadtwerke-wittenberg",
+   "title": "Attack on Stadtwerke Wittenberg cuts phone and internet for 8,000 customers",
+   "org": "Stadtwerke Wittenberg (Wittenberg-Net)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
+   "place": "Lutherstadt Wittenberg, Germany",
+   "lat": 51.866,
+   "lon": 12.649,
+   "start": "2026-11-18",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "A targeted attack overnight into Wednesday forced the Wittenberg municipal utility to disconnect and shut down systems, cutting phone and internet service from its telecom subsidiary Wittenberg-Net.",
+   "impact": "About 8,000 customers lost phone and internet; the district office couldn't be reached by phone and town hall staff had no internet. Service was largely restored on Thursday.",
+   "timeline": [
+    {
+     "d": "2026-11-18",
+     "t": "Targeted attack overnight; systems disconnected and shut down as a precaution, cutting phone and internet for about 8,000 customers. Authorities informed."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Utility says phone and internet are largely restored and expects the fault fully fixed during the day."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Volksstimme (dpa)",
+     "u": "https://www.volksstimme.de/panorama/nach-it-angriff-in-wittenberg-versorgung-wiederhergestellt-4358944"
+    }
+   ],
+   "last": "2026-11-19"
   }
  ],
  "field_notes": {
