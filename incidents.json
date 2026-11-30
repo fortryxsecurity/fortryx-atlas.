@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:12:00-05:00",
+ "updated": "2026-11-30T09:14:47-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -1760,17 +1760,21 @@
    "lat": 42.879,
    "lon": -71.951,
    "start": "2026-11-16",
-   "last": "2026-11-16",
+   "last": "2026-11-30",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
    "summary": "A server outage at the hospital and its Jaffrey and Antrim sites turned out to be a cyber incident. Ambulances were diverted and some elective surgeries were cancelled.",
-   "impact": "Ambulance diversion; elective major surgeries cancelled through Nov 23; outpatient radiology and lab unavailable. Nearby Cheshire Medical Center saw extra patients.",
+   "impact": "Ambulance diversion early on; elective major surgeries, outpatient radiology and lab visits postponed (still the case Nov 30). Phones and online billing restored. Nearby Cheshire Medical Center saw extra patients.",
    "timeline": [
     {
      "d": "2026-11-16",
      "t": "After days of a server outage, the hospital confirms it was a cyber incident; no restoration timeline yet."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "WMUR: about three weeks after the outage began, phones and online billing are back but outpatient lab visits, radiology appointments and major elective surgeries are still being postponed; staff are still restoring systems and the investigation continues."
     }
    ],
    "sources": [
@@ -1781,6 +1785,10 @@
     {
      "n": "JEMS / Keene Sentinel",
      "u": "https://www.jems.com/ems-operations/it-network-outage-at-nh-hospital-diverts-ambulances-delays-surgeries/"
+    },
+    {
+     "n": "WMUR",
+     "u": "https://www.wmur.com/article/monadnock-hospital-cyber-investigation-11302026/74562585"
     }
    ],
    "ci": "Healthcare",
@@ -8374,7 +8382,7 @@
    "confidence": "confirmed",
    "severity": 3,
    "summary": "The Czech Digital and Information Agency said it recorded an attempted cyberattack on Portál občana, the national citizen portal, on Sunday morning and took it offline, along with the Public Administration Portal as a precaution. The agency says no data leaked. The portal's page title briefly read \"Hacked by Gothic Panda Enterprises\"; Hospodářské noviny notes that echoes a Chinese espionage group's nickname but the claim is unverified.",
-   "impact": "Citizens can't use Portál občana (used for data boxes, register extracts and applications), the Public Administration Portal or the eDoklady digital ID app; DIA hopes to restore them Monday morning.",
+   "impact": "Citizens can't use Portál občana (data boxes, register extracts, applications), the Public Administration Portal, the eDoklady digital ID app or weapons-register extracts; DIA says the services are technically ready but won't reopen until that is safe, and gives no date.",
    "timeline": [
     {
      "d": "2026-11-29",
@@ -8395,6 +8403,10 @@
     {
      "d": "2026-11-30",
      "t": "Monday morning Portál občana, the Public Administration Portal and eDoklady are still down. DIA spokesman Jakub Palata tells ČTK the services are technically ready and are being reopened only once that is safe for user data; evidence is being secured for the investigation and data most likely did not leak."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Still down Monday afternoon with no new date. ČTK reports people also can't get extracts from the Central Weapons Register and that the police cybercrime unit NCTEKK is handling the case. DIA says it has traced the attack path and is securing evidence with NÚKIB; ESET's Jakub Šuman warns the on-screen \"Gothic Panda\" message proves nothing about origin and could be a false flag."
     }
    ],
    "sources": [
@@ -8445,6 +8457,22 @@
     {
      "n": "Deník N",
      "u": "https://denikn.cz/minuta/2273617"
+    },
+    {
+     "n": "ČTK / České noviny",
+     "u": "https://www.ceskenoviny.cz/zpravy/experti-napadeni-portalu-obcana-je-zavazne/2908251"
+    },
+    {
+     "n": "ČT24",
+     "u": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne-380071"
+    },
+    {
+     "n": "DIA update",
+     "u": "https://www.dia.gov.cz/cs/aktuality/pokus-o-kyberneticky-utok-na-portal-obcana"
+    },
+    {
+     "n": "CNews.cz",
+     "u": "https://www.cnews.cz/clanky/portal-obcana-i-edoklady-jsou-po-kyberutoku-stale-mimo-provoz-na-webu-je-podpis-cinskych-hackeru/"
     }
    ],
    "region": "Europe",
@@ -11980,9 +12008,9 @@
    "last": "2026-11-29"
   },
   {
-   "affected": 113855,
+   "affected": 730000,
    "affected_unit": "people",
-   "affected_q": "min",
+   "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "unknown",
@@ -12022,7 +12050,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "Between Nov 17 and 24, someone using an overseas IP address looked up the names, addresses and phone numbers of registered-mail recipients through the mobile Internet Post Office's delivery-location change service. Korea Post found it on Nov 25 and confirmed the leak on Nov 28.",
-   "impact": "One day of data alone covered 113,855 recipients, including companies; the full total is still being counted. The service and non-member login were suspended and overseas access to the mobile site blocked; officials warn of targeted phishing posing as postal carriers.",
+   "impact": "About 730,000 recipients, including companies, had names, addresses and phone numbers exposed, along with sender names. The service and non-member login were suspended and overseas access to the mobile site blocked; officials warn of targeted phishing posing as postal carriers.",
    "timeline": [
     {
      "d": "2026-11-17",
@@ -12035,6 +12063,10 @@
     {
      "d": "2026-11-28",
      "t": "Korea Post confirms 113,855 people in a single day of data were exposed, reports to the PIPC and asks police to investigate; its head apologizes."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Korea Post says counting the full Nov 17-24 period raises the total to about 730,000 people whose names, addresses and phone numbers were exposed, including the names of organizations that sent the registered mail."
     }
    ],
    "sources": [
@@ -12049,9 +12081,13 @@
     {
      "n": "News1",
      "u": "https://news1.kr/it-science/security-hacking/6369523"
+    },
+    {
+     "n": "Sidae",
+     "u": "https://www.sidae.com/article/2026113020124122831"
     }
    ],
-   "last": "2026-11-28"
+   "last": "2026-11-30"
   },
   {
    "affected": 190000,
@@ -13192,6 +13228,773 @@
     }
    ],
    "last": "2026-11-19"
+  },
+  {
+   "gov": false,
+   "affected": 400,
+   "affected_unit": "organizations",
+   "affected_q": "min",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "React2Shell (CVE-2025-55182), an unauthenticated remote code execution flaw in React Server Components, used for initial access to Next.js servers; secrets then harvested and an SSH key planted.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2025-55182"
+   ],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "CloudSEK says AI tools automated the campaign; the attacker validated stolen keys against Claude, OpenAI and Gemini models and ran AI requests on stolen Claude Code tokens.",
+   "ai_conf": "assessed",
+   "id": "react2keys-campaign",
+   "title": "AI-driven React2Keys campaign steals 50,000 secrets from 400 organizations via React2Shell",
+   "org": "Organizations running unpatched Next.js servers (React2Keys campaign)",
+   "type": "breach",
+   "sector": "Software / Cloud",
+   "ci": "IT",
+   "place": "Global (internet-facing Next.js servers)",
+   "lat": null,
+   "lon": null,
+   "countries": [],
+   "start": "2026-11-09",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Researchers at CloudSEK say they got into the infrastructure of an automated, AI-assisted campaign that exploited the React2Shell flaw in React Server Components to break into Next.js servers between Nov 9 and 19 and harvest stored secrets. No victim organizations have been named.",
+   "impact": "More than 50,000 credentials from at least 19,000 hosts at 400 organizations, including AWS, Azure and Google Cloud keys, Anthropic, OpenAI and Gemini API keys, Claude Code OAuth tokens, GitHub tokens, database credentials and crypto exchange and wallet keys; an SSH key was planted for persistence, so access can outlast patching.",
+   "timeline": [
+    {
+     "d": "2026-11-09",
+     "t": "Campaign begins: the attacker watches Certificate Transparency logs for new TLS certificates, scans the domains for Next.js and exploits React2Shell to steal secrets (Nov 9-19, per CloudSEK)."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "BleepingComputer reports CloudSEK's findings: a 1.9-million-line exfiltration log, over 50,000 credentials from 19,000+ hosts at 400 organizations, and stolen AI keys tested against Claude, OpenAI and Gemini models. CloudSEK urges patching, rotating credentials and checking for unauthorized SSH keys."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/"
+    },
+    {
+     "n": "CloudSEK research",
+     "u": "https://www.cloudsek.com/blog/react2keys-react2shell-ai-powered-credential-theft"
+    }
+   ],
+   "region": "Global / multi-region",
+   "last": "2026-11-30"
+  },
+  {
+   "gov": false,
+   "affected": 309342,
+   "affected_unit": "accounts",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "iij-isp-mail-breach",
+   "title": "Break-in at IIJ mail platform may expose 309,000 email logins at 13 Japanese ISPs",
+   "org": "Internet Initiative Japan (IIJ)",
+   "type": "breach",
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "place": "Tokyo, Japan",
+   "lat": 35.702,
+   "lon": 139.745,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-11-19",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "IIJ says an outside party got into a server of the mail service it runs for internet providers and cable TV operators. Up to 309,342 email addresses and mail passwords belonging to customers of up to 13 operators may have leaked.",
+   "impact": "Affected operators have started telling their users to change mail passwords; IIJ says its IIJmio and IIJ Secure MX services and other operators were not affected. The server was taken off the network.",
+   "timeline": [
+    {
+     "d": "2026-11-19",
+     "t": "A provider asks IIJ about suspicious usage records in its mail service."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "IIJ confirms traces of unauthorized access on one server and takes it off the network."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "IIJ announces the breach: up to 309,342 email addresses and passwords at up to 13 ISPs and cable operators may have leaked; scope still being checked."
+    }
+   ],
+   "sources": [
+    {
+     "n": "INTERNET Watch",
+     "u": "https://internet.watch.impress.co.jp/docs/news/2160549.html"
+    },
+    {
+     "n": "ITmedia Mobile",
+     "u": "https://www.itmedia.co.jp/mobile/amp/2611/30/news079.html"
+    },
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261130de83916"
+    },
+    {
+     "n": "Nikkei",
+     "u": "https://www.nikkei.com/article/DGXZQOUC306FZ0Q6A131C2000000/"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "gov": false,
+   "affected": 428,
+   "affected_unit": "records",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "jera-unauthorized-access",
+   "title": "Japan's largest power generator JERA confirms data leak after break-in",
+   "org": "JERA Co., Inc.",
+   "type": "breach",
+   "sector": "Energy",
+   "ci": "Energy",
+   "place": "Tokyo, Japan",
+   "lat": 35.681,
+   "lon": 139.773,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-11-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "JERA says an outside party got into a system it uses around 23:00 on Nov 28 and that 428 items of information leaked. It has not said what kind of data was taken.",
+   "impact": "428 items leaked; content still under investigation. JERA says there was no system failure and no effect on power plant operations or electricity supply.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "Unauthorized access to a system used by JERA around 23:00; leak of information confirmed."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "JERA publishes a first report: 428 items leaked, no impact on power generation or supply; investigation continuing."
+    }
+   ],
+   "sources": [
+    {
+     "n": "JERA notice (first report)",
+     "u": "https://www.jera.co.jp/news/notice/20261129_2615"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-29"
+  },
+  {
+   "gov": false,
+   "affected": 1662210,
+   "affected_unit": "records",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "felissimo-breach",
+   "title": "Mail-order firm Felissimo says 1.66 million email addresses may have leaked",
+   "org": "Felissimo Corporation",
+   "type": "breach",
+   "sector": "Retail",
+   "ci": null,
+   "place": "Kobe, Japan",
+   "lat": 34.69,
+   "lon": 135.196,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-11-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Kobe-based mail-order retailer Felissimo says unauthorized access may have exposed up to about 1.66 million email addresses and related data held for its mailings.",
+   "impact": "Up to 1,662,210 email addresses may have leaked; Business+IT reports card numbers from an old service around 2005 were stored without encryption. Customers are warned about suspicious emails.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "Felissimo announces unauthorized access that may have exposed up to about 1.66 million email addresses and related data."
+    }
+   ],
+   "sources": [
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261128de82980"
+    },
+    {
+     "n": "Nikkei",
+     "u": "https://www.nikkei.com/article/DGXZQOUF290890Z21C26A1000000/"
+    },
+    {
+     "n": "Business+IT (via Yahoo! News)",
+     "u": "https://news.yahoo.co.jp/articles/872b9a1985f6040e5a365868a93fb074e52bc619"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-28"
+  },
+  {
+   "gov": false,
+   "affected": 882519,
+   "affected_unit": "records",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Abuse of the online store's address-book download function",
+   "restored": "2026-11-29",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "daimaru-matsuzakaya-online",
+   "title": "Daimaru Matsuzakaya online store address-book hack exposes 882,519 entries",
+   "org": "Daimaru Matsuzakaya Department Stores",
+   "type": "breach",
+   "sector": "Retail",
+   "ci": null,
+   "place": "Tokyo, Japan",
+   "lat": 35.672,
+   "lon": 139.806,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-11-27",
+   "status": "resolved",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers abused the address-book download function of the Daimaru Matsuzakaya online store and took 882,519 saved sender and recipient entries. The store and its Smashopi service were shut while the company investigated.",
+   "impact": "Names, furigana, company names, addresses, phone numbers and memos of buyers and gift recipients, including former members; member data, passwords and card details were not affected. The online store reopened Nov 29.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "The company announces that its online store was accessed without authorization and about 880,000 address-book entries leaked; the store and Smashopi are taken offline."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Investigation finished on Nov 28; the online store and Smashopi resume at 9:00."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Parent J. Front Retailing says the effect on its results should be minor."
+    }
+   ],
+   "sources": [
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261127de82785"
+    },
+    {
+     "n": "Business+IT",
+     "u": "https://www.sbbit.jp/article/cont1/188898"
+    },
+    {
+     "n": "Techno Edge",
+     "u": "https://www.techno-edge.net/article/2026/11/30/5853.html"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "gov": false,
+   "affected": 22,
+   "affected_unit": "records",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "A vulnerability in the CrossMeetz application (not named) used for initial access",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "nssol-crossmeetz-bank",
+   "title": "Hack of NS Solutions' CrossMeetz FX service leaks a bank's corporate remittance requests",
+   "org": "NS Solutions (CrossMeetz)",
+   "type": "breach",
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "place": "Tokyo, Japan",
+   "lat": 35.676,
+   "lon": 139.781,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-11-24",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "NS Solutions says an outside party exploited a flaw in its CrossMeetz internet foreign-exchange application to get into one client bank's corporate FX environment overnight on Nov 24. The bank has not been named in the company's notice.",
+   "impact": "Details of 22 corporate foreign remittance requests (payer and payee names, addresses, account numbers, amounts and purposes) leaked, plus some user IDs, login history and hashed passwords. The bank's service is suspended from Nov 25; other banks unaffected.",
+   "timeline": [
+    {
+     "d": "2026-11-24",
+     "t": "Overnight intrusion into one bank's CrossMeetz corporate FX environment through an application flaw."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Intrusion discovered in the morning; the service for that bank is suspended."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "NS Solutions discloses the leak of 22 remittance requests; no secondary harm confirmed; resumption to be decided with the bank."
+    }
+   ],
+   "sources": [
+    {
+     "n": "NS Solutions press release",
+     "u": "https://www.nssol.nipponsteel.com/press/2026/20261127_173000.html"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-27"
+  },
+  {
+   "gov": false,
+   "affected": 80800,
+   "affected_unit": "accounts",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "smartnews-breach",
+   "title": "SmartNews widens breach tally to tens of thousands of user records",
+   "org": "SmartNews, Inc.",
+   "type": "breach",
+   "sector": "Media / Technology",
+   "ci": null,
+   "place": "Tokyo, Japan",
+   "lat": 35.664,
+   "lon": 139.729,
+   "countries": [
+    "JP"
+   ],
+   "start": "2026-10-31",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "News app operator SmartNews says unauthorized access discovered on Oct 31 may have exposed more data than first thought. Its second report adds users' internal IDs, phone numbers and points-account records.",
+   "impact": "About 2,600 user emails, 13,300 hashed emails, 2,500 phone numbers, 80,800 internal IDs and 59,300 account records (such as points balances), plus contacts at media, advertising and other partners; no passwords or card data.",
+   "timeline": [
+    {
+     "d": "2026-10-31",
+     "t": "Unauthorized access to SmartNews systems."
+    },
+    {
+     "d": "2026-11-06",
+     "t": "SmartNews publishes its first report on the incident."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Second report widens the possible exposure to about 80,800 user internal IDs, 59,300 points-account records and 2,500 phone numbers; no secondary harm confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SmartNews notice (second report)",
+     "u": "https://about.smartnews.com/ja/news/2629.html"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-11-30"
+  },
+  {
+   "gov": false,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "hospital-clinico-uchile",
+   "title": "Cyberattack disrupts Universidad de Chile's teaching hospital in Santiago",
+   "org": "Hospital Clínico de la Universidad de Chile",
+   "type": "attack",
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "place": "Santiago, Chile",
+   "lat": -33.42,
+   "lon": -70.653,
+   "countries": [
+    "CL"
+   ],
+   "start": "2026-11-14",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The hospital confirmed a cybersecurity incident detected on the morning of Nov 14 that took part of its IT systems out of service. Clinical care continued while it worked with Chile's National Cybersecurity Agency (ANCI) to restore systems.",
+   "impact": "Appointment booking by website and phone centre interrupted; some support processes disrupted; hospital website down for days. Lawmakers asked ANCI and health authorities whether patient records were affected; no data theft confirmed.",
+   "timeline": [
+    {
+     "d": "2026-11-14",
+     "t": "IT team detects a cybersecurity incident Saturday morning affecting part of the hospital's systems."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Hospital statement confirms the incident; clinical care operating, booking channels affected; working with ANCI and the university's IT office."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Website still down; deputies send oversight requests to ANCI, the Health Superintendency and the university over possible effects on patient data."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Appointment booking through the website and contact centre remains interrupted; no restoration date given."
+    }
+   ],
+   "sources": [
+    {
+     "n": "T13",
+     "u": "https://www.t13.cl/noticia/nacional/hospital-clinico-universidad-chile-denuncia-ciberataque-presenta-dificultades-p-16-11-2026"
+    },
+    {
+     "n": "El Dínamo",
+     "u": "https://www.eldinamo.cl/pais/2026/11/16/ciberataque-golpea-sistemas-del-hospital-clinico-de-la-u-de-chile-que-pasa-con-la-atencion-de-pacientes/"
+    },
+    {
+     "n": "BioBioChile",
+     "u": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/17/ciberataque-a-hospital-clinico-de-la-u-de-chile-activa-a-parlamentarios-por-efectos-del-hackeo.shtml"
+    },
+    {
+     "n": "Portal Red Salud",
+     "u": "https://portalredsalud.cl/2026/11/18/incidente-de-ciberseguridad-afecta-sistemas-del-hospital-clinico-de-la-universidad-de-chile/"
+    }
+   ],
+   "region": "Latin America & Caribbean",
+   "last": "2026-11-18"
+  },
+  {
+   "gov": true,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "formosa-province-cyberattack",
+   "title": "Cyberattack knocks out Formosa province's government systems, hitting hospitals",
+   "org": "Government of Formosa Province",
+   "type": "attack",
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Formosa, Argentina",
+   "lat": -26.185,
+   "lon": -58.175,
+   "countries": [
+    "AR"
+   ],
+   "start": "2026-11-03",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The provincial government of Formosa in northern Argentina said a cyberattack disrupted its digital services and that it began restoring them progressively in the early hours of Tuesday. Hospitals, the education system and the provincial health insurer were among those affected.",
+   "impact": "Hospital Interdistrital Evita reported problems with IT tools; at Hospital Central new appointments, lab results and referrals were held up. The education system ran in contingency mode, official email was suspended, the city took part of its systems offline and IASEP closed branches. Authorities have not said whether data leaked.",
+   "timeline": [
+    {
+     "d": "2026-11-03",
+     "t": "Provincial government says a cyberattack hit its digital services and progressive restoration began early Tuesday.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-04",
+     "t": "Services still partly down: Hospital Central patients turned away for new appointments and results; education system in contingency mode, official email suspended; government promises updates until full normalization."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Diario Opinión",
+     "u": "https://www.diariopinion.com.ar/11830-el-gobierno-avanza-en-la-restauracion-de-sus-sistemas-tras-el-ciberataque-mientras-persisten-las-contingencias-en-organismos-publicos"
+    },
+    {
+     "n": "El Comercial (Radio Uno)",
+     "u": "https://www.elcomercial.com.ar/58313-caida-del-sistema-digital-provincial-por-ciberataque-afecta-la-atencion-en-el-hospital-central"
+    }
+   ],
+   "region": "Latin America & Caribbean",
+   "last": "2026-11-04"
+  },
+  {
+   "gov": false,
+   "affected": 10,
+   "affected_unit": "accounts",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Unretired cloud access key issued to a third-party AI vendor, believed stolen from the vendor's GitHub repository; secrets found inside then reused to move laterally",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Barracuda says the probe names, methods and hunting routines matched the ARTEX agentic AI attack framework.",
+   "ai_conf": "official",
+   "id": "barracuda-cloud-breach",
+   "title": "Barracuda says ARTEX-style intruder roamed 10 of its cloud accounts using a forgotten vendor key",
+   "org": "Barracuda Networks",
+   "type": "breach",
+   "sector": "Cybersecurity vendor",
+   "ci": "IT",
+   "place": "Campbell, California, US",
+   "lat": 37.287,
+   "lon": -121.95,
+   "countries": [
+    "US"
+   ],
+   "start": "2026-11-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Barracuda says an attacker used a cloud access key it had given a third-party AI vendor, and never retired, to move through about 10 of its cloud accounts over 44 hours on Nov 1-2. It says the tooling matched the ARTEX agentic AI pentest framework and the attacker hunted for crypto wallet secrets.",
+   "impact": "Secrets and keys were taken from data-analytics, source-code and Kubernetes environments and a backdoor left in a cluster. The attacker reached a system holding Barracuda XDR customer integration credentials; Barracuda found no evidence they were stolen but asked contacted customers to rotate them.",
+   "timeline": [
+    {
+     "d": "2026-11-01",
+     "t": "Intruder starts using a stolen cloud access key and spends about 44 hours (Nov 1-2) moving across roughly 10 cloud accounts."
+    },
+    {
+     "d": "2026-11-04",
+     "t": "Barracuda discovers the intrusion."
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Barracuda publishes its own analysis: the key was given to an AI vendor for an old project and believed stolen from that vendor's GitHub repository in October; probing labels and routines match ARTEX."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "SecurityWeek, BleepingComputer and Risky Business report the breach; Barracuda has not attributed it to any group and says it resembles an October intrusion at Railway."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/barracuda-hacked-amid-surge-in-artex-powered-cyberattacks/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/"
+    },
+    {
+     "n": "Risky Business",
+     "u": "https://risky.biz/risky-bulletin-hackers-accessed-barracudas-cloud/"
+    }
+   ],
+   "region": "North America",
+   "last": "2026-11-16"
+  },
+  {
+   "gov": false,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "hsbc-uk-app-payday",
+   "title": "HSBC UK app fails for some customers on payday",
+   "org": "HSBC UK",
+   "type": "outage",
+   "sector": "Banking",
+   "ci": "Financial services",
+   "place": "Birmingham, UK",
+   "lat": 52.478,
+   "lon": -1.909,
+   "countries": [
+    "GB"
+   ],
+   "start": "2026-11-30",
+   "status": "ongoing",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "HSBC UK customers reported problems logging in to the banking app and moving money from just after 9am on Nov 30, a common payday. HSBC said on X it was experiencing some technical issues.",
+   "impact": "Some customers could not log in, see their pay or transfer money in the app; The Independent says the problem appeared relatively limited. No restoration time reported.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "App problems start just after 9am UK time according to Downdetector; HSBC acknowledges technical issues on X. No fix reported yet."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Independent (via Yahoo Finance UK)",
+     "u": "https://uk.finance.yahoo.com/news/hsbc-down-banking-app-not-103751871.html"
+    }
+   ],
+   "region": "Europe",
+   "last": "2026-11-30"
   }
  ],
  "field_notes": {
