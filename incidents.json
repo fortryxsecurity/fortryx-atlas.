@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:11:00-05:00",
+ "updated": "2026-11-29T19:08:00-05:00",
  "cadence_hours": 2,
  "window_start": "2026-10-09",
  "incidents": [
@@ -14,13 +14,13 @@
    "lat": 38.871,
    "lon": -77.056,
    "start": "2026-11-27",
-   "last": "2026-11-27",
+   "last": "2026-11-28",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "reported",
    "severity": 3,
    "summary": "Reuters, citing unnamed sources, reported that personnel access to Cloud One, the Air Force's main cloud computing platform, was disrupted after the service found within roughly the past month that hackers had broken in.",
-   "impact": "Disrupted access for Air Force personnel; back-office migrations paused and updates to existing apps blocked, per Reuters. Scope of any data exposure not public.",
+   "impact": "Disrupted access for Air Force personnel; back-office migrations paused, updates to existing apps blocked and some admin rights revoked, per Reuters. Cloud One hosts personnel, payroll, maintenance logistics and combat-support apps; an AP source says no mission-critical or classified systems were affected. Scope of any data exposure not public.",
    "timeline": [
     {
      "d": "2026-11-27",
@@ -29,6 +29,10 @@
     {
      "d": "2026-11-27",
      "t": "Pentagon tells AFP its systems are \"safe, secure\" without directly denying the breach. NBC News and Federal News Network confirm it via unnamed sources; Reuters says intruders used a software flaw to reach the platform's control plane, and migrations and app updates are paused."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "AP, citing a person familiar with the incident, reports no mission-critical or classified systems were affected and says the Pentagon's Cyber Defense Command has mitigated the threat; it dates the intrusion to early 2026. The incident is being investigated with the National Security Council and Homeland Security Council. The Air Force still won't comment on specific networks; no actor or flaw named."
     }
    ],
    "sources": [
@@ -47,6 +51,14 @@
     {
      "n": "Fortune (citing Reuters)",
      "u": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/"
+    },
+    {
+     "n": "Military.com (citing Reuters)",
+     "u": "https://www.military.com/us-air-force-computing-platform-breached-by-hackers-report"
+    },
+    {
+     "n": "AP via SecurityWeek",
+     "u": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
     }
    ],
    "ci": "Defense",
@@ -8842,7 +8854,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "The Cook County Circuit Court clerk's online portal and online case search have been down since at least Tuesday, Nov 24. The clerk's office says it identified a cybersecurity incident affecting the portal and that users' personal information was not compromised.",
-   "impact": "The CCC Portal and Online Case Search for the country's largest unified court system are unavailable until further notice; no restoration date given. The office hasn't said what happened or whether other data was accessed.",
+   "impact": "The CCC Portal and Online Case Search for the country's largest unified court system are unavailable until further notice; courts are working on paper, with in-person filing and slower docketing and records requests. Hearings continue as scheduled; no restoration date given.",
    "timeline": [
     {
      "d": "2026-11-24",
@@ -8856,6 +8868,10 @@
     {
      "d": "2026-11-28",
      "t": "Clerk says users' personal information was not compromised and it is working to safely restore access; no timeline given and no group has claimed responsibility."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Clerk Mariyana Spyropoulos's office says in a Sunday news release that court records still can't be reached online and no personal information appears to have been compromised. Courts switch to paper documents from Monday; hearings go ahead as scheduled, filings can be made in person, and docketing and records requests will take longer. No restoration date."
     }
    ],
    "sources": [
@@ -8866,9 +8882,13 @@
     {
      "n": "Daily Herald",
      "u": "https://www.dailyherald.com/2026/11/27/cook-county-circuit-court-online-portal-outage-cybersecurity-incident/"
+    },
+    {
+     "n": "Chicago Sun-Times",
+     "u": "https://chicago.suntimes.com/illinois/2026/11/29/cook-county-court-website-down-after-cybersecurity-incident-last-week"
     }
    ],
-   "last": "2026-11-28"
+   "last": "2026-11-29"
   },
   {
    "affected": null,
@@ -10667,6 +10687,218 @@
    ],
    "region": "Europe",
    "last": "2026-11-26"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "waterbury-public-schools",
+   "title": "Cybersecurity incident forces Waterbury Public Schools to take systems offline",
+   "org": "Waterbury Public Schools",
+   "type": "attack",
+   "gov": true,
+   "sector": "Education (K-12)",
+   "ci": null,
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Waterbury, Connecticut, US",
+   "lat": 41.5582,
+   "lon": -73.0515,
+   "start": "2026-11-29",
+   "status": "investigating",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Waterbury Public Schools in Connecticut says it identified a cybersecurity incident affecting parts of its technology network. Its IT team took affected systems offline and restricted network access as a precaution.",
+   "impact": "Parts of the district's network offline; the district hasn't said which systems or whether data was taken. Law enforcement notified; outside legal counsel and a forensics firm hired to investigate and restore systems.",
+   "timeline": [
+    {
+     "d": "2026-11-29",
+     "t": "District and city officials disclose a recently identified cybersecurity incident; affected systems taken offline and network access restricted. Law enforcement notified, outside counsel and a forensics firm brought in. No details on cause or data."
+    }
+   ],
+   "sources": [
+    {
+     "n": "WFSB",
+     "u": "https://www.wfsb.com/2026/11/29/waterbury-public-schools-investigating-cybersecurity-incident-city-officials-say/"
+    },
+    {
+     "n": "WTNH",
+     "u": "https://www.wtnh.com/news/connecticut/new-haven/waterbury-public-schools-investigating-cybersecurity-incident/"
+    },
+    {
+     "n": "Greenwich Time / CT Insider",
+     "u": "https://www.greenwichtime.com/waterbury/article/waterbury-schools-cybersecurity-incident-22555313.php"
+    }
+   ],
+   "last": "2026-11-29"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "aeon-credit-hk",
+   "title": "Hackers access AEON Credit Service Hong Kong's systems, forcing card replacements",
+   "org": "AEON Credit Service (Asia)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Consumer credit / credit cards",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "HK"
+   ],
+   "place": "Hong Kong",
+   "lat": 22.3193,
+   "lon": 114.1694,
+   "start": "2026-11-18",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "AEON Credit Service (Asia) says unauthorized third parties got into its back-end systems after it saw unusual delays and timeouts in customer-facing systems on Nov 18. Its online portal and app were down for more than 40 hours. The company says there is no evidence customer data has been misused.",
+   "impact": "Cardholders couldn't view statements, make repayments or complete 3D Secure checks while the portal and app were offline. Card-not-present limits for affected customers set to HK$0, cardless transactions suspended, and new card numbers issued free; credit limits, balances and reward points unaffected. Number of affected customers not disclosed.",
+   "timeline": [
+    {
+     "d": "2026-11-18",
+     "t": "Unusual response delays and timeouts in customer-facing systems; online and app platforms put into maintenance that evening."
+    },
+    {
+     "d": "2026-11-21",
+     "t": "After more than 40 hours of disruption, AEON posts a notice confirming unauthorized access to its systems and says there's no evidence customer information has been misused."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Stock-exchange filing says unauthorized access to back-end systems was identified; independent cybersecurity and forensics experts engaged; board sees no material impact on operations or finances."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "AEON sets card-not-present limits to HK$0 for affected cardholders, suspends their cardless transactions and reissues cards with new numbers. It says it has reported the incident to the privacy commissioner and police."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Dimsum Daily",
+     "u": "https://www.dimsumdaily.hk/aeon-credit-service-reports-unauthorised-system-access-after-two-day-online-outage/"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376062/aeon-sets-cardless-payment-limit-0-customers-affected-cyber-attack"
+    },
+    {
+     "n": "AASTOCKS",
+     "u": "https://www.aastocks.com/share/news/aafn/NOW.1557019?lang=eng"
+    }
+   ],
+   "last": "2026-11-27"
+  },
+  {
+   "affected": 90000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Contractor operating the SmartPLAY system detected the attack; method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "hk-smartplay-breach",
+   "title": "Attack on Hong Kong's SmartPLAY booking system exposes about 90,000 users",
+   "org": "Leisure and Cultural Services Department (LCSD), Hong Kong",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government (recreation booking)",
+   "ci": "Government",
+   "region": "Asia-Pacific",
+   "countries": [
+    "HK"
+   ],
+   "place": "Hong Kong",
+   "lat": 22.383,
+   "lon": 114.188,
+   "start": "2026-11-26",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Hong Kong's privacy commissioner is investigating a breach of SmartPLAY, the government system for booking public sports and recreation facilities, after the LCSD reported that its contractor had detected an attack. About 90,000 users may be affected.",
+   "impact": "Names, gender, dates of birth, addresses, emails and phone numbers of about 90,000 users may have leaked; LCSD says SmartPLAY stores no card or payment data. Online password recovery suspended, so users must go to a venue in person.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "LCSD's contractor tells the department about the breach; LCSD says measures were taken immediately to stop the attack."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "PCPD opens an investigation after LCSD's notification and says about 90,000 users' personal data may have leaked. LCSD temporarily disables password recovery."
+    }
+   ],
+   "sources": [
+    {
+     "n": "RTHK",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1879523-20261127.htm"
+    },
+    {
+     "n": "Dimsum Daily",
+     "u": "https://www.dimsumdaily.hk/suspected-smartplay-data-breach-may-affect-90000-users/"
+    }
+   ],
+   "last": "2026-11-27"
   }
  ],
  "field_notes": {
