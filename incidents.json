@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:41:31-05:00",
+ "updated": "2026-11-30T21:10:32-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -295,7 +295,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Reuters: a software vulnerability gave intruders access to the platform control plane.",
+   "vector_detail": "Reuters: a software vulnerability gave intruders access to the platform control plane. As of Nov 30 the flaw has not been identified publicly and no CVE is tied to it.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -536,13 +536,13 @@
    "lat": 42.128,
    "lon": -87.829,
    "start": "2026-11-23",
-   "last": "2026-11-27",
-   "status": "ongoing",
+   "last": "2026-11-30",
+   "status": "recovering",
    "cause": "unknown",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Allstate's website, app and agent systems have been disrupted since Monday, Nov 23, leaving some customers unable to pay bills, review policies or file claims online. The company hasn't explained the cause or given a timeline.",
-   "impact": "Customers directed to phone lines and local offices; claims still being handled.",
+   "summary": "Allstate's website, app and agent systems have been disrupted since Monday, Nov 23. By Nov 30 the outage had entered a second week: consumer website logins were working again, but the E-agent platform used by agents was still fully down. The company has not explained the cause.",
+   "impact": "Customers were unable to pay bills, view policy documents or file claims online for days and were directed to phone lines and local offices; agents still cannot reliably quote or bind policies. Allstate says customers will not be charged late fees or lose coverage over the disruption.",
    "timeline": [
     {
      "d": "2026-11-23",
@@ -559,6 +559,10 @@
     {
      "d": "2026-11-27",
      "t": "Allstate statement says some access has been restricted over the last 48 hours. Website notice still up."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Outage enters a second week. Consumer website logins are working again but the E-agent agent platform remains fully down, with employees reporting inconsistent quoting and policy binding and Outlook reachable only through a browser. Allstate has still disclosed no cause and has made no SEC filing; a failed system upgrade is reported only as unconfirmed speculation."
     }
    ],
    "sources": [
@@ -573,6 +577,10 @@
     {
      "n": "Newsweek",
      "u": "https://www.newsweek.com/major-insurer-allstate-hit-by-3-day-outage-amid-spate-of-us-service-issues-12768326"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
     }
    ],
    "ci": "Financial services",
@@ -1175,7 +1183,7 @@
   },
   {
    "id": "turnitin",
-   "title": "Turnitin discloses cyberattack on customer-facing systems",
+   "title": "Turnitin says attackers had seven weeks of access; names and emails exposed",
    "org": "Turnitin",
    "type": "attack",
    "gov": false,
@@ -1183,24 +1191,44 @@
    "place": "Oakland, California, US",
    "lat": 37.805,
    "lon": -122.273,
-   "start": "2026-11-24",
-   "last": "2026-11-24",
+   "start": "2026-10-01",
+   "last": "2026-11-30",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "The plagiarism-detection company found unauthorized activity on some customer-facing systems and activated its incident response plan.",
-   "impact": "Under investigation with outside specialists; law enforcement and regulators notified.",
+   "summary": "Turnitin says attackers had unauthorized access to systems supporting its integrity products - Similarity, SimCheck, iThenticate and Turnitin Feedback Studio - from Oct 1 to Nov 23, 2026. The company says the likely exposure is the names and email addresses of a subset of users of those products, and that it has no indication student papers or submissions were accessed.",
+   "impact": "Names and email addresses of a subset of integrity-product users; Turnitin says its customer-facing platforms hold no government ID credentials or institutional financial data. ExamSoft, Gradescope, LiftUpp and ProctorExam were not affected. Formal notices to institutions are expected by Dec 14.",
    "timeline": [
+    {
+     "d": "2026-10-01",
+     "t": "Unauthorized access to systems supporting Similarity, SimCheck, iThenticate and Feedback Studio begins, per Turnitin's later disclosure."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Attacker access ends, per Turnitin's investigation."
+    },
     {
      "d": "2026-11-24",
      "t": "CEO Chris Caren discloses the incident."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "CEO Chris Caren letter sets the access window at Oct 1-Nov 23 and says the likely exposure is names and email addresses of a subset of integrity-product users. Turnitin says attackers exploited vulnerabilities in certain application functions, since contained, and that it has no indication student papers or submissions were accessed; ExamSoft, Gradescope, LiftUpp and ProctorExam are unaffected and institutions should receive formal notices by Dec 14."
     }
    ],
    "sources": [
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/"
+    },
+    {
+     "n": "Turnitin (CEO letter)",
+     "u": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
     }
    ],
    "ci": null,
@@ -1210,8 +1238,8 @@
    "affected_q": null,
    "actor": null,
    "actor_conf": "unknown",
-   "vector": "unknown",
-   "vector_detail": null,
+   "vector": "vulnerability",
+   "vector_detail": "Turnitin says attackers exploited vulnerabilities in certain application functions for initial access; it has identified the attack methods and contained them, but has not named the flaws and no CVE has been tied to the incident.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4843,6 +4871,10 @@
     {
      "n": "The Register",
      "u": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"
+    },
+    {
+     "n": "CSO Online",
+     "u": "https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html"
     }
    ],
    "region": "Europe",
@@ -4922,6 +4954,10 @@
     {
      "n": "The Register",
      "u": "https://www.theregister.com/security/2026/11/23/norway-links-energy-firm-cyberattacks-to-critical-azure-api-management-flaw/5311598"
+    },
+    {
+     "n": "CSO Online",
+     "u": "https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html"
     }
    ],
    "region": "Europe",
