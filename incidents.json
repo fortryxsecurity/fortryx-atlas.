@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:35:00-05:00",
+ "updated": "2026-12-01T18:52:00-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -1592,12 +1592,24 @@
     {
      "d": "2026-11-17",
      "t": "Outage reported; Apple rules out a cyberattack."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Apple blames an internal update; its status page shows services restored by about 5 p.m. ET."
     }
    ],
    "sources": [
     {
      "n": "WLOS / Sinclair",
      "u": "https://wlos.com/news/nation-world/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
+    },
+    {
+     "n": "TechRepublic",
+     "u": "https://www.techrepublic.com/article/news-apple-outage-icloud-app-store/"
+    },
+    {
+     "n": "ConsumerAffairs",
+     "u": "https://www.consumeraffairs.com/news/apple-marriott-and-schwab-report-outages-as-officials-see-no-sign-of-a-coordinated-attack-111826.html"
     }
    ],
    "ci": "IT",
@@ -1652,12 +1664,24 @@
     {
      "d": "2026-11-17",
      "t": "Outage reported and resolved."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Marriott says a sign-in fault is fixed and finds no sign of a cyber cause; logins work again by mid-afternoon."
     }
    ],
    "sources": [
     {
      "n": "WLOS / Sinclair",
      "u": "https://wlos.com/news/nation-world/list-a-wave-of-outages-hits-us-companies-and-government-systems-in-a-matter-of-days-faa-bank-microsoft"
+    },
+    {
+     "n": "Skift",
+     "u": "https://skift.com/?p=849538"
+    },
+    {
+     "n": "Hotel Dive",
+     "u": "https://www.hoteldive.com/news/marriott-technology-disruption/875122/"
     }
    ],
    "ci": null,
@@ -2903,6 +2927,10 @@
      "t": "Service restored; Microsoft's status record puts the impact at about 24 hours."
     },
     {
+     "d": "2026-11-13",
+     "t": "Equity, UBA, Stanbic and Standard Chartered in Kenya lose email and tell customers to call or use WhatsApp; South African firms also hit."
+    },
+    {
      "d": "2026-11-14",
      "t": "Recovery completes; preliminary report points to networking gateway defect."
     },
@@ -2935,6 +2963,10 @@
     {
      "n": "IBTimes UK",
      "u": "https://www.ibtimes.co.uk/us-businesses-hit-cyber-incidents-outages-1832974"
+    },
+    {
+     "n": "Innovation Village (Kenya and South Africa banks)",
+     "u": "https://innovation-village.com/kenyan-and-south-african-banks-fell-back-on-whatsapp-when-microsofts-outage-took-out-email/"
     }
    ],
    "ci": "IT",
@@ -2966,7 +2998,9 @@
     "HK",
     "JP",
     "SG",
-    "PH"
+    "PH",
+    "KE",
+    "ZA"
    ]
   },
   {
@@ -3937,6 +3971,14 @@
     {
      "n": "IBTimes UK",
      "u": "https://www.ibtimes.co.uk/belgium-tax-deadline-extended-after-myminfin-cyberattack-1828971"
+    },
+    {
+     "n": "Cybernews",
+     "u": "https://cybernews.com/security/belgium-tax-portal-offline-before-filing-deadline/"
+    },
+    {
+     "n": "KPMG Belgium",
+     "u": "https://kpmg.com/be/en/insights/my-tax-compass/corporate-tax-insights/compliance-deadline-extensions-due-to-cyberattack.html"
     }
    ],
    "ci": "Government",
@@ -5501,10 +5543,10 @@
    "actor": null,
    "actor_conf": null,
    "vector": "technical",
-   "vector_detail": "AT&T network issue",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "vector_detail": "A faulty switch in the 911 routing network, per KOCO.",
+   "restored": "2026-09-23",
+   "duration_h": 6.5,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -5527,17 +5569,25 @@
    "lat": 35.222,
    "lon": -97.439,
    "start": "2026-09-23",
-   "last": "2026-09-23",
-   "status": "investigating",
+   "last": "2026-09-24",
+   "status": "resolved",
    "cause": "technical",
    "confidence": "confirmed",
    "severity": 2,
    "summary": "From about 4 p.m. on Wednesday, Sept 23, 911 centers in Norman, Yukon, Duncan, Chickasha, El Reno and many counties reported disruptions. AT&T said a network issue meant wireline 911 calls might not connect while wireless calls were rerouted.",
-   "impact": "Around 20 communities and counties issued backup numbers; the state emergency management office arranged call transfers. Restoration time not reported.",
+   "impact": "73 of the state's 122 911 call centers were affected; calls were rerouted to distant dispatchers or alternate 10-digit numbers for several hours.",
    "timeline": [
     {
      "d": "2026-09-23",
      "t": "Outages begin around 4 p.m.; AT&T confirms a network issue."
+    },
+    {
+     "d": "2026-09-23",
+     "t": "Service restored around 10:30 p.m.; AT&T says calls are routing normally. A faulty switch is blamed."
+    },
+    {
+     "d": "2026-09-24",
+     "t": "Norman police confirm normal operations have resumed."
     }
    ],
    "sources": [
@@ -5548,6 +5598,14 @@
     {
      "n": "KOKH Fox 25",
      "u": "https://okcfox.com/news/local/norman-police-department-reports-service-outage-impacting-911-calls"
+    },
+    {
+     "n": "KOCO",
+     "u": "https://www.koco.com/article/911-outage-disrupts-emergency-calls-across-oklahoma/73876198"
+    },
+    {
+     "n": "City of Norman",
+     "u": "https://www.normanok.gov/news/information-911-outage-norman"
     }
    ],
    "region": "North America",
@@ -5803,8 +5861,8 @@
    "lat": -26.204,
    "lon": 28.047,
    "start": "2026-09-03",
-   "last": "2026-09-03",
-   "status": "investigating",
+   "last": "2026-09-04",
+   "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -5814,6 +5872,10 @@
     {
      "d": "2026-09-03",
      "t": "Rand Water discloses the incident to noteholders."
+    },
+    {
+     "d": "2026-09-04",
+     "t": "ITWeb reports Rand Water is operating in a recovery environment while it assesses the damage."
     }
    ],
    "sources": [
@@ -5824,6 +5886,10 @@
     {
      "n": "Engineering News",
      "u": "https://www.engineeringnews.co.za/article/rand-water-assures-no-water-impact-after-cybersecurity-incident-2026-09-03"
+    },
+    {
+     "n": "ITWeb",
+     "u": "https://www.itweb.co.za/article/hackers-breach-rand-waters-defences/Gb3BwMWaO4ov2k6V"
     }
    ],
    "region": "Africa",
@@ -15855,6 +15921,647 @@
     }
    ],
    "last": "2026-12-01"
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "nigeria-power-nov2026",
+   "title": "Power cuts hit Lagos, Abuja and three other states",
+   "org": "Nigerian grid (TCN, NISO and distribution companies)",
+   "type": "outage",
+   "gov": true,
+   "sector": "Electricity transmission",
+   "ci": "Energy",
+   "region": "Africa",
+   "countries": [
+    "NG"
+   ],
+   "place": "Lagos, Nigeria",
+   "lat": 6.524,
+   "lon": 3.379,
+   "start": "2026-10-27",
+   "last": "2026-11-10",
+   "status": "recovering",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Supply to Lagos, Abuja and three other states fell sharply from late October. The power minister blamed planned maintenance at the Egbin plant, gas constraints at thermal stations and sabotage of transmission lines.",
+   "impact": "Households and businesses in Lagos, Ogun, Oyo, Kwara and the Federal Capital Territory faced repeated outages. Ikeja Electric posted supply-failure notices on most days from Oct 27 to Nov 4.",
+   "timeline": [
+    {
+     "d": "2026-10-27",
+     "t": "Ikeja Electric begins posting repeated supply-failure notices."
+    },
+    {
+     "d": "2026-11-05",
+     "t": "Distribution companies receive 2,926 MW combined; the minister acknowledges a significant drop in supply."
+    },
+    {
+     "d": "2026-11-07",
+     "t": "Minister promises improvement within 72 hours and names Egbin maintenance, gas limits and line sabotage."
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Daily Trust reports blackouts persisting in the affected states."
+    },
+    {
+     "d": "2026-11-10",
+     "t": "The vandalised Benin-Egbin 330kV line is repaired; Lagos supply passes 1,000 MW. Some outages remain."
+    }
+   ],
+   "sources": [
+    {
+     "n": "allAfrica (Nov 10)",
+     "u": "https://allafrica.com/stories/202611100111.html"
+    },
+    {
+     "n": "Nairametrics",
+     "u": "https://nairametrics.com/2026/11/09/nigeria-restores-over-1000mw-to-lagos-complex-after-power-disruption/"
+    },
+    {
+     "n": "Legit.ng",
+     "u": "https://www.legit.ng/business-economy/energy/1739827-power-outages-hit-lagos-abuja-3-states-fg-explains-electricity-shortages/"
+    },
+    {
+     "n": "Sahara Reporters",
+     "u": "https://saharareporters.com/2026/11/07/minister-speaks-outages-nigeria-says-power-supply-improve-72-hours"
+    }
+   ]
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "shutdown"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "tigray-telecom-blackout-sep2026",
+   "title": "Phone and internet networks cut in Ethiopia's Tigray region",
+   "org": "Ethio telecom and Safaricom Ethiopia (Tigray)",
+   "type": "outage",
+   "gov": true,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "region": "Africa",
+   "countries": [
+    "ET"
+   ],
+   "place": "Tigray region (pinned at Ethio telecom, Addis Ababa)",
+   "lat": 9.03,
+   "lon": 38.74,
+   "start": "2026-09-24",
+   "last": "2026-09-25",
+   "status": "ongoing",
+   "cause": "government",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Phone and internet service failed across Tigray as fighting broke out between federal forces and Tigrayan forces. NetBlocks confirmed a subnational disruption. Four people told Reuters the TPLF ordered both operators to cut service; that attribution is unconfirmed.",
+   "impact": "Mobile money and banking access cut off for Tigray residents; the UN rights chief called the interruptions deeply troubling. No restoration has been reported in the sources found.",
+   "timeline": [
+    {
+     "d": "2026-09-24",
+     "t": "Ethio telecom stops working late in the day, residents say.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-25",
+     "t": "NetBlocks confirms the disruption; Reuters and AFP report near-total loss of connectivity."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Reuters via The Star",
+     "u": "https://www.thestar.com.my/news/world/2026/09/25/internet-and-phone-network-disrupted-in-ethiopia039s-war-hit-tigray-region"
+    },
+    {
+     "n": "Reuters via bdnews24 (NetBlocks)",
+     "u": "https://bdnews24.com/world/africa/pgx4d3q2by"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/9/25/fighting-in-northern-ethiopia-spurs-fears-of-blackout-and-blockade"
+    },
+    {
+     "n": "AFP via eNCA",
+     "u": "https://www.enca.com/news/internet-disrupted-ethiopia-conflict-rages"
+    }
+   ]
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "RansomHouse",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "namibia-modva-ransomhouse",
+   "title": "Namibia confirms intrusion at defence ministry network",
+   "org": "Ministry of Defence and Veterans Affairs",
+   "type": "attack",
+   "gov": true,
+   "sector": "Defense",
+   "ci": "Government",
+   "region": "Africa",
+   "countries": [
+    "NA"
+   ],
+   "place": "Windhoek, Namibia",
+   "lat": -22.56,
+   "lon": 17.08,
+   "start": "2026-09-18",
+   "last": "2026-09-21",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Namibia's national CSIRT confirmed unauthorised activity in the ministry's network and linked it to RansomHouse, which had listed the victim on its leak site as the Namibian Defence Force. The minister said staff were having trouble reaching some information.",
+   "impact": "Scope not disclosed. Confirmed access to a ministry network does not show that military operational systems were reached.",
+   "timeline": [
+    {
+     "d": "2026-09-18",
+     "t": "NAM-CSIRT confirms unauthorised activity on the ministry network.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-21",
+     "t": "The Register reports the RansomHouse listing; opposition parties demand details."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Namibian",
+     "u": "https://www.namibian.com.na/cyber-team-confirms-ndf-hack/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://theregister.com/cyber-crime/2026/09/21/ransomhouse-picks-a-fight-with-namibias-defense-establishment/5297816"
+    },
+    {
+     "n": "The Namibian (defence minister)",
+     "u": "https://www.namibian.com.na/hackers-hit-ndf-ransomhouse-threatens-state-secrets/"
+    }
+   ]
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "shutdown"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "iraq-exam-shutdowns-2026",
+   "title": "Iraq cuts the internet nationwide during school exams",
+   "org": "Government of Iraq",
+   "type": "outage",
+   "gov": true,
+   "sector": "Mobile internet (government order)",
+   "ci": "Communications",
+   "region": "Middle East",
+   "countries": [
+    "IQ"
+   ],
+   "place": "Baghdad, Iraq",
+   "lat": 33.31,
+   "lon": 44.37,
+   "start": "2026-05-20",
+   "last": "2026-09-28",
+   "status": "resolved",
+   "cause": "government",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Iraq switched off internet nationwide for short windows on exam days, a yearly practice. The Internet Society's Pulse tracker lists the cuts as acknowledged by the government, at about one hour in the summer sittings and about 50 minutes in September.",
+   "impact": "Nationwide loss of internet for roughly an hour on each exam day.",
+   "timeline": [
+    {
+     "d": "2026-05-20",
+     "t": "First exam-day national shutdown in this series appears on the Pulse tracker."
+    },
+    {
+     "d": "2026-06-18",
+     "t": "Daily one-hour cuts continue through June."
+    },
+    {
+     "d": "2026-09-10",
+     "t": "September sittings bring about 50-minute cuts."
+    },
+    {
+     "d": "2026-09-28",
+     "t": "Latest entry found on the tracker."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Internet Society Pulse (May to June)",
+     "u": "https://pulse.internetsociety.org/en/shutdowns?page=2"
+    },
+    {
+     "n": "Internet Society Pulse (September)",
+     "u": "https://pulse.internetsociety.org/shutdowns?search=sy"
+    }
+   ]
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Houthi movement",
+   "actor_conf": "claimed",
+   "vector": "physical",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "riyadh-airport-houthi-oct2026",
+   "title": "Riyadh airport shut after Houthi attack; airlines suspend flights",
+   "org": "King Khalid International Airport (GACA)",
+   "type": "aviation",
+   "gov": false,
+   "sector": "Airport",
+   "ci": "Transportation",
+   "region": "Middle East",
+   "countries": [
+    "SA"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.957,
+   "lon": 46.699,
+   "start": "2026-10-10",
+   "last": "2026-10-25",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "King Khalid International Airport halted operations on Oct 10 after an attack the Houthis claimed. Saudi aviation authorities reported injuries; death tolls differ between outlets. EgyptAir and Air Cairo suspended Riyadh flights, and other carriers cut service.",
+   "impact": "Airport closed for about two weeks. It reopened Oct 25 with Terminal 1 for domestic flights and Terminal 2 for international flights by national carriers, while the Houthis renewed threats.",
+   "timeline": [
+    {
+     "d": "2026-10-10",
+     "t": "Airport operations suspended after an attack; GACA reports injuries."
+    },
+    {
+     "d": "2026-10-12",
+     "t": "Suspension extended; EgyptAir and Air Cairo halt Riyadh flights."
+    },
+    {
+     "d": "2026-10-25",
+     "t": "Flights resume from Terminals 1 and 2 for national carriers."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Al-Monitor (AFP)",
+     "u": "https://www.al-monitor.com/originals/2026/10/riyadh-airport-resumes-flights-following-houthi-attacks"
+    },
+    {
+     "n": "Anadolu Agency",
+     "u": "https://aa.com.tr/en/middle-east/riyadh-airport-partially-resumes-flights-after-houthi-attacks/4100424"
+    },
+    {
+     "n": "Khaleej Times",
+     "u": "https://www.khaleejtimes.com/aviation/riyadh-suspend-king-khalid-international-airport-operations-oct-10-2026"
+    },
+    {
+     "n": "Egypt Today",
+     "u": "https://www.egypttoday.com/Article/1/149963/EgyptAir-suspends-flights-to-Riyadh-after-airport-attack"
+    }
+   ]
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "WallStreet",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "crcc-sama-saudi-wallstreet",
+   "title": "Hackers claim 1.5 million files from Saudi World Cup builder",
+   "org": "China Railway Construction Corp / Sama Construction consortium",
+   "type": "breach",
+   "gov": false,
+   "sector": "Construction",
+   "ci": null,
+   "region": "Middle East",
+   "countries": [
+    "SA"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68,
+   "start": "2026-10-03",
+   "last": "2026-10-07",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "The UAE firm Hackmanac attributed the Oct 3 intrusion to a group called WallStreet, which is said to have taken more than 1.5 million files from a consortium building 2034 World Cup facilities. The company has not responded and Saudi Arabia's cyber council declined to comment.",
+   "impact": "Not confirmed by the company. Contents of the files have not been described by the company or officials.",
+   "timeline": [
+    {
+     "d": "2026-10-03",
+     "t": "Consortium said to be compromised."
+    },
+    {
+     "d": "2026-10-07",
+     "t": "The National reports Hackmanac attribution; no response from the company."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/future/technology/2026/10/06/hackers-saudi-arabia-cyberattack-world-cup/"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": "No cause disclosed by OpenAI; status updates described degraded performance only.",
+   "restored": "2026-12-01",
+   "duration_h": 2,
+   "duration_q": "max",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "outage",
+   "ai_detail": "ChatGPT, one of the most widely used AI services, was itself degraded or unreachable for users worldwide; OpenAI confirmed the incident on its status page.",
+   "ai_conf": "official",
+   "id": "chatgpt-outage-dec2026",
+   "title": "ChatGPT hit by two waves of outage reports before OpenAI restores service",
+   "org": "OpenAI (ChatGPT)",
+   "type": "outage",
+   "gov": false,
+   "sector": "AI / Cloud",
+   "ci": "IT",
+   "countries": [],
+   "place": "Global (online service)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-01",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "ChatGPT users worldwide reported errors on Dec 1 in two waves. OpenAI's status page acknowledged an issue affecting Chat with degraded performance for some users, and the company later said all affected services were operating normally again. OpenAI has not published a cause.",
+   "impact": "Downdetector report counts differ by outlet, peaking somewhere between about 1,400 and more than 4,000 during the larger second wave. Reporting also describes problems reaching Codex, and says this was a second consecutive day of trouble. The disruption is reported to have lasted under two hours; no root cause has been given.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "ChatGPT briefly appears to go down early in the day before OpenAI engineers reset the service; Downdetector reports start rising around 05:34 UTC as OpenAI opens an incident covering ChatGPT and Codex.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A second, larger wave of reports hits around 10 a.m. Pacific; OpenAI's status page reports degraded performance for some users. OpenAI then says all affected services are operating normally again, with the disruption reported to have run under two hours. No cause has been disclosed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Tom's Guide (live)",
+     "u": "https://www.tomsguide.com/news/live/chatgpt-down-outage-updates-dec-1-26"
+    },
+    {
+     "n": "International Business Times Australia",
+     "u": "https://www.ibtimes.com.au/chatgpt-codex-second-day-openai-errors-1879666"
+    }
+   ],
+   "region": "Global / multi-region",
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "hong-leong-bank-outage",
+   "title": "Hong Leong Bank reports service outage in Malaysia",
+   "org": "Hong Leong Bank",
+   "type": "outage",
+   "gov": false,
+   "sector": "Banking",
+   "ci": "Financial services",
+   "countries": [
+    "MY"
+   ],
+   "place": "Kuala Lumpur, Malaysia",
+   "lat": 3.1478,
+   "lon": 101.6639,
+   "start": "2026-12-01",
+   "status": "ongoing",
+   "cause": "unknown",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Hong Leong Bank said it was experiencing a service outage affecting some of its banking services. The bank said card payments and ATM services remained operational and gave no timeline for full restoration or any cause.",
+   "impact": "Some banking services were unavailable to customers of one of Malaysia's largest banks. Card payments and ATMs kept working. The bank has not said what caused the outage, which services were affected or when they would return.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "Hong Leong Bank reports a service outage affecting some banking services and says card payments and ATM services are unaffected; it gives no timeline for full restoration and no cause. Restoration not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Malaysian Reserve",
+     "u": "https://themalaysianreserve.com/2026/12/01/hong-leong-bank-reports-service-outage-card-payments-and-atms-unaffected"
+    }
+   ],
+   "region": "Asia-Pacific",
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "ridgecrest-regional-hospital",
+   "title": "Cyber incident knocks out phones, computers and pharmacy refills at Ridgecrest Regional Hospital",
+   "org": "Ridgecrest Regional Hospital",
+   "type": "attack",
+   "gov": false,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "countries": [
+    "US"
+   ],
+   "place": "Ridgecrest, California, USA",
+   "lat": 35.634,
+   "lon": -117.669,
+   "start": "2026-11-09",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 1,
+   "summary": "Ridgecrest Regional Hospital in California confirmed a cyber incident detected on Nov 9 and said it proactively took systems offline to investigate, calling the event manageable. The incident knocked out the hospital's phones and computers and stopped its pharmacy from processing new prescriptions and refills.",
+   "impact": "The pharmacy temporarily stopped filling new prescriptions and refills, and hospital phones and computers went down. The hospital has not said when all affected computer systems will return, has not described any interruption to inpatient or emergency care, and has not confirmed ransomware or any theft of patient information.",
+   "timeline": [
+    {
+     "d": "2026-11-09",
+     "t": "The hospital detects a cyber incident and proactively takes systems offline; phones, computers and pharmacy prescription processing go down. In a statement published by the Ridgecrest Daily Independent and reported by Becker's Hospital Review, the hospital confirms the incident and calls it manageable; it has not confirmed ransomware or data theft and restoration date not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Becker's Hospital Review",
+     "u": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/cyber-outage-disrupts-prescriptions-refills-at-california-hospital/"
+    }
+   ],
+   "region": "North America",
+   "last": "2026-11-09"
   }
  ],
  "field_notes": {

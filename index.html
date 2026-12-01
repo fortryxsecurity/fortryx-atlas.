@@ -201,6 +201,7 @@ select,input[type=search]{border:1px solid var(--line2);border-radius:2px;backgr
 .item .tk{grid-row:1/4;align-self:stretch}
 .item .im{font:500 10.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim);grid-column:2}
 .item b{font-weight:600;font-size:14.5px;line-height:1.32;grid-column:2;color:var(--tx)}
+.item .im .tr{color:var(--mut)}.item .im .tr.reported,.item .im .tr.claimed{color:var(--tx)}
 .item small{grid-column:2;color:var(--mut);font-size:12.5px}
 .item .is{grid-column:3;grid-row:1/4;display:flex;flex-direction:column;align-items:flex-end;gap:7px}
 .st{font:700 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:2px;padding:4px 6px;white-space:nowrap;border:1px solid var(--line2);color:var(--mut);height:fit-content}
@@ -352,7 +353,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
   <div class="feed" id="feed"><i aria-hidden="true"></i><div><b id="feedState">Feed</b><span id="updated">—</span></div></div>
 </div></header>
 <div class="sitrep gut"><div class="inner"><span class="lbl">Sitrep</span><p id="finding">Loading incidents…</p></div></div>
-<div class="notice gut"><div class="inner"><b>Notice</b><span>Compiled from public reporting; details can change as stories develop. Being listed doesn't mean an organization was at fault, and named attackers reflect what the cited sources report. <button class="linkbtn" id="toLegal">Disclaimer and corrections</button></span></div></div>
+<div class="notice gut"><div class="inner"><b>Notice</b><span>Compiled from public reporting; details can change as stories develop. Being listed doesn't mean an organization was at fault, and named attackers reflect what the cited sources report. <button class="linkbtn" id="toLegal">Disclaimer and corrections</button> · <button class="linkbtn" id="toMeth">Methodology and sourcing</button></span></div></div>
 <main class="wrap gut"><div class="inner">
   <section class="kpis" id="kpis" aria-label="Counters"></section>
   <section class="board">
@@ -418,13 +419,13 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
     <div class="ph"><span class="code">Act</span><h2>New incidents per day</h2><span class="pm">Last 30 days · by date first reported</span></div>
     <div class="body"><div class="bars" id="bars"></div><div class="ticks" id="ticks"></div></div>
   </section>
-  <section class="panel">
+  <section class="panel" id="method">
     <div class="ph"><span class="code">Meth</span><h2>Method and sourcing</h2></div>
     <div class="notes">
     <div><h3>What's tracked</h3><p>Cyberattacks and ransomware that knock systems offline, confirmed data breaches, technical outages at major platforms, airline and air-traffic disruptions, and any government agency whose systems become inaccessible or compromised.</p><p>Also followed as topics: government internet shutdowns, GPS jamming and spoofing, undersea cable cuts and satellite outages, card and payment network outages, 911 and emergency-alert failures, rail and transit signalling, mass exploitation of a single software flaw, and waves of DDoS takedowns by hacktivist groups.</p></div>
-    <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, the UAE Cyber Security Council, Saudi Arabia's NCA), then established outlets and major local papers. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
+    <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
     <div><h3>Confidence and severity</h3><p>Confidence: three bars means confirmed by the organization or officials, two means reported by a single outlet or unnamed sources, one means claimed only by the attackers.</p><p>Severity: one bar is local, two is a major organization or region, three is national, global or millions of people. Critical-infrastructure tags follow the US CISA sector list, applied worldwide.</p></div>
-    <div><h3>Updates</h3><p>Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p></div>
+    <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p></div>
     </div>
   </section>
   <section class="panel" id="legal">
@@ -620,7 +621,7 @@ function drawList(){
   VIEW=F;
   $("logMeta").textContent=`${F.length} shown`;
   {const rl=S.range==="0"?"All time":S.range==="t"?"Today":S.range==="365"?"12 months":`${S.range} days`;$("ftogSum").textContent=`${rl} · ${F.length} shown`}
-  $("list").innerHTML=F.length?F.map(i=>`<button class="item" data-id="${esc(i.id)}"><i class="tk" style="background:${TYPES[i.type].c}"></i><span class="im">${layerOf(i)?icon(layerOf(i),"var(--steel)",11)+" ":""}${fmtC(i.last||i.start)} · <span title="${esc(ctryOf(i).map(cname).join(", "))}">${esc(ccTxt(i))}</span> · ${esc(TYPES[i.type].l)}${isHosp(i)?" · Hospital":i.ci?` · CI ${esc(i.ci)}`:""}${isAI(i)?` · <span class="aitag">AI</span>`:""}</span><b>${esc(i.title)}</b><span class="is"><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${bars3(i.severity||1,"sv")}</span><small>${esc(i.org)} · ${esc(i.place)}${S.sort==="aff"&&i.affected!=null?` · <b class="num">${esc(affTxt(i))}</b>`:S.sort==="dur"&&i.duration_h!=null?` · <b class="num">${esc(durTxt(i))}</b>`:S.sort==="cost"&&money(i)?` · <b class="num">${fmtUSD(money(i))}</b>`:""}</small></button>`).join(""):`<div class="empty">No incidents match these filters. Try a wider time range or clear the search.</div>`;
+  $("list").innerHTML=F.length?F.map(i=>`<button class="item" data-id="${esc(i.id)}"><i class="tk" style="background:${TYPES[i.type].c}"></i><span class="im">${layerOf(i)?icon(layerOf(i),"var(--steel)",11)+" ":""}${fmtC(i.last||i.start)} · <span title="${esc(ctryOf(i).map(cname).join(", "))}">${esc(ccTxt(i))}</span> · ${esc(TYPES[i.type].l)}${isHosp(i)?" · Hospital":i.ci?` · CI ${esc(i.ci)}`:""}${isAI(i)?` · <span class="aitag">AI</span>`:""}${trust(i)}</span><b>${esc(i.title)}</b><span class="is"><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${bars3(i.severity||1,"sv")}</span><small>${esc(i.org)} · ${esc(i.place)}${S.sort==="aff"&&i.affected!=null?` · <b class="num">${esc(affTxt(i))}</b>`:S.sort==="dur"&&i.duration_h!=null?` · <b class="num">${esc(durTxt(i))}</b>`:S.sort==="cost"&&money(i)?` · <b class="num">${fmtUSD(money(i))}</b>`:""}</small></button>`).join(""):`<div class="empty">No incidents match these filters. Try a wider time range or clear the search.</div>`;
   const ids=new Set(F.map(i=>i.id));
   if(gMk){gMk.selectAll(".mk").classed("dim",d=>!ids.has(d.id));gMap.selectAll(".extra,.link").style("display",d=>ids.has(d.i.id)||d.i.id===S.sel?null:"none");recluster()}
   const glob=F.filter(i=>i.lat==null);$("tray").hidden=!glob.length;
@@ -670,6 +671,7 @@ function detailRows(i){const mal=i.cause==="malicious",r=[],na=t=>`<dd class="na
   if((i.cves||[]).length)r.push(`<dt>Software flaws</dt><dd>${i.cves.map(c=>{const k=CVX.get(c);const bits=[];if(k&&k.cvss!=null)bits.push(`CVSS ${k.cvss}`);if(k&&k.added)bits.push(`on CISA's exploited list since ${fmt(k.added)}`);if(k&&k.ransom)bits.push("used in ransomware");
     return `<a href="https://nvd.nist.gov/vuln/detail/${encodeURIComponent(c)}" target="_blank" rel="noopener noreferrer"><code>${esc(c)}</code></a>${bits.length?` <small>(${esc(bits.join(", "))})</small>`:""}`}).join("<br>")}</dd>`);
   return r.join("")}
+const trust=i=>{const n=(i.sources||[]).length,c=i.confidence||"reported";return ` · <span class="tr ${c}" title="Confidence: ${c}. ${n} source${n===1?"":"s"} listed.">${c} · ${n} src</span>`};
 function rowHTML(i,showCi,useLast){return `<button class="row2" data-id="${esc(i.id)}"><time>${fmtC(useLast?(i.last||i.start):i.start)}</time><b><i class="sw" style="background:${TYPES[i.type].c}"></i>${esc(i.title)}${showCi&&i.ci?`<span class="tag ci">${esc(i.ci)}</span>`:""}</b><small>${esc(i.org)} · ${esc(i.place)} · ${TYPES[i.type].l}</small></button>`}
 function drawCI(){
   document.querySelectorAll("#ciRange button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.cr===S.ciRange));
@@ -836,8 +838,9 @@ function route(){const id=decodeURIComponent(location.hash.slice(1));S.sel=DATA.
 function refresh(){save();drawControls();drawKpis();drawHeader();drawList();drawCI()}
 
 document.addEventListener("click",ev=>{
-  const t=ev.target.closest("#toLegal,#toLegal2,#corrOpen,#corrCopy,[data-layer],[data-cvr],[data-vend],#cvRw,#cvCrit,#cvMore,[data-topic],[data-t],[data-s],#govBtn,#ciBtn,#ciClear,[data-k],[data-sec],[data-cr],[data-g],[data-more],#arcCi,.item,[data-id],#back");if(!t)return;
+  const t=ev.target.closest("#toLegal,#toLegal2,#toMeth,#corrOpen,#corrCopy,[data-layer],[data-cvr],[data-vend],#cvRw,#cvCrit,#cvMore,[data-topic],[data-t],[data-s],#govBtn,#ciBtn,#ciClear,[data-k],[data-sec],[data-cr],[data-g],[data-more],#arcCi,.item,[data-id],#back");if(!t)return;
   if(t.id==="toLegal"||t.id==="toLegal2"){$("legal").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
+  if(t.id==="toMeth"){$("method").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.id==="corrOpen"){const b=$("corrBody"),o=b.hidden;b.hidden=!o;t.setAttribute("aria-expanded",String(o));t.lastElementChild.textContent=o?"−":"+";return}
   if(t.id==="corrCopy"){const ta=$("corrText"),done=m=>{$("corrOk").textContent=m};try{navigator.clipboard.writeText(ta.value).then(()=>done("Copied. Paste it into your message to Fortryx."),()=>{ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")})}catch(e){ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")}return}
   if(t.dataset.layer){S.layer=t.dataset.layer;S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();return}

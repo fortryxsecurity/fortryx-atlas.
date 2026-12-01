@@ -5443,6 +5443,159 @@
    "countries": [
     "MX"
    ]
+  },
+  {
+   "id": "iran-internet-blackout-2026",
+   "title": "Iran's 88-day nationwide internet blackout",
+   "org": "Government of Iran",
+   "type": "outage",
+   "gov": true,
+   "sector": "Mobile internet (government order)",
+   "ci": "Communications",
+   "place": "Tehran, Iran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "extra": [],
+   "start": "2026-02-28",
+   "last": "2026-05-26",
+   "status": "resolved",
+   "cause": "government",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Iran cut the country off from international networks after US and Israeli strikes began in late February. NetBlocks called it the longest nationwide internet shutdown on record.",
+   "impact": "Near-total isolation for 88 days; NetBlocks put connectivity at about 35% of normal when partial access returned, and it was unclear whether that would hold.",
+   "timeline": [
+    {
+     "d": "2026-02-28",
+     "t": "Near-total blackout begins as strikes on Iran start.",
+     "approx": true
+    },
+    {
+     "d": "2026-05-26",
+     "t": "NetBlocks and Kentik see partial restoration after 2,093 hours; the first vice-president announces the first step toward reopening access."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Iran International",
+     "u": "https://www.iranintl.com/en/202605269068"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/news/world/middle-east/article/3354950/iran-restores-partial-internet-access-after-record-months-long-blackout"
+    },
+    {
+     "n": "UPI",
+     "u": "https://www.upi.com/Top_News/World-News/2026/05/26/iran-internet-restored-88-days/9231779817270/"
+    },
+    {
+     "n": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/articles/2026-05-26/iran-signals-potential-easing-of-internet-blackout-amid-us-talks"
+    }
+   ],
+   "region": "Middle East",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": "2026-05-26",
+   "duration_h": 2093,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "shutdown"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "IR"
+   ]
+  },
+  {
+   "id": "nigeria-cac-breach-2026",
+   "title": "Nigeria's company registry confirms breach",
+   "org": "Corporate Affairs Commission (CAC)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "place": "Abuja, Nigeria",
+   "lat": 9.06,
+   "lon": 7.49,
+   "extra": [],
+   "start": "2026-04-15",
+   "last": "2026-04-20",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The CAC said it was reviewing unauthorised access to limited parts of its systems and told portal users to update their login details. A hacker called ByteToBreach, also linked to the Remita breach, was reported to be behind it.",
+   "impact": "BusinessDay reported more than 15 million company documents leaked, from about 25 million files (750 GB) taken; the CAC has not confirmed figures. The data protection commission opened an investigation.",
+   "timeline": [
+    {
+     "d": "2026-04-15",
+     "t": "CAC confirms a cybersecurity incident and asks users to update credentials."
+    },
+    {
+     "d": "2026-04-20",
+     "t": "BusinessDay reports 15 million documents leaked and an NDPC investigation."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TheCable",
+     "u": "https://www.thecable.ng/cac-suffers-data-breach-asks-users-to-update-login-credentials/"
+    },
+    {
+     "n": "Leadership",
+     "u": "https://leadership.ng/cac-confirms-cyber-breach-triggers-system-review/"
+    },
+    {
+     "n": "BusinessDay",
+     "u": "https://businessday.ng/news/article/cac-hack-puts-15m-company-documents-at-risk/"
+    },
+    {
+     "n": "FIJ",
+     "u": "https://fij.ng/article/hacker-exposes-weakness-in-cacs-ai-powered-database-by-snatching-nigerians-data/"
+    }
+   ],
+   "region": "Africa",
+   "affected": 15000000,
+   "affected_unit": "company documents leaked (reported)",
+   "affected_q": "min",
+   "actor": "ByteToBreach",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "NG"
+   ]
   }
  ]
 }
