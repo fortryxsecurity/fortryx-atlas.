@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:45:00-05:00",
+ "updated": "2026-12-01T14:35:00-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -2746,7 +2746,7 @@
    "cause": "technical",
    "confidence": "confirmed",
    "severity": 3,
-   "summary": "A telecom outage affected all 22 regional air traffic control centers, and the FAA halted departures nationwide for about four hours. Contractor L3Harris said on Dec 1 that an incompatibility between two types of network routers flooded the agency's network with messages; the FAA has not independently confirmed that finding.",
+   "summary": "A telecom outage affected all 22 regional air traffic control centers, and the FAA halted departures nationwide for about four hours. FAA Administrator Bryan Bedford told Congress on Dec 1 that a faulty router installation at a remote Arkansas facility, plus a flaw in a fiber optic line, flooded the agency's network with messages; contractor L3Harris separately blamed an incompatibility between two types of network routers.",
    "impact": "Nearly 3,500 departures were held during the stop, and the FAA chief said about 12,000 scheduled flights didn't take off that day; 1.5 million+ passengers disrupted. Officials say there's no sign of a cyberattack.",
    "timeline": [
     {
@@ -2769,6 +2769,10 @@
     {
      "d": "2026-12-01",
      "t": "FAA contractor L3Harris Technologies says an incompatibility between two types of network routers flooded the agency's network with messages, triggering the Nov 13 ground stop. The FAA has not independently confirmed the finding. FlightAware counted about 18,000 flights disrupted."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "FAA Administrator Bryan Bedford tells Congress the ground stop was caused by a faulty installation of a new router at a remote facility in El Dorado, Arkansas, combined with a flaw in a fiber optic line, which created a cascading flood of messages that overwhelmed the FAA network. Juniper Networks says its routers worked normally on Nov 13. Transportation Secretary Sean Duffy adds about $20 billion to the air traffic control overhaul request."
     }
    ],
    "sources": [
@@ -2803,6 +2807,18 @@
     {
      "n": "CP24 (AP)",
      "u": "https://www.cp24.com/news/world/2026/12/01/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/"
+    },
+    {
+     "n": "AirlineGeeks",
+     "u": "https://airlinegeeks.com/2026/12/01/l3harris-incompatible-network-routers-triggered-atc-shutdown/"
+    },
+    {
+     "n": "AP via CKOM",
+     "u": "https://www.ckom.com/2026/12/01/faa-leader-says-ground-stop-caused-by-bad-installation-of-new-router-and-flaw-in-a-fiber-optic-line/"
+    },
+    {
+     "n": "Law Commentary",
+     "u": "https://www.lawcommentary.com/articles/faa-nationwide-ground-stop-cause"
     }
    ],
    "ci": "Transportation",
@@ -2813,7 +2829,7 @@
    "actor": null,
    "actor_conf": null,
    "vector": "technical",
-   "vector_detail": "Incompatibility between two types of network routers flooded the FAA network with messages, per contractor L3Harris; technicians had tied it to a Juniper router installed at an Arkansas facility",
+   "vector_detail": "FAA Administrator Bedford told Congress a new router was installed badly at a remote facility in El Dorado, Arkansas and a flaw in a fiber optic line compounded it, creating a cascading flood of messages that overwhelmed the FAA network; contractor L3Harris attributes it to an incompatibility between two types of network routers after copper-to-fiber upgrades. Juniper Networks says its routers functioned normally. No CVE or software flaw has been named",
    "restored": "2026-11-13",
    "duration_h": 4,
    "duration_q": "approx",
@@ -6340,7 +6356,7 @@
    "confidence": "confirmed",
    "severity": 3,
    "summary": "An intruder exploited a flaw in a public-facing part of PLAID's KARTE customer-experience platform, took data, then used stolen credentials to get into its admin console. PLAID shut down every KARTE service the same day. Many Japanese companies that embed KARTE in their websites and apps are now disclosing customer exposures.",
-   "impact": "KARTE has been offline since Nov 13, with a staged restart targeted for mid-January 2027. Data tied to about 570 client companies and external-service credentials for 754 companies were exposed; clients' reported exposures include up to 9.32 million WORLD online-store members and about 18.29 million records at eyewear chain JINS.",
+   "impact": "KARTE has been offline since Nov 13, with a staged restart targeted for mid-January 2027. Data tied to about 570 client companies and external-service credentials for 754 companies were exposed; clients' reported exposures include up to 9.32 million WORLD online-store members, about 18.29 million records at eyewear chain JINS, 5.4 million Nikkei ID users and about 60,000 records at Kobayashi Pharmaceutical, whose contract had ended a year earlier.",
    "timeline": [
     {
      "d": "2026-11-13",
@@ -6373,6 +6389,10 @@
     {
      "d": "2026-11-27",
      "t": "Nikkei says data of 5,399,986 Nikkei ID users (gender, birth year and month, and converted email addresses and phone numbers) was exposed through KARTE; no cards or passwords."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Kobayashi Pharmaceutical says about 60,000 records from its discontinued mail-order business - customer numbers and ages, with no names, contact details or card data - leaked through KARTE. It ended the mail-order business and its PLAID contract in December 2025, but says data that should have been deleted remained on PLAID's systems."
     }
    ],
    "sources": [
@@ -6403,9 +6423,17 @@
     {
      "n": "ITmedia NEWS (Nikkei)",
      "u": "https://www.itmedia.co.jp/news/article/2611/30/2000003539/"
+    },
+    {
+     "n": "Kobayashi Pharmaceutical (official notice)",
+     "u": "https://www.kobayashi.co.jp/newsrelease/2026/20261201_02/"
+    },
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261201de84710"
     }
    ],
-   "last": "2026-11-29",
+   "last": "2026-12-01",
    "hospital": false,
    "ai": null,
    "ai_detail": null,
@@ -14842,11 +14870,11 @@
    "cves": [],
    "hospital": false,
    "ai": "attacker",
-   "ai_detail": "The Office of the Chief Information Officer said the unauthorized activity in federal networks appears to involve AI tools; officials have not said what evidence points to AI or which models or frameworks were used.",
+   "ai_detail": "The Office of the Chief Information Officer said the unauthorized activity in federal networks appears to involve AI tools, and Prime Minister Mark Carney has warned about the AI-enabled threat; officials have not said what evidence points to AI or which models or frameworks were used.",
    "ai_conf": "official",
    "id": "canada-federal-ai-intrusion",
-   "title": "Canada detects suspected AI-assisted intrusion in federal networks; export-permit system breached",
-   "org": "Government of Canada (Office of the Chief Information Officer; Global Affairs Canada)",
+   "title": "Canada confirms data stolen in AI-assisted intrusion into federal networks",
+   "org": "Government of Canada (Office of the Chief Information Officer; Global Affairs Canada; Department of National Defence)",
    "type": "attack",
    "gov": true,
    "sector": "Government",
@@ -14863,8 +14891,8 @@
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
-   "summary": "The Government of Canada said it had detected unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services may be taken offline temporarily while security patches are installed. Foreign Affairs Minister Anita Anand separately confirmed a breach of NEXCOL, the export controls system.",
-   "impact": "The Office of the Chief Information Officer said the activity was detected over the past several weeks and that any shutdowns of public-facing services would be precautionary and temporary. Ottawa has not named the affected departments or the attackers, and has not said whether data was taken. NEXCOL was taken offline and its services restored on Nov 28.",
+   "summary": "The Government of Canada said it had detected unauthorized activity in its networks that appears to involve artificial intelligence tools. On Dec 1 Defence Minister David McGuinty confirmed that data was stolen and that his department was among those hit, and several federal websites including a military recruitment site were taken offline. Foreign Affairs Minister Anita Anand confirmed a breach of NEXCOL, the export controls system.",
+   "impact": "The Office of the Chief Information Officer said the activity was detected over the past several weeks and that shutdowns of public-facing services are precautionary. Government data was stolen, but Ottawa has not said how many people are affected, what was taken or where the attacks originated. Affected systems named so far are Global Affairs Canada's NEXCOL export permit platform, taken offline on Nov 25 and restored Nov 28, and a Canadian Armed Forces recruitment site. The Ottawa Citizen reports at least 125,000 NEXCOL files were taken; the government has not confirmed that number. The Communications Security Establishment is investigating.",
    "timeline": [
     {
      "d": "2026-11-25",
@@ -14878,6 +14906,10 @@
     {
      "d": "2026-11-30",
      "t": "The Office of the Chief Information Officer discloses unauthorized activity in federal networks apparently involving AI tools, and warns some public websites and services may go offline temporarily while patches are applied. Anand confirms the NEXCOL breach. Canada does not link the activity to the attacks on the UK's DWP or the European Commission."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Defence Minister David McGuinty confirms attackers stole government data and that his department is among those affected; officials are notifying those affected and have temporarily taken several websites offline, including a military recruitment site. He gives no figures and no origin for the attacks. The Communications Security Establishment is investigating and Prime Minister Mark Carney warns of the AI-enabled threat. Foreign Affairs Minister Anita Anand says the Nov 25 breach hit the NEXCOL export permit system, which was shut down and restored on Nov 28. The Ottawa Citizen reports at least 125,000 files were taken from NEXCOL, which handles permits for mainly military strategic goods and technologies; the government has not confirmed that figure."
     }
    ],
    "sources": [
@@ -14900,9 +14932,25 @@
     {
      "n": "The Hill (AP)",
      "u": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/amp/"
+    },
+    {
+     "n": "CBC News",
+     "u": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
+    },
+    {
+     "n": "Scripps News (KSHB)",
+     "u": "https://www.kshb.com/science-and-tech/data-privacy-and-cybersecurity/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat"
+    },
+    {
+     "n": "Ottawa Citizen via Yahoo News Canada",
+     "u": "https://ca.news.yahoo.com/hackers-stole-least-125-000-181023013.html"
+    },
+    {
+     "n": "Infobae",
+     "u": "https://infobae.com/america/agencias/2026/12/01/el-ciberataque-contra-canada-afecto-al-ministerio-de-defensa-y-consiguio-sustraer-datos"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   {
    "affected": 288,
@@ -15253,6 +15301,560 @@
     }
    ],
    "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; the authority has not said how the data was accessed and no flaw has been named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "port-of-rotterdam-cyber",
+   "title": "Port of Rotterdam Authority investigates breach of employee contact data",
+   "org": "Port of Rotterdam Authority (Havenbedrijf Rotterdam)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Maritime shipping",
+   "ci": "Transportation",
+   "region": "Europe",
+   "countries": [
+    "NL"
+   ],
+   "place": "Rotterdam, Netherlands",
+   "lat": 51.9075,
+   "lon": 4.4886,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The authority that runs Europe's largest port said it is investigating a cyber incident in which employees' business contact details were accessed: names, job titles, business telephone numbers and email addresses. It took immediate steps to protect its internal systems and informed staff.",
+   "impact": "The authority says the incident has no effect on the handling of shipping traffic in the port of Rotterdam, and that it has no indication other parties in the port area were affected or that any third-party data, including customers' and suppliers', was accessed. Its own experts are investigating with external specialists; no cause, entry point or attacker has been named.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "The Port of Rotterdam Authority discloses the incident, saying employees' names, job titles, business phone numbers and email addresses were accessed. It says it acted immediately to protect internal systems and informed staff, is investigating with external specialists, and that shipping traffic and third-party data are unaffected."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Port of Rotterdam (official statement)",
+     "u": "https://www.portofrotterdam.com/nl/nieuws-en-persberichten/havenbedrijf-rotterdam-onderzoekt-cyberincident"
+    },
+    {
+     "n": "Port Technology International",
+     "u": "https://www.porttechnology.org/news/safety-and-security/port-of-rotterdam-cyber-incident/"
+    },
+    {
+     "n": "WorldCargo News",
+     "u": "https://www.worldcargonews.com/news/2026/12/the-port-of-rotterdam-investigates-cyber-incident/"
+    },
+    {
+     "n": "Nationale Transportgids",
+     "u": "https://www.nationaletransportgids.nl/scheepvaart/cyberincident-havenbedrijf-rotterdam-doet-grondig-onderzoek/"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": "BT attributes it to unspecified technical issues; The Register says there is no evidence of a cyber incident",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "bt-business-payments-outage",
+   "title": "BT Business account and payments portal offline for days",
+   "org": "BT Group (BT Business)",
+   "type": "outage",
+   "gov": false,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "region": "Europe",
+   "countries": [
+    "GB"
+   ],
+   "place": "London, UK",
+   "lat": 51.5146,
+   "lon": -0.073,
+   "start": "2026-11-27",
+   "status": "ongoing",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "BT's online account and payment pages for small and medium-sized business customers have been offline since late November. BT told The Register that public-facing services are still currently offline and blames unspecified technical issues.",
+   "impact": "BT Business SMB customers cannot sign in to manage accounts or pay bills; an error page says BT is having technical issues. One customer reported BT's automated phone payment line was also affected, with calls diverted to agents. Corporate clients are not affected. BT has given no restoration date and no cause. The Register notes speculation about a cyber incident but says there is no evidence to suggest that is the case.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "BT Business's online account and payment pages go offline at some point during the week of Nov 23, per The Register's later reporting; the outage continues through the weekend.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The Register reports the payments site is still offline after days of downtime and quotes BT saying public-facing services remain offline; ISPreview reports BT Business customers are struggling to pay bills and that the BT Business log-in section is affected. No cause given and no evidence of a cyber incident."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669"
+    },
+    {
+     "n": "ISPreview UK",
+     "u": "https://www.ispreview.co.uk/index.php/2026/12/bt-business-customers-struggling-to-pay-bills-as-uk-account-page-still-offline.html"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "extra": [
+    [
+     53.5511,
+     9.9937,
+     "Hamburg (operator of several affected sites)"
+    ]
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "\"Palestinian Resistance in Germany\" (self-proclaimed)",
+   "actor_conf": "claimed",
+   "vector": "ddos",
+   "vector_detail": "DNS-based DDoS plus website defacement and password-reset email flooding, per the operator of several affected sites; no vulnerability has been named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ddos"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "germany-jewish-orgs-ddos",
+   "title": "Coordinated attack knocks Jewish organizations' websites offline across Germany",
+   "org": "Jewish organizations in Germany (at least 14)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Religious and community organizations",
+   "ci": null,
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
+   "place": "Germany (multiple sites)",
+   "lat": 52.52,
+   "lon": 13.405,
+   "start": "2026-11-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "At least 14 Jewish organizations in Germany, from national institutions to small blogs and Jewish-owned businesses, said their websites were knocked offline or defaced in a coordinated attack that began on the evening of Nov 28 and continued through Nov 29. Attackers calling themselves \"Palestinian Resistance in Germany\" left antisemitic messages and images of dead and wounded children on defaced sites.",
+   "impact": "Sites were taken down or defaced, and some organizations had email inboxes flooded with hundreds of password-reset messages. Hamburg media operator Armin Levy, who runs websites for several affected groups, said the attackers used DNS-based DDoS and that the aim appeared to be intimidation rather than data theft. None of the organizations interviewed reported stolen or exposed personal data. German authorities have not publicly attributed the attack.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "The attacks begin on Saturday evening, taking Jewish organizations' websites offline and defacing some with antisemitic messages."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "The attacks continue through Sunday; at least 14 organizations report being targeted."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Israeli outlets report the campaign: Armin Levy, who operates several of the affected sites, attributes it to DNS-based DDoS and says inboxes were also flooded with password-reset emails; a group calling itself \"Palestinian Resistance in Germany\" claims the defacements. No organization reports data theft."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Times of Israel",
+     "u": "https://www.timesofisrael.com/jewish-organizations-across-germany-hit-by-coordinated-antisemitic-cyberattack/"
+    },
+    {
+     "n": "Ynetnews",
+     "u": "https://www.ynetnews.com/article/hyfs583k7g"
+    },
+    {
+     "n": "Israel Hayom",
+     "u": "https://www.israelhayom.com/2026/12/01/cyberattack-jewish-websites-germany/"
+    },
+    {
+     "n": "The Yeshiva World",
+     "u": "https://www.theyeshivaworld.com/news/general/2630895/antisemitic-cyberattack-jewish-websites-across-germany-targeted-with-hateful-messages-and-disruption.html"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": 280000,
+   "affected_unit": "records",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "A suspicious program was found on a company server; the operators have not said how it was installed and no flaw or CVE has been named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "jtn-registry-library-breach",
+   "title": "Break-in at Japanese property-registry services exposes 280,000 records with bank details",
+   "org": "Joho Tsushin Network Co. (JTN Map) and Tokibo Toshokan Co. (Registry Library)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Information services",
+   "ci": "IT",
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Ota, Tokyo, Japan",
+   "lat": 35.5625,
+   "lon": 139.716,
+   "start": "2026-11-20",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The operators of JTN Map and Registry Library, subscription services that resell Japanese property and corporate registry information, said a suspicious program found on a server on Nov 30 showed they had been under unauthorized access since Nov 20, and that data was sent to an external server on Nov 23. About 280,000 records may have leaked.",
+   "impact": "The companies put the exposure at roughly 180,000 user records and 100,000 subscriber records, covering login IDs, passwords, company names, representatives' names and bank account details. They say they hold no credit card data, and that as of Nov 30 they had found no leak of registry search histories and no secondary misuse. Customers - real-estate firms, financial institutions and judicial scriveners - are being told to reset passwords and watch for fraudulent transfer requests.",
+   "timeline": [
+    {
+     "d": "2026-11-20",
+     "t": "Unauthorized access to the companies' server begins, per their later investigation."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Data is sent to an external server, per the operators' notice."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "A suspicious program is found during a server inspection, revealing the intrusion."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The operators publish an apology and notice: about 180,000 user records and 100,000 subscriber records may have leaked, including login IDs, passwords, company and representative names and bank account details. NHK reports roughly 280,000 records in total. No credit card data is held and no secondary damage is confirmed so far."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Registry Library (official notice)",
+     "u": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html"
+    },
+    {
+     "n": "NHK",
+     "u": "https://news.web.nhk/newsweb/na/nd-20261201de84709"
+    },
+    {
+     "n": "Security Taisaku Lab",
+     "u": "https://rocket-boys.co.jp/security-measures-lab/jtn-map-tokibo-library-data-breach-280000-202612/"
+    },
+    {
+     "n": "Joho Todai",
+     "u": "https://joho-todai.com/jtn-map-registry-library-data-breach-accounts-passwords/"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": 1100,
+   "affected_unit": "records",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Intrusion from an overseas source into the video-material delivery system with signs of database manipulation; method not disclosed and no flaw named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "mbs-video-system-breach",
+   "title": "Intrusion into MBS video-delivery system exposes 1,100 broadcast staff records",
+   "org": "MBS Media Holdings (Mainichi Broadcasting System)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Media",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Osaka, Japan",
+   "lat": 34.7069,
+   "lon": 135.4983,
+   "start": "2026-11-29",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Osaka broadcaster MBS said an intruder from overseas got into the system used to deliver video material for its programs and tampered with its database. Up to about 1,100 records on station employees and production company staff may have been taken.",
+   "impact": "Names, email addresses, phone numbers and account information for broadcast staff may have been exposed. MBS shut the system down and cut off external access. It says its on-air transmission systems run on a separate network and broadcasting was not affected, no secondary damage has been found, and it is still checking whether program data also leaked.",
+   "timeline": [
+    {
+     "d": "2026-11-29",
+     "t": "Notification emails that should reach producers when video material is delivered stop arriving; the system's development and maintenance contractor investigates and finds traces of an intrusion from overseas and database tampering."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "MBS announces the breach: up to about 1,100 records on employees and production company staff, including names, email addresses, phone numbers and account details, may have leaked. The system is stopped and external access blocked; broadcasting is unaffected and the scope of any program-data leak is still being checked."
+    }
+   ],
+   "sources": [
+    {
+     "n": "MBS News via Yahoo! News Japan",
+     "u": "https://news.yahoo.co.jp/articles/b545e337f62cae25c9232a7c0152cb57478026a5"
+    },
+    {
+     "n": "Tokyo Shimbun",
+     "u": "https://www.tokyo-np.co.jp/article/531981"
+    },
+    {
+     "n": "Sanin Chuo Shimpo (Kyodo)",
+     "u": "https://www.sanin-chuo.co.jp/articles/-/1126270"
+    },
+    {
+     "n": "Daily Sports (Kyodo)",
+     "u": "https://www.daily.co.jp/society/culture/2026/12/01/0021093078.shtml"
+    },
+    {
+     "n": "Security Taisaku Lab",
+     "u": "https://rocket-boys.co.jp/security-measures-lab/mbs-mbsflight-cyberattack-data-breach-1100-202612/"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": 14097,
+   "affected_unit": "people",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Unauthorized access by a third party; R-bies has not said how and no flaw or CVE has been named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "runnet-rbies-breach",
+   "title": "RUNNET running portal taken offline after breach of up to 14,097 members' data",
+   "org": "R-bies, Inc. (RUNNET)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Sports",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Shibuya, Tokyo, Japan",
+   "lat": 35.673,
+   "lon": 139.7085,
+   "start": "2026-11-27",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "R-bies, which runs Japan's largest race-entry and running portal RUNNET, suspended the service on Nov 27 after a third party gained unauthorized access, and said on Nov 29 that up to 14,097 members' personal data may have leaked. Members who used the community features - diaries and the friends function - are mainly affected.",
+   "impact": "Email addresses, names, phone numbers, dates of birth, gender and prefecture may have been exposed, with the combination varying by member; R-bies says no credit card data leaked. RUNNET was fully suspended from Nov 27, blocking race entries, and parts of the service were brought back from 3 p.m. on Nov 30 after safety checks. Municipalities and race organizers that take entries through RUNNET, including Echizen's Kikka Marathon, Shiroishi and the Minato City Half Marathon, have published warnings about phishing and fraudulent calls.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "R-bies suspends RUNNET after detecting unauthorized access by a third party."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "R-bies announces that up to 14,097 members' personal data may have leaked, mainly users of the diary and friends community features; no credit card data is affected and the investigation continues."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Parts of RUNNET restart at 3 p.m. after safety checks; some functions including entries stay suspended, with the next update promised for Dec 2."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Fukushima Minyu via Yahoo! News Japan",
+     "u": "https://news.yahoo.co.jp/articles/4457a409503b6f73dd3431090b7a89b14fa17dd5"
+    },
+    {
+     "n": "City of Echizen (official notice)",
+     "u": "https://www.city.echizen.lg.jp/office/010/040/sinkou/kikkamarathon/kinkyu.html"
+    },
+    {
+     "n": "Town of Shiroishi (official notice)",
+     "u": "https://www.town.shiroishi.lg.jp/jyuumin/seikatsu/jyouhou/_9023.html"
+    },
+    {
+     "n": "City of Uji (official notice)",
+     "u": "https://www.city.uji.kyoto.jp/site/sportsjigyou/108222.html"
+    },
+    {
+     "n": "MINATO City Half Marathon (official notice)",
+     "u": "https://minato-half.jp/info/%EF%BD%92%EF%BD%95%EF%BD%8E%EF%BD%8E%EF%BD%85%EF%BD%94%EF%BC%88%E3%83%A9%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%EF%BC%89%E3%81%B8%E3%81%AE%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB/"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "INIT Cloud Solutions reports irregularities on a subsystem and an IT security incident reported to the authorities; it has not named a cause, and no vulnerability or CVE has been named",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "handyticket-init-cloud",
+   "title": "Security incident at ticketing provider takes Deutschlandticket and transit apps offline",
+   "org": "INIT Cloud Solutions GmbH (HandyTicket Deutschland)",
+   "type": "outage",
+   "gov": false,
+   "sector": "Public transport ticketing",
+   "ci": "Transportation",
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
+   "place": "Hamburg, Germany",
+   "lat": 53.5466,
+   "lon": 10.012,
+   "start": "2026-11-26",
+   "status": "ongoing",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The Hamburg company that runs the HandyTicket Deutschland platform for many German transit operators said on Nov 29 that it had found irregularities on one of its subsystems in Germany and had reported an IT security incident to the authorities. Its services and the handyticket.de website have been offline since Nov 26, leaving riders unable to display tickets in the affected apps.",
+   "impact": "The Deutschlandticket app and local transit apps including those in Dresden, Bielefeld and Mainz and the ZVON association cannot show tickets; handyticket.de is down. Tickets already saved to digital wallets such as Google Wallet and Apple Wallet are reportedly unaffected. INIT has not called it a cyberattack or said whether personal data was accessed, and reporting notes indications that personal data may have been taken. One operator, Stadtbus Dormagen, says its app was switched off as a precaution until the security gaps are closed. No restoration date has been given.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "HandyTicket Deutschland, the Deutschlandticket app and several local transit apps go offline along with handyticket.de; riders cannot display tickets."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "INIT Cloud Solutions says it has found irregularities on a subsystem in Germany, isolated the affected systems and reported an IT security incident to the authorities within the deadline. It does not describe it as a cyberattack."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The apps and website are still offline. heise reports indications of a cyberattack and that personal data may have been taken; a spokesperson for transit operator Mobiel says a cyberattack cannot be confirmed. Affected apps named include Dresden, Bielefeld, Mainz and ZVON."
+    }
+   ],
+   "sources": [
+    {
+     "n": "heise online (English)",
+     "u": "https://www.heise.de/en/news/Cyberattack-suspected-Deutschlandticket-app-and-others-still-offline-11543665.html"
+    },
+    {
+     "n": "heise online",
+     "u": "https://heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html"
+    },
+    {
+     "n": "Golem.de",
+     "u": "https://golem.de/news/handyticket-de-ausfall-beeintraechtigt-zahlreiche-fahrkarten-apps-2611-215800.html"
+    },
+    {
+     "n": "Macwelt",
+     "u": "https://www.macwelt.de/article/3300747/deutschlandticket-app-stoerung-handyticket-deutschland.html"
+    },
+    {
+     "n": "Neue Westfälische",
+     "u": "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24475493_Ticket-Apps-im-OePNV-seit-Tagen-gestoert-Hinweise-auf-einen-Cyberangriff.html"
+    },
+    {
+     "n": "t-online",
+     "u": "https://www.t-online.de/digital/aktuelles/id_101555230/deutschlandticket-app-gestoert-dahinter-wird-ein-cyber-angriff-vermutet.html"
+    }
+   ],
+   "last": "2026-12-01"
   }
  ],
  "field_notes": {
