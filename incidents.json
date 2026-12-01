@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:10:32-05:00",
+ "updated": "2026-12-01T07:45:00-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -295,7 +295,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Reuters: a software vulnerability gave intruders access to the platform control plane. As of Nov 30 the flaw has not been identified publicly and no CVE is tied to it.",
+   "vector_detail": "Reuters, citing people familiar with the incident, says an unidentified software vulnerability gave intruders access to the platform control plane. No CVE or software component has been named publicly as of Dec 1, so no CVE is recorded here.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -369,6 +369,10 @@
     {
      "d": "2026-11-30",
      "t": "Northern Ireland's Department for Communities publishes an outage FAQ confirming that DWP systems also used to pay benefits and pensions in Northern Ireland were taken offline, and says new claims that cannot be made online now can be backdated where appropriate once services return. Inside Housing reports social landlords are still locked out of the Universal Credit landlord portal with no effective manual workaround."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The government confirms the attack was AI-enabled: the Prime Minister describes it as an AI-enabled attack and Greater Manchester mayor Andy Burnham says the same, while ministers warn the UK may face more such disruption. DWP has 1,500 extra staff on phones (900 on the Universal Credit line, 600 on other helplines) and handled more than 200,000 calls on the first day. It has restored some back-office capability, including staff access to the Universal Credit system, and will bring public services back only when safe. The government asks DWP to run an expert-led review for lessons across government."
     }
    ],
    "sources": [
@@ -435,6 +439,18 @@
     {
      "n": "Inside Housing",
      "u": "https://insidehousing.co.uk/news/social-landlords-tell-of-service-impact-following-dwp-cyberattack-99937"
+    },
+    {
+     "n": "ITV News (AI-enabled, Burnham)",
+     "u": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says"
+    },
+    {
+     "n": "Computer Weekly",
+     "u": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
+    },
+    {
+     "n": "ITV News (600 staff on helpline)",
+     "u": "https://www.itv.com/news/2026-11-30/dwp-deploys-600-staff-to-operate-helpline-after-cyber-attack"
     }
    ],
    "ci": "Government",
@@ -458,9 +474,9 @@
    "topics": [],
    "cves": [],
    "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
+   "ai": "attacker",
+   "ai_detail": "The UK government confirmed the DWP attack was AI-enabled; the Prime Minister described it as an AI-enabled attack and ministers warned of more such disruption. No tool or model has been named.",
+   "ai_conf": "official",
    "countries": [
     "GB"
    ]
@@ -1386,7 +1402,7 @@
    "lat": null,
    "lon": null,
    "start": "2026-11-24",
-   "last": "2026-11-24",
+   "last": "2026-11-30",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -1405,12 +1421,36 @@
     {
      "d": "2026-11-24",
      "t": "GreyNoise findings reported."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "CISA adds CVE-2026-61500 (Rejetto HFS weak-PRNG flaw, CVSS v4 9.3) to its exploited-vulnerabilities list with a Dec 3 federal deadline. GreyNoise ties that flaw to this campaign: the actor forged an admin cookie on a Rejetto HFS server on Oct 2, added an SSH key to /root/.ssh/authorized_keys and used the host as a relay to store command output and exfiltrate data from the 24 Check Point management servers. GreyNoise counted 99 mostly disposable IP addresses and believes the campaign may still be running. Horizon3 researchers had found the HFS flaw using Anthropic's Mythos model, and Rejetto fixed it in 3.2.1."
     }
    ],
    "sources": [
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
+    },
+    {
+     "n": "GreyNoise",
+     "u": "https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign"
+    },
+    {
+     "n": "The Hacker News (Rejetto HFS relay, CISA KEV)",
+     "u": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/"
+    },
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/ai-enabled-campaign-targets-check-point-security-management-servers/875622/"
+    },
+    {
+     "n": "CISA (KEV additions, Nov 30)",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
     }
    ],
    "ci": "Multiple",
@@ -1421,7 +1461,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "GreyNoise saw the attacker use CVE-2026-16232, a SmartConsole login bypass patched in July, to run more than 100 management tasks; it could not pin down the first way in.",
+   "vector_detail": "GreyNoise saw the attacker use CVE-2026-16232, a SmartConsole login bypass patched in July, to run more than 100 management tasks on the Check Point servers; it could not pin down how or when those servers were first breached. Separately, the actor took over a Rejetto HTTP File Server on Oct 2 through CVE-2026-61500 - a weak-PRNG flaw that lets an unauthenticated attacker recover the session-cookie signing key and forge an admin cookie - then added an SSH key and used that host as a relay for storing command output and exfiltrating data from the compromised Check Point servers.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -1435,12 +1475,13 @@
     "massexploit"
    ],
    "cves": [
-    "CVE-2026-16232"
+    "CVE-2026-16232",
+    "CVE-2026-61500"
    ],
    "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
+   "ai": "attacker",
+   "ai_detail": "GreyNoise and security outlets describe the campaign as AI-assisted, citing the volume and machine speed of the management tasks run on the compromised servers; no specific tool or model has been named.",
+   "ai_conf": "assessed",
    "countries": []
   },
   {
@@ -2700,12 +2741,12 @@
     ]
    ],
    "start": "2026-11-13",
-   "last": "2026-11-17",
+   "last": "2026-12-01",
    "status": "resolved",
    "cause": "technical",
    "confidence": "confirmed",
    "severity": 3,
-   "summary": "A telecom outage affected all 22 regional air traffic control centers, and the FAA halted departures nationwide for about four hours. Excess traffic from two sites destabilized the network; technicians tied it to a Juniper router installed at an Arkansas facility.",
+   "summary": "A telecom outage affected all 22 regional air traffic control centers, and the FAA halted departures nationwide for about four hours. Contractor L3Harris said on Dec 1 that an incompatibility between two types of network routers flooded the agency's network with messages; the FAA has not independently confirmed that finding.",
    "impact": "Nearly 3,500 departures were held during the stop, and the FAA chief said about 12,000 scheduled flights didn't take off that day; 1.5 million+ passengers disrupted. Officials say there's no sign of a cyberattack.",
    "timeline": [
     {
@@ -2724,6 +2765,10 @@
      "d": "2026-11-17",
      "t": "FAA pauses new router installations and disables ones already installed; Transportation Secretary blames underfunded upgrades.",
      "approx": true
+    },
+    {
+     "d": "2026-12-01",
+     "t": "FAA contractor L3Harris Technologies says an incompatibility between two types of network routers flooded the agency's network with messages, triggering the Nov 13 ground stop. The FAA has not independently confirmed the finding. FlightAware counted about 18,000 flights disrupted."
     }
    ],
    "sources": [
@@ -2750,6 +2795,14 @@
     {
      "n": "Wikipedia: 2026 FAA nationwide ground stop",
      "u": "https://en.wikipedia.org/wiki/2026_FAA_nationwide_ground_stop"
+    },
+    {
+     "n": "CNBC",
+     "u": "https://cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"
+    },
+    {
+     "n": "CP24 (AP)",
+     "u": "https://www.cp24.com/news/world/2026/12/01/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/"
     }
    ],
    "ci": "Transportation",
@@ -2760,7 +2813,7 @@
    "actor": null,
    "actor_conf": null,
    "vector": "technical",
-   "vector_detail": "Juniper router at an Arkansas facility; excess traffic destabilized the network",
+   "vector_detail": "Incompatibility between two types of network routers flooded the FAA network with messages, per contractor L3Harris; technicians had tied it to a Juniper router installed at an Arkansas facility",
    "restored": "2026-11-13",
    "duration_h": 4,
    "duration_q": "approx",
@@ -4794,7 +4847,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) used for initial access to steal stored secrets (access tokens, client secrets, keys and Named Values); Microsoft notified customers privately through Azure Service Health advisory MZK9-GH0 and assigned no CVE. Classic Consumption and APIM v2 tiers were not affected.",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft tracks it as Azure Service Health advisory MZK9-GH0 and no CVE has been assigned; Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4875,6 +4928,10 @@
     {
      "n": "CSO Online",
      "u": "https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html"
+    },
+    {
+     "n": "SC Media (Microsoft advisory MZK9-GH0, no CVE)",
+     "u": "https://www.scworld.com/brief/microsoft-addresses-azure-api-management-vulnerability-linked-to-energy-sector-attacks"
     }
    ],
    "region": "Europe",
@@ -4893,7 +4950,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) used for initial access to steal stored secrets (access tokens, client secrets, keys and Named Values); Microsoft notified customers privately through Azure Service Health advisory MZK9-GH0 and assigned no CVE. Classic Consumption and APIM v2 tiers were not affected.",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft tracks it as Azure Service Health advisory MZK9-GH0 and no CVE has been assigned; Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4958,6 +5015,10 @@
     {
      "n": "CSO Online",
      "u": "https://www.csoonline.com/article/4252513/attackers-exploited-an-azure-api-management-flaw-to-steal-secrets-microsoft-warns.html"
+    },
+    {
+     "n": "SC Media (Microsoft advisory MZK9-GH0, no CVE)",
+     "u": "https://www.scworld.com/brief/microsoft-addresses-azure-api-management-vulnerability-linked-to-energy-sector-attacks"
     }
    ],
    "region": "Europe",
@@ -11184,6 +11245,10 @@
     {
      "d": "2026-11-29",
      "t": "District and city officials disclose a recently identified cybersecurity incident; affected systems taken offline and network access restricted. Law enforcement notified, outside counsel and a forensics firm brought in. No details on cause or data."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "City officials brief reporters outside City Hall with more detail: the district learned of the incident over the weekend and took affected systems offline as a precaution, engaged outside legal counsel and a national cybersecurity forensics firm to determine the scope and restore systems safely, and notified law enforcement."
     }
    ],
    "sources": [
@@ -11198,9 +11263,13 @@
     {
      "n": "Greenwich Time / CT Insider",
      "u": "https://www.greenwichtime.com/waterbury/article/waterbury-schools-cybersecurity-incident-22555313.php"
+    },
+    {
+     "n": "WFSB (Dec 1 briefing)",
+     "u": "https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/"
     }
    ],
-   "last": "2026-11-29"
+   "last": "2026-12-01"
   },
   {
    "affected": null,
@@ -14583,6 +14652,607 @@
    "cost_usd": null,
    "cost_note": null,
    "legal": "Reported to South Africa's Information Regulator and to law enforcement."
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; the central bank's governor attributes the disruption to coordinated AI-agent (\"agent swarm\") attacks on financial-sector systems",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Bank of Ghana Governor Johnson Asiama said the banking disruptions came from \"agent swarm\" attacks in which coordinated AI agents blend in and move at machine speed; the bank's written statement does not mention AI.",
+   "ai_conf": "official",
+   "id": "ghana-banks-cyberattack",
+   "title": "Cyberattacks disrupt Ghana's banks and mobile money; central bank caps transactions",
+   "org": "Ghanaian banks and mobile money operators (Bank of Ghana response)",
+   "type": "attack",
+   "gov": false,
+   "sector": "Banking",
+   "ci": "Financial services",
+   "region": "Africa",
+   "countries": [
+    "GH"
+   ],
+   "place": "Accra, Ghana",
+   "lat": 5.556,
+   "lon": -0.1969,
+   "start": "2026-11-27",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Mobile and internet banking apps, interbank transfers, GhQR payments and mobile money services at several Ghanaian lenders went down from Nov 27. The Bank of Ghana confirmed on Nov 29 that cyberattacks had hit entities in the financial sector, and its governor described the method as \"agent swarm\" attacks run by coordinated AI agents.",
+   "impact": "Customers of Access Bank, GCB Bank, First Atlantic Bank and Fidelity Bank lost access to apps, account-to-wallet transfers, instant interbank transfers, GhQR and MoMo. The central bank temporarily cut daily digital transaction limits on bank accounts and mobile money wallets, set daily and monthly limits for MoMo agents, told banks to extend branch hours and stood up a 24-hour cyber response team. It says nothing suggests customer deposits were compromised.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "Banking apps, instant transfers and mobile money services start failing at several Ghanaian banks. Some lenders initially blame \"system maintenance\" or \"system downtime\"."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "Bank of Ghana Governor Johnson Pandit Asiama tells bankers at a Chartered Institute of Bankers dinner in Accra that \"agent swarm\" cyberattacks intensified during the week."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "The Bank of Ghana confirms recent cyberattacks on financial-sector entities, temporarily reduces daily digital transaction limits for bank accounts and mobile money wallets, imposes agent limits and directs banks to extend operating hours. Its written statement does not mention AI."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "President John Dramani Mahama orders a multi-agency task force chaired by the Cyber Security Authority, with the Bank of Ghana, GhIPSS, MTN MoMo, Telecel Cash and AT Money, to report preliminary findings within seven days. The Cybersecurity Experts Association calls the seven-day timeline too long and urges more disclosure."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Graphic Online (BoG confirms attacks, cuts limits)",
+     "u": "https://www.graphic.com.gh/news/general-news/bog-temporarily-cuts-daily-momo-bank-limits-after-cyber-attacks-above-limit-customers-to-visit-branches-for-verification.html"
+    },
+    {
+     "n": "Graphic Online (\"agent swarm\")",
+     "u": "https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html"
+    },
+    {
+     "n": "Graphic Online (banks confirm disruptions)",
+     "u": "https://www.graphic.com.gh/news/general-news/service-disruptions-reported-across-seceal-banking-apps-digital-payment-channels-in-ghana.html"
+    },
+    {
+     "n": "Finextra",
+     "u": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks"
+    },
+    {
+     "n": "Citi Newsroom (Mahama orders probe)",
+     "u": "https://www.citinewsroom.com/2026/11/mahama-orders-probe-into-cyber-attacks-on-financial-institutions/"
+    },
+    {
+     "n": "GhanaWeb",
+     "u": "https://www.ghanaweb.com/GhanaHomePage/business/Ghana-limits-bank-withdrawals-over-cyber-attack-targeting-financial-system-2063700"
+    },
+    {
+     "n": "MyJoyOnline (experts on seven-day timeline)",
+     "u": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": "Shunt fault (electrical short circuit) on the PEACE cable, per the PTA",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "cables"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "pakistan-peace-cable",
+   "title": "PEACE submarine cable fault slows internet across Pakistan",
+   "org": "Cyber Internet Services (Cybernet) / PEACE cable",
+   "type": "outage",
+   "gov": false,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "region": "Asia-Pacific",
+   "countries": [
+    "PK"
+   ],
+   "place": "Arabian Sea off Karachi, Pakistan",
+   "lat": 24.5,
+   "lon": 66.8,
+   "start": "2026-12-01",
+   "status": "ongoing",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Pakistan's telecom regulator said repair work began on Dec 1 on the Pakistan and East Africa Connecting Europe (PEACE) submarine cable to fix a shunt fault, an electrical short circuit. The PTA expects repair and splicing to continue until Dec 10.",
+   "impact": "The PTA says users across the country may see minor speed fluctuations while operators reroute international traffic. Cable operator Cybernet says it has arranged extra capacity on other submarine systems to keep services running. This is a second cable fault within two weeks, after the SMW5 fault repaired on Nov 28.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "The PTA reports a fault on the PEACE submarine cable and says repair work started to rectify a shunt fault, with splicing to continue until Dec 10. Cybernet says it has added capacity on alternative submarine cable systems."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Dawn",
+     "u": "https://www.dawn.com/news/2048314/pta-reports-fault-on-another-submarine-cable-says-repairs-to-continue-until-dec-10"
+    },
+    {
+     "n": "The Express Tribune",
+     "u": "https://tribune.com.pk/story/2643293/peace-submarine-cable-to-undergo-repairs-to-rectify-fault-pta"
+    },
+    {
+     "n": "Daily Times",
+     "u": "https://dailytimes.com.pk/1589668/pta-reports-fresh-submarine-cable-fault-with-peace-cable-repairs-lasting-until-december-10/"
+    },
+    {
+     "n": "Daily Pakistan",
+     "u": "https://en.dailypakistan.com.pk/01-Dec-2026/slow-internet-in-pakistan-expected-until-dec-10-as-submarine-cable-repairs-underway"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; no vulnerability or CVE has been named publicly for the NEXCOL breach",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "The Office of the Chief Information Officer said the unauthorized activity in federal networks appears to involve AI tools; officials have not said what evidence points to AI or which models or frameworks were used.",
+   "ai_conf": "official",
+   "id": "canada-federal-ai-intrusion",
+   "title": "Canada detects suspected AI-assisted intrusion in federal networks; export-permit system breached",
+   "org": "Government of Canada (Office of the Chief Information Officer; Global Affairs Canada)",
+   "type": "attack",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "CA"
+   ],
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.4215,
+   "lon": -75.6972,
+   "start": "2026-11-25",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The Government of Canada said it had detected unauthorized activity in its networks that appears to involve artificial intelligence tools, and warned that some public websites and services may be taken offline temporarily while security patches are installed. Foreign Affairs Minister Anita Anand separately confirmed a breach of NEXCOL, the export controls system.",
+   "impact": "The Office of the Chief Information Officer said the activity was detected over the past several weeks and that any shutdowns of public-facing services would be precautionary and temporary. Ottawa has not named the affected departments or the attackers, and has not said whether data was taken. NEXCOL was taken offline and its services restored on Nov 28.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Global Affairs Canada detects the breach of its NEXCOL export controls system and takes it offline, per Minister Anita Anand's later statement.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-28",
+     "t": "NEXCOL services are restored."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The Office of the Chief Information Officer discloses unauthorized activity in federal networks apparently involving AI tools, and warns some public websites and services may go offline temporarily while patches are applied. Anand confirms the NEXCOL breach. Canada does not link the activity to the attacks on the UK's DWP or the European Commission."
+    }
+   ],
+   "sources": [
+    {
+     "n": "AP via ABC News",
+     "u": "https://abcnews.com/Technology/wireStory/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-138552003"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach"
+    },
+    {
+     "n": "UPI",
+     "u": "https://www.upi.com/Top_News/World-News/2026/12/01/canada-artificial-intelligence-cyber-attack/8371796104133/"
+    },
+    {
+     "n": "The Hill (AP)",
+     "u": "https://thehill.com/homenews/ap/ap-technology/ap-canada-detects-a-suspected-ai-assisted-cyberattack-and-warns-some-services-may-be-taken-offline/amp/"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 288,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Unauthorized external access to the direct sales website; method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "hanwha-life-breach",
+   "title": "Hanwha Life's direct website hacked, 288 customers and agents exposed",
+   "org": "Hanwha Life Insurance",
+   "type": "breach",
+   "gov": false,
+   "sector": "Insurance",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "KR"
+   ],
+   "place": "Seoul, South Korea",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Hanwha Life detected unauthorized external access to its direct sales website on the morning of Nov 30 and confirmed a personal-data leak that afternoon. It says 169 customers and 119 insurance agents had details exposed.",
+   "impact": "Names, dates of birth, addresses and gender of 169 customers and 119 agents were exposed. Hanwha Life blocked the attacking IP address, took the direct website down from 7 p.m. on Nov 30 for maintenance and reported the incident to South Korea's financial authorities and KISA. It says the final figure may change as the investigation continues. This follows an October leak of about 10,000 records at Mirae Asset Life.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "Hanwha Life detects unauthorized external access to its direct website around 11 a.m. and confirms a personal-data leak around 5 p.m. It blocks the IP address and suspends the site from 7 p.m."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Korean outlets report the leak: 169 customers and 119 agents, with names, dates of birth, addresses and gender exposed. The company says it reported to the financial regulator and KISA and is investigating the cause and whether more data was taken."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SBS News",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872672"
+    },
+    {
+     "n": "Segye Ilbo",
+     "u": "https://www.segye.com/newsView/20261201516514"
+    },
+    {
+     "n": "Hankooki",
+     "u": "https://www.hankooki.com/news/articleView.html?idxno=349843"
+    },
+    {
+     "n": "Korea Insurance News",
+     "u": "https://www.insnews.co.kr/news/articleView.html?idxno=94164"
+    },
+    {
+     "n": "MyDaily",
+     "u": "https://www.mydaily.co.kr/page/view/2026120117481543464"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": 5102,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Two external attacks three days apart; entry method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "nh-investment-securities-breach",
+   "title": "NH Investment & Securities hacked twice, 5,102 people's details leaked",
+   "org": "NH Investment & Securities",
+   "type": "breach",
+   "gov": false,
+   "sector": "Securities",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "KR"
+   ],
+   "place": "Seoul, South Korea",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "start": "2026-11-28",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "NH Investment & Securities says it was hit by two external hacking attempts between Nov 28 and Nov 30 and that 5,102 people's details leaked: 5,042 employees and partner-company staff and 60 customers. It reported the incident to South Korea's Financial Services Commission and Financial Supervisory Service.",
+   "impact": "Employee records exposed names, employee numbers and department names; customer records exposed names and internal customer-management numbers. The firm says resident registration numbers, account numbers and contact details were not taken, core business systems were not breached, and no financial or secondary damage has been found. It blocked the external access and notified affected users individually. The case extends a run of intrusions at Korean securities firms and market bodies including Mirae Asset Securities, Samsung Securities, Daishin Securities, the Korea Exchange and KOFIA.",
+   "timeline": [
+    {
+     "d": "2026-11-28",
+     "t": "First of two external hacking attempts on NH Investment & Securities; the second follows by Nov 30."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The firm confirms 5,102 people affected (5,042 employees and partner staff, 60 customers), says it blocked the access and reported to the FSC and FSS, and notified affected users. It says no resident registration numbers, account numbers or contact details leaked and no core system was breached."
+    }
+   ],
+   "sources": [
+    {
+     "n": "News1",
+     "u": "https://www.news1.kr/finance/general-stock/6371844"
+    },
+    {
+     "n": "Digital Daily",
+     "u": "https://www.ddaily.co.kr/page/view/2026120112083071780"
+    },
+    {
+     "n": "Asia Economy",
+     "u": "https://view.asiae.co.kr/article/2026120115325817660"
+    },
+    {
+     "n": "Shin-A Ilbo",
+     "u": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089851"
+    },
+    {
+     "n": "Dailian",
+     "u": "https://www.dailian.co.kr/news/view/1721906/"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Abnormal external access to some public web services; route under investigation",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "fnguide-breach",
+   "title": "Korean financial-data provider FnGuide reports customer data leak",
+   "org": "FnGuide",
+   "type": "breach",
+   "gov": false,
+   "sector": "Financial data",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "KR"
+   ],
+   "place": "Seoul, South Korea",
+   "lat": 37.5665,
+   "lon": 126.978,
+   "start": "2026-11-29",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "FnGuide, which supplies financial data and analytics to South Korea's securities industry, said abnormal external access to some of its web services on Nov 29 leaked members' personal information. It is working with an outside security firm to establish what was taken.",
+   "impact": "The company says the affected services are those used by individual rather than corporate customers, and that the leaked items, the number of people affected and how the intruders got in are still under investigation. The disclosure came the day after breaches at the Korea Exchange and the Korea Financial Investment Association, extending a run of intrusions at Korean securities-market institutions.",
+   "timeline": [
+    {
+     "d": "2026-11-29",
+     "t": "Abnormal external access to some FnGuide web services leaks members' personal information."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "FnGuide discloses the leak and says it is investigating the exposed items, the number of people affected and the intrusion route with an external security firm."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Hankyung",
+     "u": "https://www.hankyung.com/article/2026113001031"
+    },
+    {
+     "n": "Ajunews",
+     "u": "https://www.ajunews.com/view/20261130174903034"
+    },
+    {
+     "n": "The Public",
+     "u": "https://www.thepublic.kr/news/articleView.html?idxno=329353"
+    },
+    {
+     "n": "Jaekyung Ilbo",
+     "u": "https://news.jkn.co.kr/post/1138235"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 2800,
+   "affected_unit": "records",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Unauthorized access to the web patient booking system; method not disclosed",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": true,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "atsugi-city-hospital",
+   "title": "Atsugi City Hospital patient booking system breached",
+   "org": "Atsugi City Hospital (Atsugi, Kanagawa)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Healthcare (municipal)",
+   "ci": "Healthcare",
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Atsugi, Kanagawa, Japan",
+   "lat": 35.4428,
+   "lon": 139.3625,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 1,
+   "summary": "The city of Atsugi announced on Nov 30 that its municipal hospital's web patient booking system had been accessed without authorization and that up to 2,800 records of personal information may have leaked.",
+   "impact": "The records cover patients who used the booking system and include names, dates of birth, addresses and registered details of their health condition. The city says the number is a maximum and the investigation continues.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "The city of Atsugi announces unauthorized access to the municipal hospital's web patient booking system, with up to 2,800 personal-information records possibly leaked, including names, dates of birth, addresses and registered health details."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Kanagawa Shimbun (Kanaloco)",
+     "u": "https://www.kanaloco.jp/news/government/article-1324846.html"
+    }
+   ],
+   "last": "2026-11-30"
+  },
+  {
+   "affected": 6353,
+   "affected_unit": "records",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Unauthorized login to an employee's Microsoft 365 account; how the credentials were obtained is not stated",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "nikkei-m365-breach",
+   "title": "Nikkei says 6,353 records leaked from a hijacked employee Microsoft 365 account",
+   "org": "Nikkei Inc. (The Nihon Keizai Shimbun)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Media",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "JP"
+   ],
+   "place": "Tokyo, Japan",
+   "lat": 35.687,
+   "lon": 139.7667,
+   "start": "2026-10-04",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Nikkei published a second report on Nov 30 into an unauthorized login to an employee's Microsoft 365 account, first disclosed on Oct 4 after spoofed emails were sent from it. It says 6,353 records of personal information leaked or may have leaked.",
+   "impact": "The total breaks down into 505 records on people outside the company and 5,848 on Nikkei and some group-company employees. The data is mainly names and email addresses, with some phone numbers, addresses, employers and educational history. Nikkei says no credit card details or passwords were exposed and that as of Nov 30 it had found no secondary misuse.",
+   "timeline": [
+    {
+     "d": "2026-10-04",
+     "t": "Nikkei discloses unauthorized logins to an employee's Google Workspace and Microsoft 365 accounts after spoofed emails were sent from one of them."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "A second report puts the exposure at 6,353 records: 505 on outside parties and 5,848 on Nikkei and group-company staff, mainly names and email addresses with some phone numbers, addresses, employers and education history. No card data or passwords exposed; no secondary damage found."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ASCII.jp",
+     "u": "https://ascii.jp/elem/000/004/456/4456478/"
+    }
+   ],
+   "last": "2026-11-30"
   }
  ],
  "field_notes": {
