@@ -10,8 +10,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://atlas.fortryx.io/thumb.png">
-<link rel="icon" href="fortryx-logo.png">
-<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="fortryx-logo.png"><meta name="claude:viewport-fit-sides" content="cover">
 <link rel="artifact-thumbnail" href="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,7 +24,7 @@
 --bg:#050a14;--panel:#0a1322;--panel2:#0d192c;--raise:#112038;--line:#182844;--line2:#243a61;
 --tx:#e7ebf2;--mut:#9aa6bb;--dim:#7c89a2;
 --accent:#f26a0a;--accent2:#ff8a3d;--steel:#c8ccd4;
---attack:#f2474f;--breach:#edc043;--live:#a97fd8;--outage:#5f9fff;--aviation:#2fd3bd;--ok:#55c79a;
+--attack:#f2474f;--breach:#edc043;--live:#a97fd8;--outage:#5f9fff;--aviation:#2fd3bd;--drone:#b8d84a;--ok:#55c79a;
 --sea:#060e1c;--land:#13213b;--edge:#223659;--grat:#0f1c33;
 --display:"Archivo","Inter",system-ui,sans-serif;--body:"Inter",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace}
 *{box-sizing:border-box;min-width:0}
@@ -422,7 +421,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
   <section class="panel" id="method">
     <div class="ph"><span class="code">Meth</span><h2>Method and sourcing</h2></div>
     <div class="notes">
-    <div><h3>What's tracked</h3><p>Cyberattacks and ransomware that knock systems offline, confirmed data breaches, technical outages at major platforms, airline and air-traffic disruptions, and any government agency whose systems become inaccessible or compromised.</p><p>Also followed as topics: government internet shutdowns, GPS jamming and spoofing, undersea cable cuts and satellite outages, card and payment network outages, 911 and emergency-alert failures, rail and transit signalling, mass exploitation of a single software flaw, and waves of DDoS takedowns by hacktivist groups.</p></div>
+    <div><h3>What's tracked</h3><p>Cyberattacks and ransomware that knock systems offline, confirmed data breaches, technical outages at major platforms, airline and air-traffic disruptions, and any government agency whose systems become inaccessible or compromised.</p><p>Drones (lime, four-rotor marker, and the Drones layer): one running entry per war where drones are used at scale, with its timeline and the main strike sites; separate pins for drone strikes that knock out power, water, transport, telecoms or hospitals; and drone sightings that close or delay airports or are reported by officials over military bases, power plants, ports or other critical sites. Single strikes on the front line and sightings that disrupt nothing are left out.</p><p>Also followed as topics: government internet shutdowns, GPS jamming and spoofing, undersea cable cuts and satellite outages, card and payment network outages, 911 and emergency-alert failures, rail and transit signalling, mass exploitation of a single software flaw, and waves of DDoS takedowns by hacktivist groups.</p></div>
     <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
     <div><h3>Confidence and severity</h3><p>Confidence: three bars means confirmed by the organization or officials, two means reported by a single outlet or unnamed sources, one means claimed only by the attackers.</p><p>Severity: one bar is local, two is a major organization or region, three is national, global or millions of people. Critical-infrastructure tags follow the US CISA sector list, applied worldwide.</p></div>
     <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p></div>
@@ -445,7 +444,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
 {
-const TYPES={attack:{l:"Cyberattack",c:"var(--attack)"},breach:{l:"Data breach",c:"var(--breach)"},outage:{l:"Technical outage",c:"var(--outage)"},aviation:{l:"Aviation disruption",c:"var(--aviation)"}};
+const TYPES={attack:{l:"Cyberattack",c:"var(--attack)"},breach:{l:"Data breach",c:"var(--breach)"},outage:{l:"Technical outage",c:"var(--outage)"},aviation:{l:"Aviation disruption",c:"var(--aviation)"},drone:{l:"Drone activity",c:"var(--drone)"}};
 const STAT={ongoing:"Disrupting",recovering:"Recovering",investigating:"Investigating",resolved:"Resolved"};
 const CAUSE={malicious:"Malicious activity",technical:"Technical failure",weather:"Weather",unknown:"Not yet stated",government:"Government order"};
 const CONF={confirmed:"Confirmed by the organization or officials",reported:"Reported (single outlet or unnamed sources)",claimed:"Claimed by attackers, unverified"};
@@ -466,14 +465,14 @@ const stCls=i=>i.archived?"":stale(i)?"stale":esc(i.status);
 const statLabel=i=>i.archived&&i.status!=="resolved"?`Last reported: ${STAT[i.status]||i.status}`:stale(i)?"No recent reports":(STAT[i.status]||i.status);
 const localDay=t=>{const z=n=>String(n).padStart(2,"0");return `${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`};
 let store={};try{store=JSON.parse(localStorage.getItem("ct-filters")||"{}")}catch(e){}
-const S={types:new Set(store.types||Object.keys(TYPES)),stat:store.stat||"all",gov:false,ci:false,ciSector:null,q:"",range:store.range??"90",sel:null,ciRange:store.ciRange??"365",g:store.g||"year",ay:"all",ar:"all",at:"all",aci:false,topic:null,vec:"all",att:"all",sort:store.sort||"new",atop:"all",cvr:store.cvr||"30",cvq:"",cvrw:false,cvcrit:false,cvv:null,cvAll:false,layer:store.layer||"all",ctry:store.ctry||"all",actry:"all"};
+const S={types:new Set(store.types?[...store.types,...(store.tv>=2?[]:["drone"])]:Object.keys(TYPES)),stat:store.stat||"all",gov:false,ci:false,ciSector:null,q:"",range:store.range??"90",sel:null,ciRange:store.ciRange??"365",g:store.g||"year",ay:"all",ar:"all",at:"all",aci:false,topic:null,vec:"all",att:"all",sort:store.sort||"new",atop:"all",cvr:store.cvr||"30",cvq:"",cvrw:false,cvcrit:false,cvv:null,cvAll:false,layer:store.layer||"all",ctry:store.ctry||"all",actry:"all"};
 let CV=null,CVX=new Map(),LIVE=false;
 const SECTORS=["Energy","Water","Healthcare","Transportation","Communications","Government","Financial services","Food & agriculture","IT","Critical manufacturing","Defense","Emergency services","Nuclear","Chemical","Multiple"];
 const REGIONS=["North America","Europe","Asia-Pacific","Middle East","Africa","Latin America & Caribbean","Global / multi-region"];
 const ciAttack=i=>i.ci&&i.cause==="malicious";
 const HOSP_RX=/\bhospitals?\b|\bNHS\b|health service|medical cent(?:er|re)|health system/i;
 const isHosp=i=>i.hospital!=null?!!i.hospital:HOSP_RX.test(`${i.title} ${i.org} ${i.sector}`);
-const LAYERS={energy:{l:"Energy",t:i=>i.ci==="Energy"},water:{l:"Water",t:i=>i.ci==="Water"},hospital:{l:"Hospitals",t:isHosp},aviation:{l:"Aviation",t:i=>i.type==="aviation"},shutdown:{l:"Internet shutdowns",t:i=>hasT(i,"shutdown")},gnss:{l:"GPS jamming",t:i=>hasT(i,"gnss")},cables:{l:"Cables & satellites",t:i=>hasT(i,"cables")},ai:{l:"AI",t:i=>isAI(i)}};
+const LAYERS={energy:{l:"Energy",t:i=>i.ci==="Energy"},water:{l:"Water",t:i=>i.ci==="Water"},hospital:{l:"Hospitals",t:isHosp},aviation:{l:"Aviation",t:i=>i.type==="aviation"||hasT(i,"flights")},shutdown:{l:"Internet shutdowns",t:i=>hasT(i,"shutdown")},gnss:{l:"GPS jamming",t:i=>hasT(i,"gnss")},cables:{l:"Cables & satellites",t:i=>hasT(i,"cables")},drones:{l:"Drones",t:i=>i.type==="drone"||hasT(i,"drones")},ai:{l:"AI",t:i=>isAI(i)}};
 const AIROLE={attacker:"AI used by attackers",target:"AI system targeted",outage:"AI service outage",deepfake:"Deepfake or AI impersonation"};
 const AICONF={official:"stated by officials or the victim",assessed:"assessed by researchers",claimed:"claimed by the attackers only"};
 const isAI=i=>!!(i.ai&&AIROLE[i.ai]);
@@ -487,13 +486,13 @@ const ccTxt=i=>{const c=ctryOf(i);return c.length?c[0]+(c.length>1?`+${c.length-
 const hasTopic=(i,t)=>t==="ai"?isAI(i):(i.topics||[]).includes(t);
 if(!LAYERS[S.layer])S.layer="all";
 const hasT=(i,t)=>(i.topics||[]).includes(t);
-const layerOf=i=>isHosp(i)?"hospital":i.ci==="Water"?"water":i.ci==="Energy"?"energy":hasT(i,"shutdown")?"shutdown":hasT(i,"gnss")?"gnss":hasT(i,"cables")?"cables":i.type==="aviation"?"aviation":null;
-const SHP={dot:"M1,0A1,1 0 1,1 -1,0A1,1 0 1,1 1,0Z",hospital:"M-.82,-1H.82Q1,-1 1,-.82V.82Q1,1 .82,1H-.82Q-1,1 -1,.82V-.82Q-1,-1 -.82,-1Z",water:"M0,-1.42C.5,-.8 1.02,-.2 1.02,.3A1.02,1.02 0 0 1 -1.02,.3C-1.02,-.2 -.5,-.8 0,-1.42Z",energy:"M0,-1.12L.97,-.56V.56L0,1.12L-.97,.56V-.56Z",aviation:"M1,0A1,1 0 1,1 -1,0A1,1 0 1,1 1,0Z",shutdown:"M-.43,-1.04H.43L1.04,-.43V.43L.43,1.04H-.43L-1.04,.43V-.43Z",gnss:"M0,-1.3L1.3,0L0,1.3L-1.3,0Z",cables:"M-.55,-.82H.55A.82,.82 0 0 1 .55,.82H-.55A.82,.82 0 0 1 -.55,-.82Z"};
+const layerOf=i=>i.type==="drone"?"drones":isHosp(i)?"hospital":i.ci==="Water"?"water":i.ci==="Energy"?"energy":hasT(i,"shutdown")?"shutdown":hasT(i,"gnss")?"gnss":hasT(i,"cables")?"cables":i.type==="aviation"?"aviation":null;
+const SHP={dot:"M1,0A1,1 0 1,1 -1,0A1,1 0 1,1 1,0Z",hospital:"M-.82,-1H.82Q1,-1 1,-.82V.82Q1,1 .82,1H-.82Q-1,1 -1,.82V-.82Q-1,-1 -.82,-1Z",water:"M0,-1.42C.5,-.8 1.02,-.2 1.02,.3A1.02,1.02 0 0 1 -1.02,.3C-1.02,-.2 -.5,-.8 0,-1.42Z",energy:"M0,-1.12L.97,-.56V.56L0,1.12L-.97,.56V-.56Z",aviation:"M1,0A1,1 0 1,1 -1,0A1,1 0 1,1 1,0Z",shutdown:"M-.43,-1.04H.43L1.04,-.43V.43L.43,1.04H-.43L-1.04,.43V-.43Z",gnss:"M0,-1.3L1.3,0L0,1.3L-1.3,0Z",cables:"M-.55,-.82H.55A.82,.82 0 0 1 .55,.82H-.55A.82,.82 0 0 1 -.55,-.82Z",drones:"M-.24,-.66A.42,.42 0 1,1 -1.08,-.66A.42,.42 0 1,1 -.24,-.66ZM1.08,-.66A.42,.42 0 1,1 .24,-.66A.42,.42 0 1,1 1.08,-.66ZM-.24,.66A.42,.42 0 1,1 -1.08,.66A.42,.42 0 1,1 -.24,.66ZM1.08,.66A.42,.42 0 1,1 .24,.66A.42,.42 0 1,1 1.08,.66ZM-.766,-.554L.554,.766L.766,.554L-.554,-.766ZM.766,-.554L-.554,.766L-.766,.554L.554,-.766ZM-.32,-.32H.32V.32H-.32Z"};
 const GLY={hospital:{d:"M-.19,-.64H.19V-.19H.64V.19H.19V.64H-.19V.19H-.64V-.19H-.19Z"},energy:{d:"M.14,-.74L-.44,.1H-.04L-.16,.74L.44,-.1H.04Z"},water:{d:"M-.56,.14Q-.28,-.08 0,.14T.56,.14M-.56,.5Q-.28,.28 0,.5T.56,.5",s:.2},aviation:{d:"M0,-.8C.08,-.8 .11,-.69 .11,-.58V-.22L.76,.14V.3L.11,.1V.46L.31,.61V.74L0,.64L-.31,.74V.61L-.11,.46V.1L-.76,.3V.14L-.11,-.22V-.58C-.11,-.69 -.08,-.8 0,-.8Z"}};
-GLY.shutdown={d:"M-.58,-.15H.58V.15H-.58Z"};GLY.gnss={d:"M0,-.68V.68M-.68,0H.68M.34,0A.34,.34 0 1,1 -.34,0A.34,.34 0 1,1 .34,0",s:.17};GLY.cables={d:"M-.95,.05Q-.71,-.3 -.47,.05T0,.05T.47,.05T.95,.05",s:.2};
+GLY.shutdown={d:"M-.58,-.15H.58V.15H-.58Z"};GLY.gnss={d:"M0,-.68V.68M-.68,0H.68M.34,0A.34,.34 0 1,1 -.34,0A.34,.34 0 1,1 .34,0",s:.17};GLY.cables={d:"M-.95,.05Q-.71,-.3 -.47,.05T0,.05T.47,.05T.95,.05",s:.2};GLY.drones={d:"M-.52,-.66A.14,.14 0 1,1 -.8,-.66A.14,.14 0 1,1 -.52,-.66ZM.8,-.66A.14,.14 0 1,1 .52,-.66A.14,.14 0 1,1 .8,-.66ZM-.52,.66A.14,.14 0 1,1 -.8,.66A.14,.14 0 1,1 -.52,.66ZM.8,.66A.14,.14 0 1,1 .52,.66A.14,.14 0 1,1 .8,.66Z"};
 const glyAttr=k=>{const g=GLY[k];return g?(g.s?`d="${g.d}" fill="none" stroke="var(--bg)" stroke-width="${g.s}" stroke-linecap="round"`:`d="${g.d}" fill="var(--bg)"`):""};
 const icon=(k,c,s=14)=>`<svg class="ico" width="${s}" height="${s}" viewBox="-1.5 -1.5 3 3" aria-hidden="true"><path d="${SHP[k]}" fill="${c}"/>${GLY[k]?`<path ${glyAttr(k)}/>`:""}</svg>`;
-const TOPICS={ai:"AI involvement",payments:"Payments & cards",emergency:"911 & alerts",rail:"Rail & transit",massexploit:"Mass exploitation",ddos:"DDoS & hacktivists",ransomware:"Ransomware",shutdown:"Internet shutdowns",gnss:"GPS jamming & spoofing",cables:"Cables & satellites"};
+const TOPICS={ai:"AI involvement",payments:"Payments & cards",emergency:"911 & alerts",rail:"Rail & transit",massexploit:"Mass exploitation",ddos:"DDoS & hacktivists",ransomware:"Ransomware",shutdown:"Internet shutdowns",gnss:"GPS jamming & spoofing",cables:"Cables & satellites",drones:"Drones",flights:"Flights halted by drones"};
 const VEC={phishing:"Phishing",credentials:"Stolen or default password",vulnerability:"Software flaw","supply-chain":"Through a supplier or vendor",misconfiguration:"Exposed or misconfigured system",insider:"Insider",physical:"Physical damage or loss",ddos:"Traffic flood (DDoS)",technical:"Technical failure",weather:"Weather",unknown:"Not disclosed"};
 const ACONF={official:"named by a government or the victim",assessed:"assessed by researchers",claimed:"claimed by the group, unverified",suspected:"suspected, not confirmed",unknown:"no one named yet"};
 const UNIT={people:"people",records:"records",accounts:"accounts",customers:"customers",devices:"devices",organizations:"organizations",sites:"sites"};
@@ -507,7 +506,7 @@ const EXP=new Set();
 let DATA=[],META={},world=null,proj,path,zoomer,gMap,gMk,K=1;
 const $=id=>document.getElementById(id);
 $("range").value=String(S.range);
-const save=()=>{try{localStorage.setItem("ct-filters",JSON.stringify({types:[...S.types],stat:S.stat,range:S.range,ciRange:S.ciRange,g:S.g,sort:S.sort,cvr:S.cvr,layer:S.layer,ctry:S.ctry}))}catch(e){}};
+const save=()=>{try{localStorage.setItem("ct-filters",JSON.stringify({tv:2,types:[...S.types],stat:S.stat,range:S.range,ciRange:S.ciRange,g:S.g,sort:S.sort,cvr:S.cvr,layer:S.layer,ctry:S.ctry}))}catch(e){}};
 const today=()=>new Date();
 const rDays=r=>r==="t"?0:Number(r);
 const rOff=r=>Math.max(0,rDays(r)-1);
@@ -531,7 +530,7 @@ function drawControls(){
   {const cnt=new Map();DATA.filter(inRange).forEach(i=>ctryOf(i).forEach(c=>cnt.set(c,(cnt.get(c)||0)+1)));if(S.ctry!=="all"&&!cnt.has(S.ctry))cnt.set(S.ctry,0);
    $("ctry").innerHTML=o("all","Country: any",S.ctry)+[...cnt].sort((a,b)=>cname(a[0]).localeCompare(cname(b[0]))).map(([c,n])=>o(c,`${cname(c)} (${n})`,S.ctry)).join("")}
   {const R=DATA.filter(inRange);$("layers").innerHTML=`<span class="lab">Layer</span><button class="lyr" data-layer="all" aria-pressed="${S.layer==="all"}">All incidents <b>${R.length}</b></button>`+Object.entries(LAYERS).map(([k,v])=>{const L=R.filter(v.t),a=L.filter(active).length;return `<button class="lyr" data-layer="${k}" aria-pressed="${S.layer===k}">${k==="ai"?`<svg class="ico" width="14" height="14" viewBox="-1.5 -1.5 3 3" aria-hidden="true"><circle r="1.25" fill="none" stroke="var(--accent2)" stroke-width=".25" stroke-dasharray=".45 .35"/><circle r=".55" fill="${S.layer===k?"var(--accent2)":"var(--steel)"}"/></svg>`:icon(k,S.layer===k?"var(--accent2)":"var(--steel)")}${v.l} <b>${L.length}</b>${a?`<small>${a} disrupting</small>`:""}</button>`}).join("")}
-  $("legend").innerHTML=Object.values(TYPES).map(v=>`<span><i style="background:${v.c}"></i>${v.l}</span>`).join("")+`<span class="shp">${[["dot","Other"],["energy","Energy"],["water","Water"],["hospital","Hospital"],["aviation","Aviation"],["shutdown","Internet shutdown"],["gnss","GPS jamming"],["cables","Cables & satellites"]].map(([k,l])=>`<span class="lg">${icon(k,"var(--steel)",12)}${l}</span>`).join("")}<span class="lg"><svg class="ico" width="12" height="12" viewBox="-1.5 -1.5 3 3" aria-hidden="true"><circle r="1.25" fill="none" stroke="var(--accent2)" stroke-width=".25" stroke-dasharray=".45 .35"/><circle r=".55" fill="var(--steel)"/></svg>AI involved</span></span><span class="hint">Colour = type · shape = sector · size = scale · ring = still disrupting · small dots = other sites · drag or two-finger pinch to pan</span>`;
+  $("legend").innerHTML=Object.values(TYPES).map(v=>`<span><i style="background:${v.c}"></i>${v.l}</span>`).join("")+`<span class="shp">${[["dot","Other"],["energy","Energy"],["water","Water"],["hospital","Hospital"],["aviation","Aviation"],["shutdown","Internet shutdown"],["gnss","GPS jamming"],["cables","Cables & satellites"],["drones","Drone"]].map(([k,l])=>`<span class="lg">${icon(k,"var(--steel)",12)}${l}</span>`).join("")}<span class="lg"><svg class="ico" width="12" height="12" viewBox="-1.5 -1.5 3 3" aria-hidden="true"><circle r="1.25" fill="none" stroke="var(--accent2)" stroke-width=".25" stroke-dasharray=".45 .35"/><circle r=".55" fill="var(--steel)"/></svg>AI involved</span></span><span class="hint">Colour = type · shape = sector · size = scale · ring = still disrupting · small dots = other sites · drag or two-finger pinch to pan</span>`;
 }
 function drawKpis(){
   const R=DATA.filter(inRange),tot=Math.max(1,R.length);
@@ -574,7 +573,7 @@ async function dlPdf(){
     const stamp=now.toLocaleString(undefined,{year:"numeric",month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"});
     const upd=META.updated?new Date(META.updated).toLocaleString(undefined,{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}):"";
     const f=expFilters(),extra=Object.entries(f).filter(([k])=>k!=="time_range"&&k!=="sort").map(([k,v])=>`${k.replace(/_/g," ")}: ${Array.isArray(v)?v.join(", "):v===true?"yes":v}`);
-    const TC={attack:[242,71,79],breach:[222,170,40],outage:[95,159,255],aviation:[34,180,160]};
+    const TC={attack:[242,71,79],breach:[222,170,40],outage:[95,159,255],aviation:[34,180,160],drone:[140,170,40]};
     doc.setFillColor(242,106,10);doc.rect(0,0,W,4,"F");
     doc.setFont("courier","bold");doc.setFontSize(8.5);doc.setTextColor(242,106,10);doc.text("FORTRYX THREAT ATLAS",M,28);
     doc.setFont("helvetica","bold");doc.setFontSize(18);doc.setTextColor(17,24,39);doc.text("Incident report",M,50);

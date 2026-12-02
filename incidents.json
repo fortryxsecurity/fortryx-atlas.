@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:19:54-05:00",
+ "updated": "2026-12-01T23:36:27-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -16797,6 +16797,818 @@
    "cost_usd": null,
    "cost_note": null,
    "legal": null
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "ukraine-grid-drone-campaign-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones"
+   ],
+   "title": "Russian drone and missile campaign against Ukraine's power grid",
+   "org": "Ukraine's power grid (Ukrenergo, DTEK and regional operators)",
+   "place": "Kyiv, Ukraine",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "countries": [
+    "UA"
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     48.4647,
+     35.0462,
+     "Dnipropetrovsk region substations"
+    ],
+    [
+     50.2547,
+     28.6587,
+     "Zhytomyr"
+    ],
+    [
+     46.4825,
+     30.7233,
+     "Odesa"
+    ]
+   ],
+   "start": "2026-10-01",
+   "last": "2026-11-30",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "ci": "Energy",
+   "sector": "Electricity grid",
+   "gov": false,
+   "actor": "Russian armed forces",
+   "actor_conf": "official",
+   "summary": "Russia keeps hitting Ukraine's power plants and high-voltage substations with waves of attack drones, often alongside missiles, as winter sets in. Grid operator Ukrenergo has had to order emergency and scheduled blackouts across much of the country.",
+   "impact": "Outages hit many regions at once, Kyiv included. Ukrenergo estimates about 40% of its substations have been damaged, and Deputy Energy Minister Artem Nekrasov said Russia hit the energy, oil and gas sectors 79 times in the last week of November alone. Repeated strikes and air-raid alerts keep slowing repairs.",
+   "timeline": [
+    {
+     "d": "2026-10-01",
+     "t": "Ukrenergo reports power cuts in several regions after Russian strikes on energy sites, a night after emergency outages in Kyiv."
+    },
+    {
+     "d": "2026-11-03",
+     "t": "One of the biggest attacks on the grid so far: President Zelenskyy says Russia fired 289 drones plus missiles. Three DTEK thermal plants stop generating, Zhytomyr is left largely without power and Kyiv goes on emergency outages."
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Outages in 12 regions, worst in Kyiv and Dnipropetrovsk. A Russian FPV drone hits a Ukrenergo vehicle in Sumy region and injures three energy workers."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Russia launches 155 drones from the evening of Nov 26, 83 of them jet-powered Shaheds, with hits at 27 locations. Ukrenergo schedules hourly blackouts through the day and puts damage at about 40% of its substations."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Overnight strikes hit high-voltage substations in six regions (Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy) and leave consumers in nine regions without power. The Air Force says it downed 104 of 139 drones."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Reuters via US News",
+     "u": "https://www.usnews.com/news/world/articles/2026-11-30/russia-hits-energy-sites-in-six-ukrainian-regions-officials-say"
+    },
+    {
+     "n": "UNN",
+     "u": "https://unn.ua/en/news/russia-attacked-energy-infrastructure-in-six-regions-where-the-power-went-out"
+    },
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/russian-fpv-drone-injures-3-energy-workers-in-sumy-oblast-as-12-oblasts-report-power-outages/"
+    },
+    {
+     "n": "bne IntelliNews via Yahoo News",
+     "u": "https://www.yahoo.com/news/world/articles/missile-war-monitor-drone-raid-085134886.html"
+    },
+    {
+     "n": "HNGN",
+     "u": "https://www.hngn.com/articles/273693/20261104/russia-hits-ukraine-grid-kyiv-says-drones-targeted-nuclear-link.htm"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://euronews.com/2026/10/01/several-regions-of-ukraine-hit-by-power-cuts-after-russian-strikes-grid-operator-says"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "russia-refinery-drone-campaign-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones",
+    "flights"
+   ],
+   "title": "Ukrainian long-range drone campaign against Russian refineries and airports",
+   "org": "Russian oil refineries and airports",
+   "place": "Moscow, Russia",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "countries": [
+    "RU"
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     59.8003,
+     30.2625,
+     "Pulkovo airport, St Petersburg"
+    ],
+    [
+     53.0994,
+     49.9469,
+     "Novokuybyshevsk refinery, Samara region"
+    ],
+    [
+     45.2585,
+     38.1243,
+     "Slavyansk ECO refinery, Krasnodar Krai"
+    ]
+   ],
+   "start": "2026-10-16",
+   "last": "2026-11-27",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "ci": "Energy",
+   "sector": "Oil refining and aviation",
+   "gov": false,
+   "actor": "Ukrainian armed forces",
+   "actor_conf": "official",
+   "summary": "Ukraine stepped up long-range drone strikes on Russian oil refineries from late October. The raids also keep forcing Russia's aviation authority to shut airports, including all four in Moscow and Pulkovo in St Petersburg.",
+   "impact": "The Atlantic Council estimated on Nov 10 that the renewed strikes had cut Russian refining capacity by about 30%. Airport closures have cancelled, delayed or diverted hundreds of flights. Russia's Defence Ministry reports shooting down hundreds of drones some nights; those counts can't be checked independently.",
+   "timeline": [
+    {
+     "d": "2026-10-16",
+     "t": "Drones force all four main Moscow airports to close for up to seven hours and more than 160 flights are cancelled. Moscow's mayor says 94 drones were shot down."
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Drones hit Rosneft's Novokuybyshevsk refinery in Samara region, the first reported refinery strike in nearly two weeks; Bashneft's Novoil refinery in Ufa follows a day later."
+    },
+    {
+     "d": "2026-11-09",
+     "t": "A raid on Leningrad region sets the Kirishi refinery on fire (see its own entry)."
+    },
+    {
+     "d": "2026-11-10",
+     "t": "The Atlantic Council estimates the new wave of strikes has cut Russian refining capacity by about 30%."
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Another raid on Leningrad region: the governor says 150 drones were shot down. Pulkovo airport closes, two inbound flights land in Helsinki instead and 30 departures are delayed by morning."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "Pulkovo is restricted from 04:17 to 07:32 Moscow time as the governor reports 45 drones downed. The Slavyansk ECO refinery in Krasnodar Krai says its crude unit was badly damaged in a strike on Nov 26."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Euronews (Moscow airports)",
+     "u": "https://www.euronews.com/2026/10/16/ukrainian-drones-force-closure-of-all-four-moscow-airports-overnight-cancelling-dozens-of-"
+    },
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/88629"
+    },
+    {
+     "n": "Atlantic Council",
+     "u": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-drone-blitz-cuts-russian-oil-refining-capacity-by-30-percent/"
+    },
+    {
+     "n": "Meduza",
+     "u": "https://meduza.io/en/news/2026/11/11/ukrainian-drones-strike-port-in-russia-s-leningrad-region-sparking-fire"
+    },
+    {
+     "n": "bne IntelliNews via Yahoo News",
+     "u": "https://www.yahoo.com/news/world/articles/missile-war-monitor-drone-raid-085134886.html"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "kirishi-refinery-drone-strike-nov2026",
+   "type": "drone",
+   "drone": "strike",
+   "topics": [
+    "drones"
+   ],
+   "title": "Drone strike sets Russia's Kirishi refinery on fire",
+   "org": "KINEF refinery (Kirishi)",
+   "place": "Kirishi, Leningrad region, Russia",
+   "lat": 59.447,
+   "lon": 32.008,
+   "countries": [
+    "RU"
+   ],
+   "region": "Europe",
+   "start": "2026-11-09",
+   "last": "2026-11-09",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Energy",
+   "sector": "Oil refining",
+   "gov": false,
+   "actor": "Ukrainian armed forces",
+   "actor_conf": "official",
+   "summary": "About 113 Ukrainian drones were reported over Leningrad region overnight into Nov 9, and explosions and fires hit the Kirishi refinery, one of Russia's largest. The plant handles about 7% of Russia's refining capacity.",
+   "impact": "Three main processing units were damaged. Kirishi supplies petrol, diesel and jet fuel across north-western Russia, including St Petersburg's Pulkovo airport. No repair timeline has been reported.",
+   "timeline": [
+    {
+     "d": "2026-11-09",
+     "t": "Drones attack Leningrad region overnight; fires break out at the Kirishi refinery and three main processing units are damaged. Restoration not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/11/09/ukraine-hits-russias-second-largest-refinery-as-fuel-rationing-spreads"
+    },
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/89506"
+    },
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/ukrainian-forces-reportedly-strike-russias-second-largest-oil-refinery-in-overnight-drone-attack/"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "sudan-power-drone-campaign-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones"
+   ],
+   "title": "Drone campaign against Sudan's power stations",
+   "org": "Sudan's power stations (Sudan Electricity Holding Company)",
+   "place": "Khartoum, Sudan",
+   "lat": 15.5007,
+   "lon": 32.5599,
+   "countries": [
+    "SD"
+   ],
+   "region": "Africa",
+   "extra": [
+    [
+     15.75,
+     32.42,
+     "Al-Markhiyat transformer station, north of Omdurman"
+    ],
+    [
+     19.53,
+     33.32,
+     "Abu Hamad substation"
+    ],
+    [
+     18.05,
+     30.95,
+     "Al Dabbah substation"
+    ],
+    [
+     18.47,
+     31.82,
+     "Merowe distribution station"
+    ],
+    [
+     13.2,
+     32.65,
+     "Um Dabakir thermal plant, White Nile"
+    ]
+   ],
+   "start": "2026-10-20",
+   "last": "2026-11-15",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "ci": "Energy",
+   "sector": "Electricity grid",
+   "gov": true,
+   "actor": "Rapid Support Forces (RSF), per Sudan's government and the Emergency Lawyers rights group",
+   "actor_conf": "official",
+   "summary": "Since late October, drones have hit power and transformer stations again and again across army-held Sudan, from Khartoum to Kassala and the Northern State, causing widespread blackouts. Sudan's government and a rights group blame the paramilitary RSF, which has denied carrying out drone attacks in the past.",
+   "impact": "Al Jazeera counted at least 18 attacks on electricity infrastructure in at least nine states between Oct 20 and Nov 2, cutting generation and worsening fuel shortages. The Oct 27 strike on Al-Markhiyat cut power across large parts of Khartoum and Al-Jazira states.",
+   "timeline": [
+    {
+     "d": "2026-10-26",
+     "t": "A coordinated drone attack on several power stations causes mass outages across eastern Sudan, a government official says."
+    },
+    {
+     "d": "2026-10-27",
+     "t": "A drone hits the Al-Markhiyat transformer station north-west of Omdurman, cutting power across large parts of Khartoum and Al-Jazira states."
+    },
+    {
+     "d": "2026-10-28",
+     "approx": true,
+     "t": "Drones hit the Um Dabakir thermal plant in White Nile state, the country's largest at 500 MW, according to an employee of the state power company."
+    },
+    {
+     "d": "2026-11-01",
+     "t": "Strikes knock the Al Dabbah and Abu Hamad substations in the north out of service."
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Three distribution stations are hit in Kassala and Northern states, including Aroma (see its own entry) and one in Merowe near the dam."
+    },
+    {
+     "d": "2026-11-15",
+     "t": "Al Jazeera reports a month of intensified attacks on power stations around Khartoum state, leaving the capital in an energy crisis. Restoration not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/features/2026/11/15/drone-strikes-on-power-stations-plunges-sudans-cities-into-darkness"
+    },
+    {
+     "n": "Al Jazeera (Nov 2)",
+     "u": "https://www.aljazeera.com/news/2026/11/2/drone-attacks-extend-campaign-targeting-sudans-power-system"
+    },
+    {
+     "n": "AP via News4Jax",
+     "u": "https://www.news4jax.com/news/world/2026/11/01/sudans-power-grid-nears-collapse-as-drone-strikes-blamed-on-rsf-target-electric-stations/"
+    },
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/article/320537"
+    },
+    {
+     "n": "AFP via Saudi Gazette",
+     "u": "https://saudigazette.com.sa/article/665740/world/rsf-drone-strikes-on-sudan-power-stations-cause-mass-outages"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "sudan-aroma-station-drone-strike-nov2026",
+   "type": "drone",
+   "drone": "strike",
+   "topics": [
+    "drones"
+   ],
+   "title": "Drone strike wrecks Aroma power station in eastern Sudan",
+   "org": "Aroma transformer station (Kassala State)",
+   "place": "Aroma, Kassala State, Sudan",
+   "lat": 15.82,
+   "lon": 36.14,
+   "countries": [
+    "SD"
+   ],
+   "region": "Africa",
+   "start": "2026-11-02",
+   "last": "2026-11-02",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Energy",
+   "sector": "Electricity grid",
+   "gov": true,
+   "actor": "Rapid Support Forces (RSF), per Sudanese reporting",
+   "actor_conf": "official",
+   "summary": "An early-morning drone strike on Nov 2 left the Aroma station in ruins. It's the main transformer for eastern Sudan's grid, taking high-voltage power and passing it on to Aroma and the surrounding area.",
+   "impact": "Widespread outages in Kassala State; the region relies on the station to power critical services. No repair date has been reported.",
+   "timeline": [
+    {
+     "d": "2026-11-02",
+     "t": "Drone strike destroys the Aroma transformer station, one of three distribution stations hit in Kassala and Northern states that day. Restoration not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/?p=320792"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/11/2/drone-attacks-extend-campaign-targeting-sudans-power-system"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "iran-drones-bahrain-nov2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones"
+   ],
+   "title": "Iran war: Iranian drone attacks on Bahrain resume",
+   "org": "Bahrain Defence Force and US forces in Bahrain",
+   "place": "Riffa, Bahrain",
+   "lat": 26.13,
+   "lon": 50.555,
+   "countries": [
+    "BH"
+   ],
+   "region": "Middle East",
+   "start": "2026-11-13",
+   "last": "2026-11-17",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Defense",
+   "sector": "Military",
+   "gov": true,
+   "actor": "Iran's Islamic Revolutionary Guard Corps (IRGC)",
+   "actor_conf": "official",
+   "summary": "Iran's Revolutionary Guards launched three drone attacks on Bahrain in five days, aimed at a US air-defence radar at the Al-Riffa helicopter base. Bahrain and US forces say every drone was intercepted.",
+   "impact": "No casualties or damage reported. US Central Command rejected Iran's claim that a US radar was destroyed. Part of the wider war that began with US and Israeli strikes on Iran on Feb 28, 2026.",
+   "timeline": [
+    {
+     "d": "2026-11-13",
+     "t": "US Central Command says the IRGC launched two one-way attack drones toward Bahrain and US forces shot both down, with no injuries or damage."
+    },
+    {
+     "d": "2026-11-15",
+     "t": "The IRGC says it sent six drones at a US radar at the Al-Riffa helicopter base; the Bahrain Defence Force says its air defences intercepted the attack."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Bahrain intercepts a third Iranian drone attack in five days. Iran says it's answering US drones flying into its airspace."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Khaleej Times",
+     "u": "https://www.khaleejtimes.com/gulf/bahrain-issues-threat-alerts-irgc-claim-attack-us-base"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/11/17/bahrain-thwarts-drone-attack-iran-claims-targeting-us-military-radar"
+    },
+    {
+     "n": "Anadolu Agency",
+     "u": "https://aa.com.tr/en/middle-east/bahrain-says-air-defenses-intercept-aerial-iranian-attacks/4127308"
+    },
+    {
+     "n": "AP via The Senior",
+     "u": "https://www.thesenior.com.au/story/9391506/us-says-it-downed-two-iranian-drones-heading-to-bahrain/"
+    },
+    {
+     "n": "Khaleej Times (third attack)",
+     "u": "https://www.khaleejtimes.com/world/mena/iran-drone-attacks-bahrain-middle-east-war-ramps-up"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": 2.5,
+   "duration_q": "approx",
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": "2026-11-28",
+   "vector": null,
+   "vector_detail": null,
+   "id": "cologne-bonn-drone-sighting-nov2026",
+   "type": "drone",
+   "drone": "sighting",
+   "topics": [
+    "drones",
+    "flights"
+   ],
+   "title": "Drone sighting shuts Cologne Bonn Airport for 2.5 hours",
+   "org": "Cologne Bonn Airport",
+   "place": "Cologne, Germany",
+   "lat": 50.8659,
+   "lon": 7.1427,
+   "countries": [
+    "DE"
+   ],
+   "region": "Europe",
+   "start": "2026-11-27",
+   "last": "2026-11-28",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 1,
+   "ci": "Transportation",
+   "sector": "Airport",
+   "gov": false,
+   "actor": null,
+   "actor_conf": "unknown",
+   "summary": "An unidentified drone was seen over Cologne Bonn Airport shortly before 10 p.m. on Nov 27, and all take-offs and landings stopped while German air traffic control (DFS) checked it out. DFS gave the all-clear at about 00:30.",
+   "impact": "32 arriving flights, 15 passenger and 17 cargo, were sent to other airports and others were delayed. Nobody has said who flew the drone or why.",
+   "timeline": [
+    {
+     "d": "2026-11-27",
+     "t": "Drone spotted over the airfield shortly before 22:00; DFS halts all take-offs and landings."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "All-clear at about 00:30 and flights resume. 32 arrivals were diverted; the drone's origin is still unknown."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Ukrinform (citing DW)",
+     "u": "https://www.ukrinform.net/rubric-emergencies/4189546-airport-in-western-germany-suspends-operations-for-several-hours-after-drone-spotted.html"
+    },
+    {
+     "n": "Travelling for Business",
+     "u": "https://travellingforbusiness.co.uk/news/cologne-bonn-airport-drone-flights-halted/"
+    },
+    {
+     "n": "APA (citing dpa)",
+     "u": "https://en.apa.az/europe/drone-sighting-temporarily-halts-flights-at-germanys-cologne-bonn-airport-539038"
+    },
+    {
+     "n": "DroneXL",
+     "u": "https://dronexl.co/2026/11/28/cologne-bonn-airport-drone-sighting-flights-halted-two-and-a-half-hours/"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": "2026-11-11",
+   "vector": null,
+   "vector_detail": null,
+   "id": "lithuania-drone-incursion-nov2026",
+   "type": "drone",
+   "drone": "sighting",
+   "topics": [
+    "drones",
+    "flights"
+   ],
+   "title": "Drone from Belarus crosses Lithuania as NATO jets miss; landings restricted",
+   "org": "Lithuanian Armed Forces and National Crisis Management Centre",
+   "place": "Vilnius, Lithuania",
+   "lat": 54.6872,
+   "lon": 25.2797,
+   "countries": [
+    "LT",
+    "LV",
+    "EE",
+    "PL"
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     56.2,
+     24.75,
+     "Biržai, where NATO jets tried to shoot the drone down"
+    ]
+   ],
+   "start": "2026-11-10",
+   "last": "2026-11-11",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Defense",
+   "sector": "Military and aviation",
+   "gov": true,
+   "actor": null,
+   "actor_conf": "unknown",
+   "summary": "Drones coming from Belarus set off two air alerts across Lithuania overnight Nov 10-11, the second at red level. One crossed into Lithuania around 1:20 a.m., briefly clipped Polish airspace, then flew north; NATO jets tried twice to shoot it down near Biržai and missed, and it went on through Latvia and Estonia into Russia.",
+   "impact": "Landings were restricted, affecting three flights and about 470 passengers. Nothing was damaged. Officials couldn't say whether the drone was Russian or Ukrainian, and the head of the crisis centre called it the most unsettled night in the country's history.",
+   "timeline": [
+    {
+     "d": "2026-11-10",
+     "t": "First alert: three drones tracked in Belarusian airspace heading north; one enters Latvia and leaves again. NATO air-policing jets scramble."
+    },
+    {
+     "d": "2026-11-11",
+     "t": "Second, red-level alert: a drone enters Lithuania near Druskininkai, briefly crosses into Poland, and evades two NATO intercept attempts before crossing Latvia and Estonia into Russia. Landing restrictions lifted by morning."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Euronews",
+     "u": "https://www.euronews.com/2026/11/11/a-restless-and-difficult-night-in-the-baltics-as-nato-fighter-jets-fail-to-shoot-down-dron"
+    },
+    {
+     "n": "AFP via Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/11/baltic-nations-finland-issue-overnight-drone-warnings-russia-ukraine-exchange"
+    },
+    {
+     "n": "Türkiye Today",
+     "u": "https://www.turkiyetoday.com/region/lithuania-shuts-airports-scrambles-nato-jets-over-suspected-drone-incursions-3232179"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": "2026-11-13",
+   "vector": null,
+   "vector_detail": null,
+   "id": "raf-lakenheath-drones-nov2026",
+   "type": "drone",
+   "drone": "sighting",
+   "topics": [
+    "drones"
+   ],
+   "title": "Suspected drones over RAF Lakenheath send US airmen to shelter",
+   "org": "US Air Force (48th Fighter Wing), RAF Lakenheath",
+   "place": "Lakenheath, Suffolk, UK",
+   "lat": 52.409,
+   "lon": 0.556,
+   "countries": [
+    "GB"
+   ],
+   "region": "Europe",
+   "start": "2026-11-13",
+   "last": "2026-11-14",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 1,
+   "ci": "Defense",
+   "sector": "Military",
+   "gov": true,
+   "actor": null,
+   "actor_conf": "unknown",
+   "summary": "US Air Force security personnel responded to suspected unauthorised drone activity over RAF Lakenheath on the evening of Nov 13. Sirens sounded and personnel were told to take cover. Britain's Ministry of Defence later said the situation was resolved.",
+   "impact": "US European Command said no personnel, aircraft or infrastructure were affected. The base had raised its security level days earlier over a reported threat from Iran, but no link to Iran has been confirmed, and nobody has said who flew the drones or how many there were.",
+   "timeline": [
+    {
+     "d": "2026-11-13",
+     "t": "Suspected drones over the base in the evening; sirens at Lakenheath and nearby RAF Feltwell and personnel take cover. USAF and the MoD say the situation is resolved with nothing affected."
+    },
+    {
+     "d": "2026-11-14",
+     "t": "The US Air Force and the MoD say they're working together to establish the facts; no operator identified."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Khaleej Times",
+     "u": "https://www.khaleejtimes.com/world/europe/us-air-force-responds-suspected-drone-activity-raf-lakenheath-base-britain"
+    },
+    {
+     "n": "Stars and Stripes",
+     "u": "https://www.stripes.com/branches/air_force/2026-11-13/raf-lakenheath-drone-activity-23456552.html"
+    },
+    {
+     "n": "The War Zone",
+     "u": "https://www.twz.com/air/suspected-drones-over-raf-lakenheath-just-triggered-security-response-u-s-air-force"
+    },
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/us-air-force-responds-to-suspected-drone-activity-at-military-base-in-uk/"
+    }
+   ]
   }
  ],
  "field_notes": {
@@ -16804,10 +17616,11 @@
   "actor_conf": "official = named by a government or the victim; assessed = named by researchers with stated evidence; claimed = self-claimed; suspected = early or unconfirmed; unknown = no one named.",
   "vector": "phishing | credentials | vulnerability | supply-chain | misconfiguration | insider | physical | ddos | technical | weather | unknown",
   "money": "ransom_demanded, ransom_paid and cost_usd are US dollars; other currencies go in the *_note fields.",
-  "topics": "payments | emergency | rail | massexploit | ddos | ransomware | shutdown (government internet shutdowns) | gnss (GPS/GNSS jamming or spoofing) | cables (undersea cable cuts and satellite outages)",
+  "topics": "payments | emergency | rail | massexploit | ddos | ransomware | shutdown (government internet shutdowns) | gnss (GPS/GNSS jamming or spoofing) | cables (undersea cable cuts and satellite outages) | drones (drone strikes and sightings) | flights (flights halted or restricted)",
   "hospital": "true when one or more hospitals or hospital systems had care systems disrupted or patient data compromised (not suppliers or insurers unless hospitals were directly disrupted).",
   "ai": "null, or how AI figures in the incident: attacker (AI tools used by attackers), target (AI company, model or platform breached or manipulated), outage (an AI service itself went down), deepfake (AI impersonation used for fraud against a named organization). ai_detail: one line on what the AI did. ai_conf: official | assessed | claimed — who says AI was involved.",
   "countries": "ISO 3166-1 alpha-2 codes of affected countries, main location first; [] for global or unknown.",
-  "cause_government": "cause 'government' = deliberate government order (e.g. internet shutdowns)."
+  "cause_government": "cause 'government' = deliberate government order (e.g. internet shutdowns).",
+  "drone": "Only on type \"drone\" incidents: conflict (one running entry per war, with strike sites in extra), strike (a single drone strike that knocks out power, water, transport, telecoms or hospitals) or sighting (a sighting that closes or delays an airport, or is reported by officials over a military base, power plant, port or other critical site). Topic \"drones\" goes on every drone incident; topic \"flights\" on any drone incident that closed or restricted an airport."
  }
 }
