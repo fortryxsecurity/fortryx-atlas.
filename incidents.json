@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T14:21:06-05:00",
- "cadence_hours": 8,
+ "updated": "2026-12-02T17:54:00-05:00",
+ "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
   {
@@ -7159,6 +7159,10 @@
     {
      "d": "2026-11-19",
      "t": "Johannesburg Water announces Level 2 restrictions from Saturday, aiming to cut 200 million litres a day from 1.7 billion."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Johannesburg Water says several supply systems are struggling with low reservoir storage, leaving parts of the south, Soweto, Randburg, Roodepoort, Midrand, Sandton and central Johannesburg with low pressure, intermittent supply or none. It cites bulk supply limits, throttling and repair delays, gives no restoration time, and Level 2 restriction tariffs took effect on Dec 1."
     }
    ],
    "sources": [
@@ -7177,9 +7181,13 @@
     {
      "n": "Eyewitness News",
      "u": "https://www.ewn.co.za/2026/11/19/joburg-water-enforces-level-2-water-restrictions-from-saturday-to-stabilise-supply"
+    },
+    {
+     "n": "TimesLIVE",
+     "u": "https://www.timeslive.co.za/news/south-africa/2026-12-02-joburg-water-problems-persist-despite-restrictions/"
     }
    ],
-   "last": "2026-11-19",
+   "last": "2026-12-02",
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
@@ -18635,6 +18643,527 @@
     }
    ],
    "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "houthi-saudi-drone-campaign-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones"
+   ],
+   "title": "Houthi drone and missile campaign against Saudi energy sites and ports",
+   "org": "Saudi energy facilities, Red Sea ports and cities",
+   "place": "Jazan, Saudi Arabia",
+   "lat": 16.889,
+   "lon": 42.551,
+   "countries": [
+    "SA"
+   ],
+   "region": "Middle East",
+   "extra": [
+    [
+     21.47,
+     39.17,
+     "Jeddah Islamic Port"
+    ],
+    [
+     18.3,
+     42.73,
+     "Gas plant, Khamis Mushait"
+    ],
+    [
+     24.957,
+     46.699,
+     "King Khalid International Airport, Riyadh (Oct closure, separate entry)"
+    ]
+   ],
+   "start": "2026-08-09",
+   "last": "2026-12-02",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Energy",
+   "sector": "Oil, gas and ports",
+   "gov": false,
+   "actor": "Houthis (Ansar Allah), Yemen",
+   "actor_conf": "official",
+   "summary": "Yemen's Houthis are firing drones and cruise and ballistic missiles at Saudi Arabia almost daily, aiming at oil and gas sites, Red Sea ports and the Riyadh area. Most are shot down, according to the Saudi-led coalition, but some have reached a refinery, a port and a gas plant. The group has told shipping to leave Saudi waters and port staff to evacuate four ports.",
+   "impact": "Damage confirmed so far is limited: a fire at Aramco's Jizan refinery in August, minor damage at Jazan port on Nov 25 and a small fire at a gas plant in Khamis Mushait on Nov 30 that did not cut its output. A Houthi claim of a hit on Jeddah port on Nov 29 has not been confirmed. The US Embassy says Houthi attacks have hit civilian airports and other critical infrastructure, and US government staff now need special approval to use any Saudi airport.",
+   "timeline": [
+    {
+     "d": "2026-08-09",
+     "t": "Aramco fire crews put out a blaze at the Jizan refinery; the energy ministry gives no cause, and the Houthis say they hit it with a drone."
+    },
+    {
+     "d": "2026-10-10",
+     "t": "A Houthi-claimed attack halts Riyadh's King Khalid International Airport for about two weeks (see its own entry)."
+    },
+    {
+     "d": "2026-11-22",
+     "t": "The coalition says Saudi air defences destroyed a Houthi drone heading for Riyadh."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "A projectile lands in Jazan port, causing minor damage and no injuries, and a drone is shot down near Jeddah Islamic Port, coalition spokesman Turki al-Maliki says."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "The Houthis claim strikes on Jeddah port and Saudi oil infrastructure; the coalition says it destroyed three cruise missiles and a drone over the Western Region. Security firm Ambrey sees new heat signatures inside the Jeddah-3 power plant boundary on NASA satellite data, but the port strike is unconfirmed. The Houthis repeat calls for ships to leave Saudi waters and for staff to evacuate Jeddah, Yanbu, King Fahd Industrial Port and Jazan."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "A drone attack on a civilian gas plant in Khamis Mushait starts a limited fire with no injuries and no loss of capacity, the coalition says. Two cruise missiles aimed at the Riyadh area and six drones over the Eastern Province are shot down."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The coalition says it destroyed five more drones over the Eastern Region."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Drones aimed at the Riyadh region and the western and southern regions are intercepted, along with a ballistic missile fired toward Jazan. The US Embassy issues a security alert: staff need special authorization to use any Saudi airport after missile and drone attacks on airports."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Al Jazeera (Jizan refinery fire)",
+     "u": "https://aljazeera.com/news/2026/8/9/saudi-arabia-says-fire-extinguished-at-aramco-facility-in-jizan"
+    },
+    {
+     "n": "Al Jazeera (drone toward Riyadh)",
+     "u": "https://aljazeera.com/news/2026/11/22/houthis-report-attack-on-sanaa-as-saudi-arabia-intercepts-drone"
+    },
+    {
+     "n": "Al Jazeera (Jazan and Jeddah ports)",
+     "u": "https://www.aljazeera.com/news/2026/11/25/houthis-target-saudi-arabias-red-sea-ports-as-strikes-escalate"
+    },
+    {
+     "n": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/articles/2026-11-25/houthis-launch-retaliatory-attacks-on-two-saudi-ports-on-red-sea"
+    },
+    {
+     "n": "Seatrade Maritime News",
+     "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+    },
+    {
+     "n": "Council on Foreign Relations conflict tracker",
+     "u": "https://www.cfr.org/global-conflict-tracker/conflict/war-yemen"
+    },
+    {
+     "n": "Middle East Eye",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones"
+    },
+    {
+     "n": "Gulf News (gas plant attack)",
+     "u": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-arabia-reports-houthi-drone-attack-on-gas-plant-as-oil-prices-edge-higher-1.500766886"
+    },
+    {
+     "n": "Arab News",
+     "u": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3014898"
+    },
+    {
+     "n": "Anadolu Agency",
+     "u": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-its-air-defenses-intercepted-houthi-drones-near-riyadh-and-western-southern-saudi-arabia/4145084"
+    },
+    {
+     "n": "US Embassy Riyadh security alert",
+     "u": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "hormuz-shipping-drones-gnss-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones",
+    "gnss"
+   ],
+   "title": "Drone attacks and mass GPS jamming disrupt shipping in the Strait of Hormuz",
+   "org": "Commercial shipping in the Strait of Hormuz",
+   "place": "Strait of Hormuz",
+   "lat": 26.566,
+   "lon": 56.25,
+   "countries": [
+    "OM",
+    "IR",
+    "AE"
+   ],
+   "region": "Middle East",
+   "extra": [
+    [
+     26.28,
+     56.25,
+     "Tanker Leader hit by drone north of Khasab, Nov 27 (approx.)"
+    ],
+    [
+     25.78,
+     56.45,
+     "Tug hit off Dibba, Nov 28 (approx.)"
+    ]
+   ],
+   "start": "2026-02-28",
+   "last": "2026-11-30",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "ci": "Transportation",
+   "sector": "Maritime shipping and energy",
+   "gov": false,
+   "actor": "Not formally attributed; maritime security reporting links the attacks and jamming to Iran",
+   "actor_conf": "assessed",
+   "summary": "Since the US-Israeli strikes on Iran began at the end of February, ships in and around the Strait of Hormuz have faced drone and missile attacks and near-constant GPS jamming and spoofing. Traffic through the strait, which carries about a fifth of the world's oil and gas, remains well below 2025 levels, and the Joint Maritime Information Center rates the threat as severe.",
+   "impact": "The National reports 29 vessels struck in October and 17 more in the first half of November. A UK parliamentary hearing was told 98% of recorded GPS jamming events worldwide now happen in the Gulf, with several hundred ships sometimes jammed in a day. Jamming also corrupts tracking data: Windward found 393 of the 642 Hormuz transits logged in August never happened. In mid-November the JMIC counted about 28 escorted transits a day and 227 ships waiting at anchor east of the strait.",
+   "timeline": [
+    {
+     "d": "2026-02-28",
+     "approx": true,
+     "t": "After the US-Israeli strikes on Iran, GPS jamming and spoofing surge across the Gulf; Windward reports more than 1,000 ships affected, and tankers are hit by missiles and drones."
+    },
+    {
+     "d": "2026-08-31",
+     "approx": true,
+     "t": "Windward finds that 393 of 642 transits logged through the strait in August were false tracks created by jamming."
+    },
+    {
+     "d": "2026-11-05",
+     "t": "JMIC Update 111 records four attacks in the strait in about 52 hours (Nov 1-3) off Oman's Musandam coast and says traffic remains substantially below 2025 levels."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "A UK parliamentary hearing on satellite resilience is told Iran has sharply increased jamming and spoofing aimed at tankers and container ships, and that 98% of recorded GPS jamming events worldwide are in the Gulf."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "JMIC Update 115 keeps the regional threat level at severe and lists five tanker attacks from Nov 13 to 18, including a fire on the TARA GAS."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "The Liberia-flagged tanker Leader is hit by an aerial drone about 6 nautical miles north of Khasab, Oman; a small fire puts itself out and no one is hurt."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "The Saudi-flagged tanker Dorra is hit by a projectile believed to be a drone inside Omani waters, and about two hours later a tug is hit off Dibba, UAE."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Another Liberia-flagged tanker is hit by a drone on the US-designated southern route, with minor damage to the bridge; it continues under its own power."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "UKMTO issues three warnings about attacks off Oman and the UAE. No group has claimed the late-November strikes."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Bloomberg (GPS jamming floods Hormuz)",
+     "u": "https://www.bloomberg.com/news/articles/2026-03-06/gps-jamming-floods-strait-of-hormuz-adding-to-the-fog-of-war"
+    },
+    {
+     "n": "gCaptain",
+     "u": "https://gcaptain.com/electronic-fog-of-war-gps-spoofing-distorts-ship-traffic-near-hormuz/"
+    },
+    {
+     "n": "Windward (false transits)",
+     "u": "https://windward.ai/knowledge-base/gps-jamming-and-false-transits-in-the-strait-of-hormuz/"
+    },
+    {
+     "n": "Gulf News (JMIC Update 111)",
+     "u": "https://gulfnews.com/business/energy/hormuz-attacks-rise-as-iran-steps-up-pressure-on-shipping-ukmto-warns-1.500737866"
+    },
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/11/17/ship-captains-told-to-refresh-navigation-skills-as-iran-steps-up-jamming-of-satellites/"
+    },
+    {
+     "n": "Gulf News (JMIC Update 115)",
+     "u": "https://gulfnews.com/world/mena/burning-lpg-tanker-missing-crew-armed-skiffs-inside-maritime-watchdogs-latest-hormuz-report-1.500754342"
+    },
+    {
+     "n": "Seatrade Maritime News",
+     "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "myanmar-drone-war-2026",
+   "type": "drone",
+   "drone": "conflict",
+   "topics": [
+    "drones",
+    "flights"
+   ],
+   "title": "Myanmar's drone war reaches airports and civilian sites",
+   "org": "Myanmar airports and civilian areas",
+   "place": "Mandalay, Myanmar",
+   "lat": 21.702,
+   "lon": 95.978,
+   "countries": [
+    "MM"
+   ],
+   "region": "Asia-Pacific",
+   "extra": [
+    [
+     25.383,
+     97.352,
+     "Myitkyina Airport, Kachin State"
+    ],
+    [
+     19.53,
+     97.13,
+     "Demoso Township, Karenni State"
+    ],
+    [
+     16.55,
+     98.55,
+     "South of Myawaddy, Karen State"
+    ]
+   ],
+   "start": "2026-02-12",
+   "last": "2026-11-16",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Transportation",
+   "sector": "Airports and civilian infrastructure",
+   "gov": false,
+   "actor": "Myanmar's military and resistance forces, including the NUG's People's Defence Force and the Kachin Independence Army",
+   "actor_conf": "claimed",
+   "summary": "Both sides in Myanmar's civil war now fight heavily with drones; conflict monitor ACLED counted it second in the world for drone events in early 2026. Resistance drones have shut Mandalay's international airport and hit a passenger plane at Myitkyina, and the military has begun using FPV suicide drones of its own, including against villages and a church.",
+   "impact": "Mandalay International Airport, the country's second busiest, was shut for about two days in September, with Myanmar Airways International moving flights to Anisakan. Myitkyina airport suspended flights after FPV strikes in February. Junta drone strikes in Karenni State have damaged homes, farmland and religious buildings.",
+   "timeline": [
+    {
+     "d": "2026-02-12",
+     "t": "An FPV drone strike targets Myitkyina Airport in Kachin State; evening flights are suspended."
+    },
+    {
+     "d": "2026-02-20",
+     "t": "FPV drones hit a Myanmar National Airlines ATR-72 while passengers board at Myitkyina; no one is hurt. The military blames the Kachin Independence Army, which denies it."
+    },
+    {
+     "d": "2026-09-10",
+     "t": "Resistance drones hit the Tada-U air base, which shares a compound with Mandalay International Airport, and the airport shuts. The NUG says its armed wing attacked the air base; state media say six FPV drones were stopped."
+    },
+    {
+     "d": "2026-09-12",
+     "t": "Mandalay airport reopens after about two days, according to its operations centre."
+    },
+    {
+     "d": "2026-11-07",
+     "t": "Karen fighters say the military has begun using FPV suicide drones south of Myawaddy after losing ground."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Two military suicide drones hit a Catholic church in western Demoso Township, Karenni State, damaging its roof and windows; no casualties are reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "LSE IDEAS (ACLED drone-event ranking)",
+     "u": "https://www.lse.ac.uk/asset-library/2026-01-myanmararnold-web.pdf"
+    },
+    {
+     "n": "BNI (Myitkyina airport)",
+     "u": "https://www.bnionline.net/en/news/myitkyina-airport-targeted-fpv-drones-resistance-forces-ramp-attacks-kachin-state"
+    },
+    {
+     "n": "DroneXL (Myitkyina passenger plane)",
+     "u": "https://dronexl.co/2026/02/22/fpv-drones-strike-myanmar-passenger-plane"
+    },
+    {
+     "n": "AP via La Nacion",
+     "u": "https://www.lanacion.com.ar/usa/myanmar-resistance-group-says-it-hit-a-military-air-base-at-mandalay-airport-with-drones-nid11092026/"
+    },
+    {
+     "n": "Reuters via bdnews24",
+     "u": "https://bdnews24.com/neighbours/b279e42a957c"
+    },
+    {
+     "n": "AFP via The Irrawaddy",
+     "u": "https://www.irrawaddy.com/news/burma/mandalay-airport-shut-after-resistance-drone-attack-security-sources.html"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/9/11/myanmar-airport-closed-following-reported-drone-attack"
+    },
+    {
+     "n": "The Star (reopening)",
+     "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/12/airport-in-myanmar039s-mandalay-reopens-after-drone-attack"
+    },
+    {
+     "n": "Myanmar Peace Monitor",
+     "u": "https://mmpeacemonitor.org/en/en-news/myanmar-junta-deploys-fpv-suicide-drones-south-of-myawaddy-following-frontline-losses/"
+    },
+    {
+     "n": "BNI (Demoso church)",
+     "u": "https://www.bnionline.net/en/news/myanmar-junta-drone-strikes-damage-catholic-church-eastern-myanmar"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": "physical",
+   "vector_detail": "Oct 24: reported attack on the Taman substation in Russia that supplies Crimea. Nov 26: an unspecified accident outside Crimea, per Krymenergo.",
+   "id": "crimea-blackouts-2026",
+   "type": "outage",
+   "topics": [],
+   "title": "Repeated blackouts hit occupied Crimea as supply from Russia fails",
+   "org": "Krymenergo and Sevastopolenergo (Russian-installed utilities)",
+   "place": "Simferopol, Crimea, Ukraine (Russian-occupied)",
+   "lat": 44.952,
+   "lon": 34.102,
+   "countries": [
+    "UA"
+   ],
+   "region": "Europe",
+   "extra": [
+    [
+     45.18691,
+     37.20751,
+     "Taman 500/220 kV substation, Krasnodar Krai"
+    ],
+    [
+     44.6167,
+     33.5254,
+     "Sevastopol"
+    ]
+   ],
+   "start": "2026-10-24",
+   "last": "2026-11-26",
+   "status": "ongoing",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Energy",
+   "sector": "Electricity grid",
+   "gov": false,
+   "actor": "Russian-installed officials blamed an enemy attack for the Oct 24 blackout; no one has been blamed for later outages",
+   "actor_conf": "claimed",
+   "summary": "Occupied Crimea, which draws much of its power from Russia, has had repeated large blackouts since a reported drone attack on the Taman substation in Krasnodar Krai on Oct 24. The Russian-installed head of Crimea ordered daytime supply cuts for up to 10 days from Nov 25, and on Nov 26 another failure outside the peninsula cut power to Sevastopol and much of Crimea.",
+   "impact": "On Nov 26 Sevastopol lost power, trams stopped in Yevpatoria, some Simferopol trolleybus routes switched to buses and parts of Kerch lost heating. Daytime supply is being cut by about 30% under the restrictions. NetBlocks recorded internet outages during the Oct 24 blackout.",
+   "timeline": [
+    {
+     "d": "2026-10-24",
+     "t": "A blackout sweeps occupied Crimea overnight after an attack on the Taman substation, which feeds the peninsula; satellite fire data show damage there. Sevastopol's Russian-installed governor blames an enemy attack on energy infrastructure outside the city, and NetBlocks records internet outages."
+    },
+    {
+     "d": "2026-11-03",
+     "t": "Power-supply restrictions are reintroduced in Crimea."
+    },
+    {
+     "d": "2026-11-22",
+     "t": "Krymenergo confirms numerous emergency outages in at least nine districts, with parts of Feodosia, Dzhankoi and Yevpatoria without power; it promises restoration within three hours and gives no cause."
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Sergei Aksyonov, the Russian-installed head of Crimea, announces daytime supply cuts of about 30% from Nov 25 for no more than 10 days."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Krymenergo says an accident outside Crimea has cut power on the peninsula. Sevastopol loses electricity, trams stop in Yevpatoria and parts of Kerch lose heating. No restoration time is given."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/mass-blackouts-reported-across-occupied-crimea/"
+    },
+    {
+     "n": "Militarnyi",
+     "u": "https://militarnyi.com/en/news/blackout-crimea-after-drone-attack-energy/"
+    },
+    {
+     "n": "Kyiv Post (Oct 24)",
+     "u": "https://www.kyivpost.com/post/88036"
+    },
+    {
+     "n": "BFM.ru",
+     "u": "https://www.bfm.ru/news/622844"
+    },
+    {
+     "n": "UNN",
+     "u": "https://unn.ua/en/amp/large-scale-blackouts-in-occupied-crimea-have-affected-dozens-of-settlements-with-cities-also-left-without-power"
+    },
+    {
+     "n": "Kyiv Post (Nov 26)",
+     "u": "https://www.kyivpost.com/post/91313"
+    }
+   ]
   }
  ],
  "field_notes": {
@@ -18648,5 +19177,10 @@
   "countries": "ISO 3166-1 alpha-2 codes of affected countries, main location first; [] for global or unknown.",
   "cause_government": "cause 'government' = deliberate government order (e.g. internet shutdowns).",
   "drone": "Only on type \"drone\" incidents: conflict (one running entry per war, with strike sites in extra), strike (a single drone strike that knocks out power, water, transport, telecoms or hospitals) or sighting (a sighting that closes or delays an airport, or is reported by officials over a military base, power plant, port or other critical site). Topic \"drones\" goes on every drone incident; topic \"flights\" on any drone incident that closed or restricted an airport."
- }
+ },
+ "schedule_utc": [
+  "02:04",
+  "12:04",
+  "19:04"
+ ]
 }
