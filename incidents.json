@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:51:45-05:00",
+ "updated": "2026-12-01T21:19:54-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -326,7 +326,7 @@
    "lat": 51.498,
    "lon": -0.135,
    "start": "2026-11-26",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -373,6 +373,10 @@
     {
      "d": "2026-11-30",
      "t": "The government confirms the attack was AI-enabled: the Prime Minister describes it as an AI-enabled attack and Greater Manchester mayor Andy Burnham says the same, while ministers warn the UK may face more such disruption. DWP has 1,500 extra staff on phones (900 on the Universal Credit line, 600 on other helplines) and handled more than 200,000 calls on the first day. It has restored some back-office capability, including staff access to the Universal Credit system, and will bring public services back only when safe. The government asks DWP to run an expert-led review for lessons across government."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Day five: Universal Credit, State Pension and PIP online services are still offline with no restoration date. DWP says the access route and the attacker remain unknown and that it has found no evidence personal information was compromised."
     }
    ],
    "sources": [
@@ -451,6 +455,10 @@
     {
      "n": "ITV News (600 staff on helpline)",
      "u": "https://www.itv.com/news/2026-11-30/dwp-deploys-600-staff-to-operate-helpline-after-cyber-attack"
+    },
+    {
+     "n": "BleepingComputer (AI-powered attack probe)",
+     "u": "https://bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department"
     }
    ],
    "ci": "Government",
@@ -553,12 +561,12 @@
    "lat": 42.128,
    "lon": -87.829,
    "start": "2026-11-23",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "status": "recovering",
    "cause": "unknown",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Allstate's website, app and agent systems have been disrupted since Monday, Nov 23. By Nov 30 the outage had entered a second week: consumer website logins were working again, but the E-agent platform used by agents was still fully down. The company has not explained the cause.",
+   "summary": "Allstate's website, app and agent systems have been disrupted since Monday, Nov 23. On Dec 1, more than a week in, Allstate said virtually all of its customer support services were back up and that it was still clearing outstanding customer issues. The company has not explained the cause.",
    "impact": "Customers were unable to pay bills, view policy documents or file claims online for days and were directed to phone lines and local offices; agents still cannot reliably quote or bind policies. Allstate says customers will not be charged late fees or lose coverage over the disruption.",
    "timeline": [
     {
@@ -580,6 +588,10 @@
     {
      "d": "2026-11-30",
      "t": "Outage enters a second week. Consumer website logins are working again but the E-agent agent platform remains fully down, with employees reporting inconsistent quoting and policy binding and Outlook reachable only through a browser. Allstate has still disclosed no cause and has made no SEC filing; a failed system upgrade is reported only as unconfirmed speculation."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Allstate says virtually all of its customer support services are back up and running more than a week after the outage began, and that it is still working through outstanding customer service issues from the previous week. The company has still not explained the cause; federal officials have said there is no indication of a cyberattack."
     }
    ],
    "sources": [
@@ -598,6 +610,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/"
+    },
+    {
+     "n": "WGCU (NPR) - Dec 1 recovery",
+     "u": "https://www.wgcu.org/science-tech/2026-12-01/allstate-says-virtually-all-company-systems-working-over-a-week-after-tech-outage"
     }
    ],
    "ci": "Financial services",
@@ -4529,13 +4545,13 @@
    "lat": -23.961,
    "lon": -46.333,
    "start": "2026-11-06",
-   "last": "2026-11-17",
+   "last": "2026-11-30",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
    "summary": "Systems at Latin America's largest port complex went down on Nov 6, the same day as a power cut. The port authority later confirmed a cyberattack. Hackers who claimed it demanded money to restore access, and a preliminary probe points to attackers outside Brazil.",
-   "impact": "Website, internal systems and digital services for port users offline; gates moved to manual checks and security raised to level 2. Ships and land access kept moving. Ten days on, systems were still only partly back. Its SAP ERP system was among the hardest hit, and about 70% of backups had been recovered.",
+   "impact": "Website, internal systems and digital services for port users offline; gates moved to manual checks and security raised to level 2. Ships and land access kept moving and the authority says operations were never halted. Its SAP ERP system was among the hardest hit and about 70% of backups had been recovered; by Nov 30 the main user-facing systems were back, with vessel movement data still being restored.",
    "timeline": [
     {
      "d": "2026-11-06",
@@ -4552,6 +4568,10 @@
     {
      "d": "2026-11-17",
      "t": "O Povo reports the attackers demanded payment; recovery from backups continues."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The port authority says its main systems serving port users have been restored, while vessel movement data is still being recovered. It says port operations were never halted."
     }
    ],
    "sources": [
@@ -4578,6 +4598,10 @@
     {
      "n": "Diário do Grande ABC",
      "u": "https://www.dgabc.com.br/Noticia/4368374/aps-cerca-de-70-dos-backups-foram-recuperados-apos-ataque-cibernetico-no-porto-de-santos"
+    },
+    {
+     "n": "BNamericas",
+     "u": "https://bnamericas.com/en/news/brazils-santos-port-restores-key-systems-after-cyberattack-vessel-data-still-offline"
     }
    ],
    "extra": [],
@@ -8829,9 +8853,9 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-12-01",
+   "duration_h": 48,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -8858,12 +8882,12 @@
    "lat": 50.0755,
    "lon": 14.4378,
    "start": "2026-11-29",
-   "status": "ongoing",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
-   "summary": "The Czech Digital and Information Agency said it recorded an attempted cyberattack on Portál občana, the national citizen portal, on Sunday morning and took it offline, along with the Public Administration Portal as a precaution. The agency says no data leaked. The portal's page title briefly read \"Hacked by Gothic Panda Enterprises\"; Hospodářské noviny notes that echoes a Chinese espionage group's nickname but the claim is unverified.",
-   "impact": "Citizens can't use Portál občana (data boxes, register extracts, applications), the Public Administration Portal, the eDoklady digital ID app or weapons-register extracts; DIA says the services are technically ready but won't reopen until that is safe, and gives no date.",
+   "summary": "The Czech Digital and Information Agency took the Citizen Portal (Portal obcana), the Public Administration Portal and the eDoklady digital ID app offline after an attempted cyberattack detected on Nov 29 in which the site header was defaced. The services came back on Dec 1 after security testing, about two days later. The agency says no user data leaked.",
+   "impact": "The Citizen Portal, Public Administration Portal and the eDoklady digital identity app were unavailable to the public for about two days, so residents could not use state online services or the digital ID. Restoration on Dec 1 was staggered and some users needed up to several dozen minutes to regain access. The agency says no personal data was leaked; police and the National Cyber and Information Security Agency are investigating.",
    "timeline": [
     {
      "d": "2026-11-29",
@@ -8888,6 +8912,10 @@
     {
      "d": "2026-11-30",
      "t": "Still down Monday afternoon with no new date. ČTK reports people also can't get extracts from the Central Weapons Register and that the police cybercrime unit NCTEKK is handling the case. DIA says it has traced the attack path and is securing evidence with NÚKIB; ESET's Jakub Šuman warns the on-screen \"Gothic Panda\" message proves nothing about origin and could be a false flag."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The Digital and Information Agency brings the Citizen Portal, the Public Administration Portal and eDoklady back online shortly after 09:00 after security testing; the services were down for about two days. The agency says no user data leaked and withholds further detail to preserve evidence, with police and the NUKIB investigating."
     }
    ],
    "sources": [
@@ -8954,10 +8982,18 @@
     {
      "n": "CNews.cz",
      "u": "https://www.cnews.cz/clanky/portal-obcana-i-edoklady-jsou-po-kyberutoku-stale-mimo-provoz-na-webu-je-podpis-cinskych-hackeru/"
+    },
+    {
+     "n": "Radio Prague International",
+     "u": "https://english.radio.cz/czechias-citizen-portals-restored-after-cyberattack-8904058"
+    },
+    {
+     "n": "Czech Television (CT24)",
+     "u": "https://ct24.ceskatelevize.cz/clanek/domaci/portaly-obcana-a-verejne-spravy-a-edoklady-postupne-obnovuji-provoz-380105"
     }
    ],
    "region": "Europe",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   {
    "affected": null,
@@ -11362,9 +11398,9 @@
    "last": "2026-11-26"
   },
   {
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
+   "affected": 1500,
+   "affected_unit": "accounts",
+   "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "unknown",
@@ -11378,7 +11414,9 @@
    "cost_usd": null,
    "cost_note": null,
    "legal": null,
-   "topics": [],
+   "topics": [
+    "ransomware"
+   ],
    "cves": [],
    "hospital": false,
    "ai": null,
@@ -11400,11 +11438,11 @@
    "lon": -73.0515,
    "start": "2026-11-29",
    "status": "investigating",
-   "cause": "unknown",
+   "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
-   "summary": "Waterbury Public Schools in Connecticut says it identified a cybersecurity incident affecting parts of its technology network. Its IT team took affected systems offline and restricted network access as a precaution.",
-   "impact": "Parts of the district's network offline; the district hasn't said which systems or whether data was taken. Law enforcement notified; outside legal counsel and a forensics firm hired to investigate and restore systems.",
+   "summary": "Waterbury Public Schools in Connecticut says it identified a cybersecurity incident affecting parts of its technology network over the Thanksgiving break. Its IT team took affected systems offline and restricted network access. City officials later said about 1,500 accounts were accessed and described the intrusion as an attempted ransomware attack.",
+   "impact": "Parts of the district's network were taken offline. City officials say about 1,500 accounts, described as employee accounts, were accessed, and that they do not yet know what was taken. Classes went ahead with what the superintendent called only slight disruption to the school day. Law enforcement was notified and outside legal counsel and a national forensics firm were hired. No group has claimed the attack and officials have not said whether a ransom was demanded.",
    "timeline": [
     {
      "d": "2026-11-29",
@@ -11413,6 +11451,10 @@
     {
      "d": "2026-12-01",
      "t": "City officials brief reporters outside City Hall with more detail: the district learned of the incident over the weekend and took affected systems offline as a precaution, engaged outside legal counsel and a national cybersecurity forensics firm to determine the scope and restore systems safely, and notified law enforcement."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "City officials say about 1,500 Waterbury Public Schools accounts, described as employee accounts, were accessed over the Thanksgiving break, and Mayor Paul Pernerewski says \"we believe this was an attempt to create a ransomware situation\" that the district is now past. Officials say they do not yet know what, if anything, was taken, and no ransomware group has claimed the attack on known leak sites."
     }
    ],
    "sources": [
@@ -11431,6 +11473,14 @@
     {
      "n": "WFSB (Dec 1 briefing)",
      "u": "https://www.wfsb.com/2026/12/01/waterbury-leaders-release-more-details-school-district-cybersecurity-incident/"
+    },
+    {
+     "n": "Republican-American via Yahoo News (1,500 accounts)",
+     "u": "https://www.yahoo.com/news/articles/details-waterbury-school-district-hit-213909726.html"
+    },
+    {
+     "n": "Republican-American via Yahoo News (scope unknown)",
+     "u": "https://www.yahoo.com/news/articles/caused-waterbury-schools-cybersecurity-incident-130523697.html"
     }
    ],
    "last": "2026-12-01"
@@ -12856,7 +12906,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "EasyEquities and parent Purple Group say an intruder got into their environment; the company found the incident on Nov 25, closed the access route and took the platform offline on Nov 26. It says a small number of client accounts were specifically looked up or targeted, that it was not ransomware and no data was encrypted, and that client funds and holdings are intact.",
-   "impact": "The EasyEquities platforms, used by about 1.3 million active clients, have been offline since Nov 26 with withdrawals paused. Purple says about 0.03% of registered accounts were accessed or targeted; it has not yet said whether personal information was taken. Restoration has begun in stages with no completion date.",
+   "impact": "The EasyEquities platforms, used by about 1.3 million active clients, were offline from Nov 26 with withdrawals paused. Purple says about 0.03% of registered accounts were accessed or targeted; it has not yet said whether personal information was taken. Restoration ran in controlled stages, with trading core backend services confirmed operational on Dec 1 and core platforms due back from 20:00 that evening.",
    "timeline": [
     {
      "d": "2026-11-25",
@@ -12873,6 +12923,10 @@
     {
      "d": "2026-11-30",
      "t": "Purple says forensic investigators are satisfied the environment is secure and restoration has begun in controlled stages, depending on suppliers and partners reconnecting. It says the attack was not ransomware, data was not encrypted, about 0.03% of registered accounts were accessed or targeted, and no client funds were affected. The login page still shows a maintenance notice; withdrawals remain paused."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Purple Group says the trading core backend services were restored and confirmed operational by 12:50, and tells clients core platforms and services should be available again from 20:00 on Dec 1, with services returning at different times. The trading desk keeps taking instructions by phone and email until full access returns."
     }
    ],
    "sources": [
@@ -12891,10 +12945,22 @@
     {
      "n": "The Citizen (Moneyweb)",
      "u": "https://citizen.co.za/business/easyequities-remains-offline-as-it-rules-out-ransomware-attack"
+    },
+    {
+     "n": "Business Day (restoration begins)",
+     "u": "https://www.businessday.co.za/companies/company-strategy/2026-11-30-purple-group-begins-restoring-easyequities-after-cyber-incident/"
+    },
+    {
+     "n": "MyBroadband (coming back online)",
+     "u": "https://mybroadband.co.za/news/investing/680917-easyequities-starts-coming-back-online.html"
+    },
+    {
+     "n": "Daily Investor (restoration timing)",
+     "u": "https://dailyinvestor.com/investing/167753/easyequities-reveals-when-it-will-come-back-online/"
     }
    ],
    "region": "Africa",
-   "last": "2026-11-30"
+   "last": "2026-12-01"
   },
   {
    "affected": null,
@@ -13933,8 +13999,8 @@
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "JERA says an outside party got into a system it uses around 23:00 on Nov 28 and that 428 items of information leaked. It has not said what kind of data was taken.",
-   "impact": "428 items leaked; content still under investigation. JERA says there was no system failure and no effect on power plant operations or electricity supply.",
+   "summary": "JERA says an outside party got into a system it uses around 23:00 on Nov 28 and that 428 items of information leaked. The company says the data may include email addresses and business-partner details, and that no credit card or personal financial-transaction data is confirmed leaked.",
+   "impact": "428 items leaked; content still under investigation, with email addresses and business-partner details named as possibly involved and no credit card or financial-transaction data confirmed taken. JERA says there was no system failure and no effect on power plant operations or electricity supply.",
    "timeline": [
     {
      "d": "2026-11-28",
@@ -13943,16 +14009,24 @@
     {
      "d": "2026-11-29",
      "t": "JERA publishes a first report: 428 items leaked, no impact on power generation or supply; investigation continuing."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Security outlets report JERA says the leaked information may include email addresses and business-partner details, and that it has confirmed no leak of credit card or personal financial-transaction data. Power generation and electricity supply remain unaffected; the attacker is unidentified and the investigation continues."
     }
    ],
    "sources": [
     {
      "n": "JERA notice (first report)",
      "u": "https://www.jera.co.jp/news/notice/20261129_2615"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/204464/cyber-crime/japans-energy-firm-jera-reports-data-breach-investigates-exposure-of-business-information.html"
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-29"
+   "last": "2026-12-01"
   },
   {
    "gov": false,
@@ -16426,6 +16500,303 @@
    ],
    "region": "North America",
    "last": "2026-11-09"
+  },
+  {
+   "id": "cyberav3ngers-safety-logic-2026",
+   "title": "Iran-linked CyberAv3ngers rewrote safety logic at US water and UK energy sites, researchers say",
+   "org": "US water and wastewater utilities; UK energy companies",
+   "type": "attack",
+   "gov": false,
+   "sector": "Water and wastewater; energy",
+   "ci": "Multiple",
+   "region": "Global / multi-region",
+   "countries": [
+    "US",
+    "GB"
+   ],
+   "place": "United States and United Kingdom (multiple sites; operators not named)",
+   "lat": null,
+   "lon": null,
+   "start": "2024-01-01",
+   "last": "2026-12-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Palo Alto Networks' Unit 42, working with Siemens ProductCERT, says the Iran-linked CyberAv3ngers crew has moved on from defacing operator screens to altering the control and safety logic on internet-exposed industrial controllers at US water and wastewater utilities and at UK energy companies. The researchers say the changes degraded alarms and caused loss of view and control, and that the crew has broadened from one vendor's equipment to several. This extends the Iran-linked PLC campaign covered by the FBI and CISA joint advisory AA26-097A to the UK energy sector.",
+   "impact": "Unit 42 says the actors reached internet-facing PLCs, HMIs and engineering workstations using off-the-shelf engineering software, rewrote control and safety logic, degraded alarms and caused loss of view and control at affected sites. It found more than 65 hosts tied to the activity, including rented European virtual servers, with one host under the actors' control since January 2024. The researchers did not name the UK energy companies and did not establish that any attack caused physical damage. Siemens says it found no new flaws in its products.",
+   "timeline": [
+    {
+     "d": "2024-01-01",
+     "t": "Earliest host that Unit 42 says was under the actors' control, per its December report.",
+     "approx": true
+    },
+    {
+     "d": "2026-04-07",
+     "t": "The FBI and CISA publish joint advisory AA26-097A on Iran-affiliated actors exploiting programmable logic controllers across US critical infrastructure, including water and wastewater systems."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Unit 42, with Siemens ProductCERT, publishes research describing CyberAv3ngers (also tracked as TGR-STA-1128 and Storm-0784) altering control and safety logic at US water and wastewater and UK energy targets; The Register reports the findings. The researchers urge operators to take OT devices off the internet, require MFA for remote access and separate IT and OT networks."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622"
+    },
+    {
+     "n": "Unit 42 (Palo Alto Networks)",
+     "u": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+    },
+    {
+     "n": "CISA/FBI advisory AA26-097A",
+     "u": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "CyberAv3ngers, an IRGC-affiliated crew also tracked as TGR-STA-1128 and Storm-0784",
+   "actor_conf": "assessed",
+   "vector": "misconfiguration",
+   "vector_detail": "Internet-exposed programmable logic controllers, HMIs and engineering workstations, reached with off-the-shelf engineering software and used to rewrite control and safety logic. No CVE or software flaw is named; the sources point to internet exposure and weak or default remote access rather than a specific vulnerability.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "first-citizens-tt-online-banking",
+   "title": "First Citizens online banking goes down across Trinidad and Tobago",
+   "org": "First Citizens Group",
+   "type": "outage",
+   "gov": false,
+   "sector": "Banking",
+   "ci": "Financial services",
+   "region": "Latin America & Caribbean",
+   "countries": [
+    "TT"
+   ],
+   "place": "Port of Spain, Trinidad and Tobago",
+   "lat": 10.6549,
+   "lon": -61.5019,
+   "start": "2026-12-01",
+   "last": "2026-12-01",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "First Citizens told customers on Dec 1 that its online banking platform was temporarily unavailable, and customers across Trinidad also reported being unable to withdraw cash at the bank's ATMs. The bank's switchboard played a recorded message saying it was having technical difficulties. It posted later the same day that online banking had been restored.",
+   "impact": "Customers got loading errors on the online banking platform on laptops and a system error on mobile. Callers to the bank reached a recorded message about technical difficulties. Customers also reported ATMs were down - a caller to the Guardian's newsroom described about 40 elderly people waiting and unable to withdraw pension payments - but the bank's notices did not mention ATMs and it did not say whether ATM service had returned. Online banking was restored the same day.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "First Citizens posts a notice that its online banking platform is temporarily unavailable; customers report login errors and say ATMs are also down. The bank's switchboard plays a recorded message about technical difficulties."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The bank posts a follow-up notice saying online banking has been restored. It does not address the reported ATM problems or give a cause."
+    }
+   ],
+   "sources": [
+    {
+     "n": "First Citizens notice (temporary downtime)",
+     "u": "https://www.firstcitizensgroup.com/tt/news-insights/first-citizens-temporary-downtime/"
+    },
+    {
+     "n": "First Citizens notice (service restored)",
+     "u": "https://www.firstcitizensgroup.com/tt/news-insights/temporary-downtime-online-banking-service-restored/"
+    },
+    {
+     "n": "CNC3 (outage, ATMs reportedly affected)",
+     "u": "https://www3.cnc3.co.tt/first-citizens-online-banking-outage-atms-reportedly-affected/"
+    },
+    {
+     "n": "CNC3 (service restored)",
+     "u": "https://www.cnc3.co.tt/first-citizens-restores-online-banking-after-outage/"
+    },
+    {
+     "n": "Trinidad Guardian",
+     "u": "https://www.guardian.co.tt/news/first-citizens-restores-online-banking-after-outage-6.2.2722205.6a593cfd17"
+    }
+   ],
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": "Not a security incident as far as reported; the bank cited technical difficulties and gave no cause.",
+   "restored": "2026-12-01",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "prudential-hk-portal-breach",
+   "title": "Prudential Hong Kong servicing portal breached, ID and policy numbers exposed",
+   "org": "Prudential Hong Kong Limited",
+   "type": "breach",
+   "gov": false,
+   "sector": "Insurance",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "HK"
+   ],
+   "place": "Hong Kong",
+   "lat": 22.2793,
+   "lon": 114.1628,
+   "start": "2026-11-26",
+   "last": "2026-11-29",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Prudential Hong Kong says it identified unauthorised access to its customer servicing portal on Nov 26 that exposed some customer information. Local reporting says identity document numbers, policy numbers and contact details were involved. Hong Kong's privacy regulator has opened a compliance check.",
+   "impact": "Prudential says its services were not disrupted and that customers can keep using the myPrudential portal as usual, and that credit card details were not included. It has not said how many customers are affected or listed the data types; the Privacy Commissioner for Personal Data said the insurer was still confirming both. The insurer has warned customers about fraudulent emails impersonating it. The breach came in a wave of Hong Kong incidents in November that, by SCMP's count, may have touched the personal data of about 3 million people across roughly a dozen cases.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "Prudential Hong Kong identifies an information security incident involving unauthorised access to its servicing portal."
+    },
+    {
+     "d": "2026-11-29",
+     "t": "Prudential publishes a customer notice; RTHK and the South China Morning Post report the breach alongside a similar one at FWD. The Office of the Privacy Commissioner for Personal Data says it has been informed and has launched a compliance check, and that the insurer was still confirming the number of affected customers and the data types involved."
+    }
+   ],
+   "sources": [
+    {
+     "n": "RTHK",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents"
+    },
+    {
+     "n": "The Standard (Hong Kong)",
+     "u": "https://www.thestandard.com.hk/news/article/349945/Prudential-reports-customer-data-breach-on-service-portal"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; Prudential's notice does not say how the attacker reached the servicing portal, whether account credentials were involved or how long the access lasted.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "fwd-hk-platform-breach",
+   "title": "FWD Hong Kong shuts online platform functions after unauthorised access",
+   "org": "FWD Hong Kong",
+   "type": "breach",
+   "gov": false,
+   "sector": "Insurance",
+   "ci": "Financial services",
+   "region": "Asia-Pacific",
+   "countries": [
+    "HK"
+   ],
+   "place": "Hong Kong",
+   "lat": 22.2793,
+   "lon": 114.1628,
+   "start": "2026-11-24",
+   "last": "2026-11-29",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "FWD Hong Kong says certain functions of its online platforms were subject to unauthorised access involving personal data. It shut down or isolated the affected functions to cut off the access, stepped up monitoring and started a digital forensic investigation. Hong Kong's privacy regulator has opened a compliance check.",
+   "impact": "Reporting says customers' names, dates of birth and bank account numbers may be involved, along with agents' names, identity card numbers and addresses. One report puts the privacy regulator's figure at about 4,300 people - roughly 1,600 customers and 2,700 agents - while earlier reports said the counts were still being assessed. FWD also notified the Insurance Authority and police.",
+   "timeline": [
+    {
+     "d": "2026-11-24",
+     "t": "FWD detects unauthorised activity affecting certain functions of its online platforms, per RTHK; it shuts down or isolates the affected functions, increases monitoring and begins a digital forensic investigation. Sources differ on the detection date.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-29",
+     "t": "RTHK and the South China Morning Post report the breach alongside Prudential's. The Office of the Privacy Commissioner for Personal Data says it has been informed and has launched a compliance check."
+    }
+   ],
+   "sources": [
+    {
+     "n": "RTHK",
+     "u": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm"
+    },
+    {
+     "n": "South China Morning Post",
+     "u": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents"
+    },
+    {
+     "n": "Insurance Business Asia",
+     "u": "https://www.insurancebusinessmag.com/asia/news/cyber/macau-regulator-orders-two-insurers-to-report-on-data-incident-599300.aspx"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": 4300,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; FWD has not said how the unauthorised access to its online platform functions was achieved.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
   }
  ],
  "field_notes": {
