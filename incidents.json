@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:52:00-05:00",
+ "updated": "2026-12-01T19:51:45-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -539,7 +539,8 @@
    "ai_conf": null,
    "countries": [
     "GB"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "allstate-outage",
@@ -683,7 +684,8 @@
    "ai_conf": null,
    "countries": [
     "CH"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "thanksgiving-storm-power",
@@ -1001,7 +1003,8 @@
    "ai_conf": null,
    "countries": [
     "GB"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "kepco-breach",
@@ -1105,6 +1108,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/"
+    },
+    {
+     "n": "N12 (mako)",
+     "u": "https://www.mako.co.il/news-money/tech12/Article-02c966dc54eeb81027.htm"
     }
    ],
    "ci": "IT",
@@ -1133,7 +1140,8 @@
    "ai_conf": null,
    "countries": [
     "IL"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "mcdonalds-japan",
@@ -1195,7 +1203,8 @@
    "ai_conf": null,
    "countries": [
     "JP"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "turnitin",
@@ -1331,7 +1340,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "1password-github",
@@ -2264,6 +2274,10 @@
     {
      "n": "Live 5 News",
      "u": "https://www.live5news.com/2026/11/17/charleston-co-investigating-potential-cyberattack-after-data-removed-systems/"
+    },
+    {
+     "n": "ABC News 4 (WCIV)",
+     "u": "https://abcnews4.com/news/local/sled-charleston-county-investigating-after-cybersecurity-incident-on-county-network"
     }
    ],
    "ci": "Government",
@@ -2292,7 +2306,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "coles",
@@ -2384,6 +2399,14 @@
     {
      "n": "TechRadar",
      "u": "https://www.techradar.com/pro/security/infoblox-confirms-company-and-customer-data-exposed-in-sharepoint-breach"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/?p=3189270"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/?p=203309"
     }
    ],
    "ci": "IT",
@@ -2412,7 +2435,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "aws-us-east-1",
@@ -2562,8 +2586,8 @@
    "lat": 50.657,
    "lon": 12.199,
    "start": "2026-11-14",
-   "last": "2026-11-16",
-   "status": "recovering",
+   "last": "2026-11-19",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -2581,12 +2605,24 @@
     {
      "d": "2026-11-16",
      "t": "ER begins gradually reopening Monday evening."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Emergency room reopens; Volksstimme reports it had been shut for days."
     }
    ],
    "sources": [
     {
      "n": "Security Affairs (citing MDR)",
      "u": "https://securityaffairs.com/?p=203279"
+    },
+    {
+     "n": "Volksstimme (dpa)",
+     "u": "https://www.volksstimme.de/panorama/nach-it-angriff-in-wittenberg-versorgung-wiederhergestellt-4358944"
+    },
+    {
+     "n": "KOMMUNAL",
+     "u": "https://kommunal.de/hackerangriff-krankenhaus-greiz"
     }
    ],
    "ci": "Healthcare",
@@ -2617,7 +2653,8 @@
    "ai_conf": null,
    "countries": [
     "DE"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "south-portland",
@@ -2679,7 +2716,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "workday-wd1",
@@ -3031,6 +3069,14 @@
     {
      "n": "Skift",
      "u": "https://skift.com/2026/11/12/expedia-confirms-cyberattack-through-third-party-vendor/"
+    },
+    {
+     "n": "Security Affairs",
+     "u": "https://securityaffairs.com/?p=203062"
+    },
+    {
+     "n": "MyNorthwest (Seattle Times)",
+     "u": "https://mynorthwest.com/local/expedia-hit-by-alleged-cyberattack/4302511"
     }
    ],
    "ci": null,
@@ -3059,7 +3105,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "tsmc-employee-data",
@@ -3403,7 +3450,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "lahsa",
@@ -3465,7 +3513,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "queens-library",
@@ -3478,7 +3527,7 @@
    "lat": 40.707,
    "lon": -73.8,
    "start": "2026-11-04",
-   "last": "2026-11-10",
+   "last": "2026-11-13",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -3493,12 +3542,28 @@
     {
      "d": "2026-11-10",
      "t": "QNS reports services remain restricted."
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Library restores several digital media services and its archives but says full restoration will take time."
     }
    ],
    "sources": [
     {
      "n": "QNS",
      "u": "https://qns.com/2026/11/queens-library-ransomware-attack/"
+    },
+    {
+     "n": "QNS (Nov 13 update)",
+     "u": "https://qns.com/2026/11/queens-library-ransomware-attack-update/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/queens-library-ransomware-causes-disruptions"
+    },
+    {
+     "n": "NY1",
+     "u": "https://www.ny1.com/nyc/all-boroughs/news/2026/11/05/ransomware-attack-disrupts-queens-public-library-services"
     }
    ],
    "ci": "Government",
@@ -3529,7 +3594,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "fbi-data-breach",
@@ -3599,7 +3665,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "korea-airport-checkin",
@@ -3699,6 +3766,10 @@
     {
      "n": "Kiosk Marketplace (citing The Straits Times)",
      "u": "https://www.kioskmarketplace.com/news/system-fault-knocks-out-some-self-service-kiosks-at-changi-airport/"
+    },
+    {
+     "n": "The Star (Straits Times)",
+     "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/02/some-airlines-hit-by-self-service-check-in-kiosk-disruption-at-changi-airport"
     }
    ],
    "ci": "Transportation",
@@ -3727,7 +3798,8 @@
    "ai_conf": null,
    "countries": [
     "SG"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "eu-fridge-attacks",
@@ -3882,8 +3954,8 @@
    "lat": null,
    "lon": null,
    "start": "2026-10-29",
-   "last": "2026-10-30",
-   "status": "recovering",
+   "last": "2026-11-01",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
@@ -3897,6 +3969,10 @@
     {
      "d": "2026-10-30",
      "t": "Binance confirms the hack and pledges to cover losses; North Korea blamed."
+    },
+    {
+     "d": "2026-11-01",
+     "t": "Binance resumes withdrawals in phases for 15 networks and says it has covered about 95% of the stolen funds; net outflows of about $3.6 billion on the first day."
     }
    ],
    "sources": [
@@ -3911,6 +3987,14 @@
     {
      "n": "Honolulu Star-Advertiser",
      "u": "https://www.staradvertiser.com/2026/10/30/breaking-news/north-korean-hackers-blamed-for-6-3b-heist-from-crypto-firm-binance/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/01/binance-resumes-withdrawals-following-6-3-billion-breach/"
+    },
+    {
+     "n": "Al Jazeera (Nov 1)",
+     "u": "https://www.aljazeera.com/news/2026/11/1/binance-restarts-withdrawals-after-6-3bn-heist"
     }
    ],
    "ci": "Financial services",
@@ -3922,9 +4006,9 @@
    "actor_conf": "assessed",
    "vector": "unknown",
    "vector_detail": "Compromised engineer's laptop (per Binance)",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-11-01",
+   "duration_h": 58,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -3937,7 +4021,8 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "countries": []
+   "countries": [],
+   "checked": "2026-12-01"
   },
   {
    "id": "belgium-myminfin",
@@ -3950,8 +4035,8 @@
    "lat": 50.846,
    "lon": 4.36,
    "start": "2026-10-28",
-   "last": "2026-10-29",
-   "status": "recovering",
+   "last": "2026-12-01",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -3965,6 +4050,10 @@
     {
      "d": "2026-10-29",
      "t": "Agency confirms no data was leaked; deadline extension announced."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Belgian accountancy bodies report MyMinfin, Tax-on-web and Biztax are back and safe to use; restoration date not reported."
     }
    ],
    "sources": [
@@ -3979,6 +4068,10 @@
     {
      "n": "KPMG Belgium",
      "u": "https://kpmg.com/be/en/insights/my-tax-compass/corporate-tax-insights/compliance-deadline-extensions-due-to-cyberattack.html"
+    },
+    {
+     "n": "OECCBB (accountants' institute)",
+     "u": "https://blog.oeccbb.be/fr/article/les-e-services-a-nouveau-disponibles-apres-la-cyberattaque/32838"
     }
    ],
    "ci": "Government",
@@ -4007,7 +4100,8 @@
    "ai_conf": null,
    "countries": [
     "BE"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "capcom-id",
@@ -4099,7 +4193,7 @@
    ],
    "start": "2026-10-12",
    "last": "2026-10-20",
-   "status": "recovering",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
@@ -4117,6 +4211,10 @@
     {
      "d": "2026-10-20",
      "t": "US e-commerce still expected back in the coming days."
+    },
+    {
+     "d": "2026-10-20",
+     "t": "All five US banners' e-commerce sites and apps are back; Stop & Shop says ordering and loyalty benefits are fully restored."
     }
    ],
    "sources": [
@@ -4131,6 +4229,14 @@
     {
      "n": "Supermarket News",
      "u": "https://www.supermarketnews.com/company-news/ahold-delhaize-shuts-down-websites-after-cybersecurity-issue"
+    },
+    {
+     "n": "Boston Globe",
+     "u": "https://www.bostonglobe.com/2026/10/20/business/stop-and-shop-hannaford-cyberattack-ahold-delhaize/"
+    },
+    {
+     "n": "Chain Store Age",
+     "u": "https://chainstoreage.com/ahold-delhaize-usa-sites-apps-return-after-breach"
     }
    ],
    "ci": "Food & agriculture",
@@ -4142,9 +4248,9 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-10-20",
+   "duration_h": 216,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -4160,7 +4266,8 @@
    "countries": [
     "NL",
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "bae-bankruptcy-courts",
@@ -4407,7 +4514,8 @@
    "ai_conf": null,
    "countries": [
     "BR"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "porto-de-santos",
@@ -4661,6 +4769,14 @@
     {
      "n": "O Povo",
      "u": "https://mais.opovo.com.br/jornal/economia/2026/11/17/do-enem-ao-porto-de-santos-o-que-esta-por-tras-da-onda-de-ataques-ciberneticos-no-brasil.html"
+    },
+    {
+     "n": "Gazeta do Povo",
+     "u": "https://www.gazetadopovo.com.br/vida-e-cidadania/hackers-tentam-atacar-site-do-inep-enem/"
+    },
+    {
+     "n": "Diario de Pernambuco (Estadão)",
+     "u": "https://www.diariodepernambuco.com.br/brasil/2026/11/11729197-enem-2026-pagina-do-inep-e-alvo-de-ataques-hackers-diz-ministro-da-educacao.html"
     }
    ],
    "extra": [],
@@ -4689,7 +4805,8 @@
    "ai_conf": null,
    "countries": [
     "BR"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "id": "crafty-falcon-india",
@@ -5229,6 +5346,14 @@
     {
      "n": "BleepingComputer",
      "u": "https://bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers"
+    },
+    {
+     "n": "Iris Ohyama (second report)",
+     "u": "https://www.irisohyama.co.jp/news/2026/?date=1105"
+    },
+    {
+     "n": "Netshop Impress",
+     "u": "https://netshop.impress.co.jp/n/2026/11/09/17001"
     }
    ],
    "region": "Asia-Pacific",
@@ -5238,7 +5363,8 @@
    "ai_conf": null,
    "countries": [
     "JP"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": 3000000,
@@ -5469,74 +5595,6 @@
    ]
   },
   {
-   "affected": 2760000,
-   "affected_unit": "people",
-   "affected_q": "approx",
-   "actor": "A Dutch national (arrested)",
-   "actor_conf": "official",
-   "vector": "vulnerability",
-   "vector_detail": "Unspecified vulnerability, fixed after discovery",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": "Suspect arrested.",
-   "topics": [],
-   "cves": [],
-   "extra": [],
-   "id": "dmdc-pentagon",
-   "title": "Pentagon personnel database breach exposes about 3 million people",
-   "org": "Defense Manpower Data Center (DoD)",
-   "type": "breach",
-   "gov": true,
-   "sector": "Defense",
-   "ci": "Defense",
-   "place": "Alexandria, Virginia, US",
-   "lat": 38.805,
-   "lon": -77.047,
-   "start": "2026-09-29",
-   "last": "2026-09-29",
-   "status": "investigating",
-   "cause": "malicious",
-   "confidence": "confirmed",
-   "severity": 3,
-   "summary": "A defense official told ABC News that a small number of unauthorized users accessed personal data in the Defense Manpower Data Center, the Pentagon's main store of personnel records, between October 2025 and July 2026. The center says it fixed the vulnerability once found. A Dutch national was arrested.",
-   "impact": "About 2.76 million living people and 294,000 deceased people; Social Security numbers and job details exposed.",
-   "timeline": [
-    {
-     "d": "2025-10-01",
-     "t": "Unauthorized access begins (runs to July 2026).",
-     "approx": true
-    },
-    {
-     "d": "2026-09-29",
-     "t": "Breach disclosed; a Dutch national has been arrested."
-    }
-   ],
-   "sources": [
-    {
-     "n": "ABC News / GMA",
-     "u": "https://www.goodmorningamerica.com/news/story/pentagon-breach-exposed-sensitive-data-3-million-people-136832909"
-    },
-    {
-     "n": "Fox 11 (TNND)",
-     "u": "https://fox11online.com/news/nation-world/breach-at-the-pentagon-exposed-personal-data-of-millions-of-people-fbi-military-social-security"
-    }
-   ],
-   "region": "North America",
-   "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
-   "countries": [
-    "US"
-   ]
-  },
-  {
    "affected": null,
    "affected_unit": null,
    "affected_q": null,
@@ -5615,7 +5673,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -5850,77 +5909,6 @@
    "topics": [],
    "cves": [],
    "extra": [],
-   "id": "rand-water",
-   "title": "Rand Water hit by IT security incident",
-   "org": "Rand Water",
-   "type": "attack",
-   "gov": true,
-   "sector": "Water",
-   "ci": "Water",
-   "place": "Johannesburg, South Africa",
-   "lat": -26.204,
-   "lon": 28.047,
-   "start": "2026-09-03",
-   "last": "2026-09-04",
-   "status": "recovering",
-   "cause": "malicious",
-   "confidence": "confirmed",
-   "severity": 2,
-   "summary": "South Africa's largest bulk water utility told holders of its listed debt that it was responding to a cybersecurity incident affecting some IT systems, with outside specialists helping investigate. Treasury operations moved to its disaster-recovery environment.",
-   "impact": "Water treatment, quality control and bulk supply running normally, the utility says; no sign of missing funds. Type of attack and attackers not disclosed.",
-   "timeline": [
-    {
-     "d": "2026-09-03",
-     "t": "Rand Water discloses the incident to noteholders."
-    },
-    {
-     "d": "2026-09-04",
-     "t": "ITWeb reports Rand Water is operating in a recovery environment while it assesses the damage."
-    }
-   ],
-   "sources": [
-    {
-     "n": "TechCentral",
-     "u": "https://techcentral.co.za/rand-water-cyberattack/285746/"
-    },
-    {
-     "n": "Engineering News",
-     "u": "https://www.engineeringnews.co.za/article/rand-water-assures-no-water-impact-after-cybersecurity-incident-2026-09-03"
-    },
-    {
-     "n": "ITWeb",
-     "u": "https://www.itweb.co.za/article/hackers-breach-rand-waters-defences/Gb3BwMWaO4ov2k6V"
-    }
-   ],
-   "region": "Africa",
-   "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
-   "countries": [
-    "ZA"
-   ]
-  },
-  {
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
-   "actor": null,
-   "actor_conf": "unknown",
-   "vector": "unknown",
-   "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": null,
-   "topics": [],
-   "cves": [],
-   "extra": [],
    "id": "bitrise",
    "title": "Bitrise takes developer platform offline after break-in",
    "org": "Bitrise",
@@ -5932,8 +5920,8 @@
    "lat": null,
    "lon": null,
    "start": "2026-11-13",
-   "last": "2026-11-13",
-   "status": "investigating",
+   "last": "2026-11-16",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
@@ -5943,12 +5931,24 @@
     {
      "d": "2026-11-13",
      "t": "Platform taken offline; unauthorized access to an internal system confirmed."
+    },
+    {
+     "d": "2026-11-16",
+     "t": "Bitrise says the platform is safe to use and most services are back to normal; exact restoration date not reported."
     }
    ],
    "sources": [
     {
      "n": "IBTimes UK",
      "u": "https://www.ibtimes.co.uk/us-businesses-hit-cyber-incidents-outages-1832974"
+    },
+    {
+     "n": "Bitrise (preliminary review)",
+     "u": "https://bitrise.io/blog/post/the-bitrise-security-incident-preliminary-review-and-recommended-steps"
+    },
+    {
+     "n": "Bitrise status page",
+     "u": "https://status.bitrise.io/"
     }
    ],
    "region": "Global / multi-region",
@@ -5956,7 +5956,8 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "countries": []
+   "countries": [],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -6037,9 +6038,9 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-11-13",
+   "duration_h": 84,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -6063,7 +6064,7 @@
    "lon": 27.562,
    "start": "2026-11-10",
    "last": "2026-11-13",
-   "status": "recovering",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -6081,6 +6082,10 @@
     {
      "d": "2026-11-13",
      "t": "Main services restored; individual customer problems still being worked through."
+    },
+    {
+     "d": "2026-11-13",
+     "t": "ActiveCloud says main services are restored; some individual customer problems remain."
     }
    ],
    "sources": [
@@ -6100,7 +6105,8 @@
    "ai_conf": null,
    "countries": [
     "BY"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -6382,7 +6388,8 @@
    "ai_conf": null,
    "countries": [
     "HK"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -6929,7 +6936,8 @@
    "ai_conf": null,
    "countries": [
     "CH"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -6988,6 +6996,14 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/"
+    },
+    {
+     "n": "Le Monde Informatique",
+     "u": "https://www.lemondeinformatique.fr/actualites/lire-credit-mutual-arkea-victime-d-un-piratage-de-118-meteuro-100910.html"
+    },
+    {
+     "n": "Journal du Geek",
+     "u": "https://www.journaldugeek.com/2026/11/04/une-grande-banque-francaise-piratee-jusqua-118-millions-deuros-partis-en-cryptomonnaies/"
     }
    ],
    "last": "2026-11-07",
@@ -6997,7 +7013,8 @@
    "ai_conf": null,
    "countries": [
     "FR"
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -7880,7 +7897,8 @@
      "u": "https://arunachalobserver.org/2026/11/04/internet-suspended-in-upper-siang-amid-36-hour-bandh-over-sump/"
     }
    ],
-   "last": "2026-11-03"
+   "last": "2026-11-03",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -8030,7 +8048,7 @@
    "actor_conf": "unknown",
    "vector": "supply-chain",
    "vector_detail": "Malicious QBase software update via the vendor's update distribution server (per Der Spiegel/FT).",
-   "restored": null,
+   "restored": "2026-11-13",
    "duration_h": null,
    "duration_q": null,
    "ransom_demanded": null,
@@ -8061,7 +8079,7 @@
    "lon": 11.576,
    "start": "2026-11-13",
    "last": "2026-11-13",
-   "status": "recovering",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -8076,15 +8094,28 @@
     {
      "d": "2026-11-13",
      "t": "Company confirms the attack; reports say Bundeswehr grounded its drones as a precaution."
+    },
+    {
+     "d": "2026-11-13",
+     "t": "Quantum Systems says its whole fleet is back in normal use, including with the Bundeswehr; prosecutors are investigating."
     }
    ],
    "sources": [
     {
      "n": "BleepingComputer",
      "u": "https://bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack"
+    },
+    {
+     "n": "Euronews",
+     "u": "https://de.euronews.com/2026/11/13/bundeswehr-besorgt-nach-cyberangriff-auf-deutschen-drohnen-hersteller-quantum"
+    },
+    {
+     "n": "ms-aktuell",
+     "u": "https://ms-aktuell.de/welt/quantum-systems-cyberangriff-13-11-2026/"
     }
    ],
-   "region": "Europe"
+   "region": "Europe",
+   "checked": "2026-12-01"
   },
   {
    "affected": 50,
@@ -8292,8 +8323,21 @@
     {
      "n": "Gulf Business",
      "u": "https://gulfbusiness.com/en/2026/cybersecurity/landmark-groups-shukran-reports-data-breach-what-customers-should-know/"
+    },
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/business/money/2026/11/11/uaes-landmark-group-probes-data-breach-for-its-shukran-loyalty-programme/"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/business/markets/landmark-groups-shukran-loyalty-members-alerted-after-unauthorised-access-to-customer-information-1.500743661"
+    },
+    {
+     "n": "Khaleej Times",
+     "u": "https://www.khaleejtimes.com/business/shukran-members-personal-data-accessed-in-data-breach-but-card-details-safe"
     }
-   ]
+   ],
+   "checked": "2026-12-01"
   },
   {
    "affected": 32128394,
@@ -9045,7 +9089,8 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-26"
+   "last": "2026-11-26",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -9103,7 +9148,8 @@
     }
    ],
    "region": "Europe",
-   "last": "2026-11-23"
+   "last": "2026-11-23",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -10276,7 +10322,7 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": "Offensive agentic techniques plus an on-path (attacker-in-the-middle) attack on logins",
-   "restored": null,
+   "restored": "2026-11-07",
    "duration_h": null,
    "duration_q": null,
    "ransom_demanded": null,
@@ -10301,7 +10347,7 @@
    "lat": 40.739,
    "lon": -73.992,
    "start": "2026-10-30",
-   "status": "investigating",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -10328,6 +10374,10 @@
     {
      "d": "2026-11-05",
      "t": "Chainalysis begins restoring KYT and Address Screening for customers who supply trusted IPs, then requires password resets and API key rotation; no date for Reactor or Data Solutions. Restoration date not reported."
+    },
+    {
+     "d": "2026-11-07",
+     "t": "Reactor, KYT and Address Screening back online with mandatory credential resets and IP allowlists; Data Solutions follows."
     }
    ],
    "sources": [
@@ -10346,10 +10396,19 @@
     {
      "n": "The Register",
      "u": "https://www.theregister.com/cyber-crime/2026/11/05/october-crypto-tracker-hack-access-cracked-law-enforcement-tokens-packed/5307852"
+    },
+    {
+     "n": "Chainalysis update",
+     "u": "https://www.chainalysis.com/?p=30807"
+    },
+    {
+     "n": "Cryptopolitan",
+     "u": "https://www.cryptopolitan.com/chainalysis-reopens-compliance-tools-after-breach-exposed-all-users-login-data/"
     }
    ],
    "region": "North America",
-   "last": "2026-11-05"
+   "last": "2026-11-07",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -10386,7 +10445,7 @@
    "lat": 35.087,
    "lon": -106.618,
    "start": "2026-10-26",
-   "status": "investigating",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
@@ -10408,6 +10467,10 @@
     {
      "d": "2026-10-28",
      "t": "UNM says it hasn't made concessions to the hackers, is still waiting to learn whether patient data was taken, and the FBI is doing a forensic analysis; some staff still told not to turn on computers."
+    },
+    {
+     "d": "2026-10-28",
+     "t": "Clinics resume scheduled appointments and procedures on Oct 27; HIPAA Journal and Help Net Security report systems coming back."
     }
    ],
    "sources": [
@@ -10426,10 +10489,15 @@
     {
      "n": "Albuquerque Journal via Yahoo News",
      "u": "https://www.yahoo.com/news/us/articles/unm-health-not-made-concessions-030300125.html"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://helpnetsecurity.com/2026/10/27/university-of-new-mexico-hospitals-cyberattack"
     }
    ],
    "region": "North America",
-   "last": "2026-10-28"
+   "last": "2026-10-28",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -10629,7 +10697,8 @@
     }
    ],
    "region": "Latin America & Caribbean",
-   "last": "2026-11-03"
+   "last": "2026-11-03",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -10927,7 +10996,8 @@
     }
    ],
    "region": "Europe",
-   "last": "2026-11-23"
+   "last": "2026-11-23",
+   "checked": "2026-12-01"
   },
   {
    "affected": null,
@@ -13408,7 +13478,8 @@
      "u": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "checked": "2026-12-01"
   },
   {
    "affected": 177789,
@@ -13672,7 +13743,8 @@
      "u": "https://www.volksstimme.de/panorama/nach-it-angriff-in-wittenberg-versorgung-wiederhergestellt-4358944"
     }
    ],
-   "last": "2026-11-19"
+   "last": "2026-11-19",
+   "checked": "2026-12-01"
   },
   {
    "gov": false,
@@ -14301,7 +14373,8 @@
     }
    ],
    "region": "Latin America & Caribbean",
-   "last": "2026-11-04"
+   "last": "2026-11-04",
+   "checked": "2026-12-01"
   },
   {
    "gov": false,
@@ -14443,7 +14516,8 @@
     }
    ],
    "region": "Europe",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "checked": "2026-12-01"
   },
   {
    "id": "rsa-alabama-cyberattack",
@@ -16035,158 +16109,6 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "id": "tigray-telecom-blackout-sep2026",
-   "title": "Phone and internet networks cut in Ethiopia's Tigray region",
-   "org": "Ethio telecom and Safaricom Ethiopia (Tigray)",
-   "type": "outage",
-   "gov": true,
-   "sector": "Telecommunications",
-   "ci": "Communications",
-   "region": "Africa",
-   "countries": [
-    "ET"
-   ],
-   "place": "Tigray region (pinned at Ethio telecom, Addis Ababa)",
-   "lat": 9.03,
-   "lon": 38.74,
-   "start": "2026-09-24",
-   "last": "2026-09-25",
-   "status": "ongoing",
-   "cause": "government",
-   "confidence": "confirmed",
-   "severity": 3,
-   "summary": "Phone and internet service failed across Tigray as fighting broke out between federal forces and Tigrayan forces. NetBlocks confirmed a subnational disruption. Four people told Reuters the TPLF ordered both operators to cut service; that attribution is unconfirmed.",
-   "impact": "Mobile money and banking access cut off for Tigray residents; the UN rights chief called the interruptions deeply troubling. No restoration has been reported in the sources found.",
-   "timeline": [
-    {
-     "d": "2026-09-24",
-     "t": "Ethio telecom stops working late in the day, residents say.",
-     "approx": true
-    },
-    {
-     "d": "2026-09-25",
-     "t": "NetBlocks confirms the disruption; Reuters and AFP report near-total loss of connectivity."
-    }
-   ],
-   "sources": [
-    {
-     "n": "Reuters via The Star",
-     "u": "https://www.thestar.com.my/news/world/2026/09/25/internet-and-phone-network-disrupted-in-ethiopia039s-war-hit-tigray-region"
-    },
-    {
-     "n": "Reuters via bdnews24 (NetBlocks)",
-     "u": "https://bdnews24.com/world/africa/pgx4d3q2by"
-    },
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/news/2026/9/25/fighting-in-northern-ethiopia-spurs-fears-of-blackout-and-blockade"
-    },
-    {
-     "n": "AFP via eNCA",
-     "u": "https://www.enca.com/news/internet-disrupted-ethiopia-conflict-rages"
-    }
-   ]
-  },
-  {
-   "extra": [],
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
-   "actor": "RansomHouse",
-   "actor_conf": "official",
-   "vector": "unknown",
-   "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": null,
-   "topics": [
-    "ransomware"
-   ],
-   "cves": [],
-   "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
-   "id": "namibia-modva-ransomhouse",
-   "title": "Namibia confirms intrusion at defence ministry network",
-   "org": "Ministry of Defence and Veterans Affairs",
-   "type": "attack",
-   "gov": true,
-   "sector": "Defense",
-   "ci": "Government",
-   "region": "Africa",
-   "countries": [
-    "NA"
-   ],
-   "place": "Windhoek, Namibia",
-   "lat": -22.56,
-   "lon": 17.08,
-   "start": "2026-09-18",
-   "last": "2026-09-21",
-   "status": "investigating",
-   "cause": "malicious",
-   "confidence": "confirmed",
-   "severity": 2,
-   "summary": "Namibia's national CSIRT confirmed unauthorised activity in the ministry's network and linked it to RansomHouse, which had listed the victim on its leak site as the Namibian Defence Force. The minister said staff were having trouble reaching some information.",
-   "impact": "Scope not disclosed. Confirmed access to a ministry network does not show that military operational systems were reached.",
-   "timeline": [
-    {
-     "d": "2026-09-18",
-     "t": "NAM-CSIRT confirms unauthorised activity on the ministry network.",
-     "approx": true
-    },
-    {
-     "d": "2026-09-21",
-     "t": "The Register reports the RansomHouse listing; opposition parties demand details."
-    }
-   ],
-   "sources": [
-    {
-     "n": "The Namibian",
-     "u": "https://www.namibian.com.na/cyber-team-confirms-ndf-hack/"
-    },
-    {
-     "n": "The Register",
-     "u": "https://theregister.com/cyber-crime/2026/09/21/ransomhouse-picks-a-fight-with-namibias-defense-establishment/5297816"
-    },
-    {
-     "n": "The Namibian (defence minister)",
-     "u": "https://www.namibian.com.na/hackers-hit-ndf-ransomhouse-threatens-state-secrets/"
-    }
-   ]
-  },
-  {
-   "extra": [],
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
-   "actor": null,
-   "actor_conf": "unknown",
-   "vector": "unknown",
-   "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": null,
-   "topics": [
-    "shutdown"
-   ],
-   "cves": [],
-   "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
    "id": "iraq-exam-shutdowns-2026",
    "title": "Iraq cuts the internet nationwide during school exams",
    "org": "Government of Iraq",
@@ -16247,9 +16169,9 @@
    "actor_conf": "claimed",
    "vector": "physical",
    "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-10-25",
+   "duration_h": 360,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -16278,7 +16200,7 @@
    "lon": 46.699,
    "start": "2026-10-10",
    "last": "2026-10-25",
-   "status": "recovering",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
@@ -16296,6 +16218,10 @@
     {
      "d": "2026-10-25",
      "t": "Flights resume from Terminals 1 and 2 for national carriers."
+    },
+    {
+     "d": "2026-10-25",
+     "t": "Scheduled flights resume from Terminals 1 and 2 after about two weeks; some foreign carriers keep suspensions."
     }
    ],
    "sources": [
@@ -16315,70 +16241,8 @@
      "n": "Egypt Today",
      "u": "https://www.egypttoday.com/Article/1/149963/EgyptAir-suspends-flights-to-Riyadh-after-airport-attack"
     }
-   ]
-  },
-  {
-   "extra": [],
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
-   "actor": "WallStreet",
-   "actor_conf": "claimed",
-   "vector": "unknown",
-   "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": null,
-   "topics": [],
-   "cves": [],
-   "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
-   "id": "crcc-sama-saudi-wallstreet",
-   "title": "Hackers claim 1.5 million files from Saudi World Cup builder",
-   "org": "China Railway Construction Corp / Sama Construction consortium",
-   "type": "breach",
-   "gov": false,
-   "sector": "Construction",
-   "ci": null,
-   "region": "Middle East",
-   "countries": [
-    "SA"
    ],
-   "place": "Riyadh, Saudi Arabia",
-   "lat": 24.71,
-   "lon": 46.68,
-   "start": "2026-10-03",
-   "last": "2026-10-07",
-   "status": "investigating",
-   "cause": "malicious",
-   "confidence": "reported",
-   "severity": 2,
-   "summary": "The UAE firm Hackmanac attributed the Oct 3 intrusion to a group called WallStreet, which is said to have taken more than 1.5 million files from a consortium building 2034 World Cup facilities. The company has not responded and Saudi Arabia's cyber council declined to comment.",
-   "impact": "Not confirmed by the company. Contents of the files have not been described by the company or officials.",
-   "timeline": [
-    {
-     "d": "2026-10-03",
-     "t": "Consortium said to be compromised."
-    },
-    {
-     "d": "2026-10-07",
-     "t": "The National reports Hackmanac attribution; no response from the company."
-    }
-   ],
-   "sources": [
-    {
-     "n": "The National",
-     "u": "https://www.thenationalnews.com/future/technology/2026/10/06/hackers-saudi-arabia-cyberattack-world-cup/"
-    }
-   ]
+   "checked": "2026-12-01"
   },
   {
    "affected": null,

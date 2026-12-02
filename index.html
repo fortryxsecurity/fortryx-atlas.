@@ -376,7 +376,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
             <div class="dlHd">Download this view</div>
             <button type="button" role="menuitem" id="dlPdf"><b>PDF report</b><small>Readable table with clickable sources</small></button>
             <button type="button" role="menuitem" id="dlCsv"><b>CSV spreadsheet</b><small>Every field, for Excel or analysis</small></button>
-            <p id="dlNote">Exports the incidents shown in the log, with your filters, search and time range. Please credit Fortryx Threat Atlas when you use this data.</p>
+            <p id="dlNote">Exports the incidents shown in the log, with your filters, search and time range. Licensed CC BY-NC 4.0: free to share and reuse with credit to Fortryx Threat Atlas; commercial use needs permission.</p>
           </div></div></div>
       <button class="ftog" id="ftog" aria-expanded="false" aria-controls="filters"><span>Filters &amp; search</span><small id="ftogSum"></small></button>
       <div class="filters" id="filters">
@@ -426,6 +426,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
     <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
     <div><h3>Confidence and severity</h3><p>Confidence: three bars means confirmed by the organization or officials, two means reported by a single outlet or unnamed sources, one means claimed only by the attackers.</p><p>Severity: one bar is local, two is a major organization or region, three is national, global or millions of people. Critical-infrastructure tags follow the US CISA sector list, applied worldwide.</p></div>
     <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p></div>
+    <div><h3>Using this data</h3><p>The atlas data (incident summaries, timelines, fields and the downloads) is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)</a>. You can share and adapt it for free, including in news reporting, research, teaching and internal security work, as long as you credit "Fortryx Threat Atlas" with a link to fortryx.io and don't use it commercially.</p><p>Commercial use, such as putting it in a product, feed or service you sell, needs permission first: get in touch through <a href="https://fortryx.io" target="_blank" rel="noopener">fortryx.io</a>. The licence covers Fortryx's own work only. Linked articles belong to their publishers, and the Fortryx name and logo aren't licensed.</p></div>
     </div>
   </section>
   <section class="panel" id="legal">
@@ -439,7 +440,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
   </section>
 </div></main>
 <div class="toast" id="toast" aria-live="polite"></div>
-<footer class="foot gut"><div class="inner"><span>© Fortryx · Fortryx Threat Atlas · compiled from public sources, which every entry links to · not legal or security advice · <button class="linkbtn" id="toLegal2">Disclaimer and corrections</button></span><b><a href="https://fortryx.io" target="_blank" rel="noopener">fortryx.io</a></b></div></footer>
+<footer class="foot gut"><div class="inner"><span>© Fortryx · Fortryx Threat Atlas · compiled from public sources, which every entry links to · data licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">CC BY-NC 4.0</a> · not legal or security advice · <button class="linkbtn" id="toLegal2">Disclaimer and corrections</button></span><b><a href="https://fortryx.io" target="_blank" rel="noopener">fortryx.io</a></b></div></footer>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script>
@@ -556,7 +557,7 @@ function expFilters(){const f={time_range:S.range==="0"?"all time":S.range==="t"
 function dlNote(t){const n=$("dlNote");if(n)n.textContent=t}
 async function dlBlob(blob,name){
   let ns=null;try{if(window.claude&&typeof claude.use==="function")ns=await claude.use("downloads")}catch(e){}
-  if(ns){try{await ns.save({filename:name,data:blob});dlNote("Saved "+name+". Please credit Fortryx Threat Atlas when you use this data.")}catch(e){const c=e&&e.code;if(c==="declined")return;dlNote(c==="rate_limited"?"A download is already waiting for you to confirm.":c==="host_unavailable"?"This app can't save files. Open the atlas in a browser to download.":"Download isn't available here right now.")}return}
+  if(ns){try{await ns.save({filename:name,data:blob});dlNote("Saved "+name+". Licensed CC BY-NC 4.0: free to share and reuse with credit to Fortryx Threat Atlas; commercial use needs permission.")}catch(e){const c=e&&e.code;if(c==="declined")return;dlNote(c==="rate_limited"?"A download is already waiting for you to confirm.":c==="host_unavailable"?"This app can't save files. Open the atlas in a browser to download.":"Download isn't available here right now.")}return}
   if(window.top!==window&&window.claude){dlNote("Download isn't available in this view.");return}
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
 const PDF_LIBS=["https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js","https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"];
@@ -581,7 +582,8 @@ async function dlPdf(){
     doc.text(pdfTxt(`${VIEW.length} incidents - ${rangeLabel()} - exported ${stamp}${upd?` - data updated ${upd}`:""}`),M,66);
     let y=78;if(extra.length){doc.text(pdfTxt("Filters: "+extra.join("; ")),M,y,{maxWidth:W-2*M});y+=12}
     doc.setFontSize(7.5);doc.setTextColor(107,114,128);
-    doc.text("Compiled from public reporting. Details can change as stories develop; check the cited sources before relying on a figure. Being listed doesn't mean an organization was at fault.",M,y,{maxWidth:W-2*M});y+=12;
+    doc.text("Compiled from public reporting. Details can change as stories develop; check the cited sources before relying on a figure. Being listed doesn't mean an organization was at fault.",M,y,{maxWidth:W-2*M});y+=10;
+    doc.text("Data licence: CC BY-NC 4.0 (creativecommons.org/licenses/by-nc/4.0). Free to share and adapt with credit to Fortryx Threat Atlas; commercial use needs written permission from Fortryx (fortryx.io).",M,y,{maxWidth:W-2*M});y+=12;
     const rowsOf=VIEW.slice();
     const body=rowsOf.map(i=>{const src=(i.sources||[]).map(s=>s.n).join("\n");
       const who=[i.org,i.place].filter(Boolean).join("\n")+(ctryOf(i).length?`\n${ctryOf(i).join(", ")}`:"");
@@ -600,7 +602,7 @@ async function dlPdf(){
           for(const s of it.sources||[]){const n=doc.splitTextToSize(pdfTxt(s.n),w).length;if(/^https:\/\//.test(s.u||""))doc.link(d.cell.x+pl,yy,w,n*lh,{url:s.u});yy+=n*lh}}},
       didDrawPage:d=>{doc.setFont("helvetica","normal");doc.setFontSize(7);doc.setTextColor(107,114,128);
         if(d.pageNumber>1){doc.setFillColor(242,106,10);doc.rect(0,0,W,3,"F");doc.text(pdfTxt(`Fortryx Threat Atlas - Incident report - ${rangeLabel()} - exported ${stamp}`),M,26)}
-        doc.text(pdfTxt(`Fortryx Threat Atlas - fortryx.io - Please credit Fortryx Threat Atlas when you use this data.`),M,H-18);
+        doc.text(pdfTxt(`Fortryx Threat Atlas - fortryx.io - CC BY-NC 4.0: credit Fortryx Threat Atlas; no commercial use without permission.`),M,H-18);
         doc.text(`Page ${d.pageNumber} of {total}`,W-M,H-18,{align:"right"})}});
     doc.putTotalPages("{total}");
     doc.setProperties({title:"Fortryx Threat Atlas - Incident report",subject:rangeLabel(),author:"Fortryx",creator:"Fortryx Threat Atlas"});
@@ -609,7 +611,7 @@ async function dlPdf(){
   finally{btn.disabled=false;lb.textContent=lbl}
 }
 function csvCell(v){if(v==null)return "";if(Array.isArray(v))v=v.map(x=>typeof x==="object"&&x?x.url||x.name||"":x).join(" | ");else if(typeof v==="object")v=JSON.stringify(v);let t=String(v);if(typeof v==="string"&&/^[=+\-@\t\r]/.test(t))t="'"+t;return /[",\r\n]/.test(t)?`"${t.replace(/"/g,'""')}"`:t}
-function dlCsv(){const rows=expRows(),cols=[...EXP_COLS,"archived"];const lines=[cols.join(","),...rows.map(r=>cols.map(c=>csvCell(r[c])).join(","))];dlBlob(new Blob(["﻿"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}),expName("csv"))}
+function dlCsv(){const rows=expRows(),cols=[...EXP_COLS,"archived","licence"];const LC="CC BY-NC 4.0 - credit Fortryx Threat Atlas (fortryx.io); commercial use needs permission";const lines=[cols.join(","),...rows.map(r=>cols.map(c=>csvCell(c==="licence"?LC:r[c])).join(","))];dlBlob(new Blob(["﻿"+lines.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}),expName("csv"))}
 function drawList(){
   const byNew=(a,b)=>(b.last||b.start).localeCompare(a.last||a.start)||b.severity-a.severity;
   const money=i=>Math.max(i.cost_usd||0,i.ransom_paid||0,i.ransom_demanded||0);
@@ -876,7 +878,7 @@ $("range").addEventListener("change",e=>{S.range=e.target.value;refresh()});
 $("zin").onclick=()=>d3.select("#map").transition().call(zoomer.scaleBy,1.6);
 $("zout").onclick=()=>d3.select("#map").transition().call(zoomer.scaleBy,1/1.6);
 $("zreset").onclick=()=>d3.select("#map").transition().call(zoomer.transform,d3.zoomIdentity);
-const dlOpen=o=>{$("dlMenu").hidden=!o;$("dlBtn").setAttribute("aria-expanded",String(o));if(o){dlNote(`Exports the ${VIEW.length} incident${VIEW.length===1?"":"s"} shown in the log, with your filters, search and time range. Please credit Fortryx Threat Atlas when you use this data.`);$("dlPdf").focus()}};
+const dlOpen=o=>{$("dlMenu").hidden=!o;$("dlBtn").setAttribute("aria-expanded",String(o));if(o){dlNote(`Exports the ${VIEW.length} incident${VIEW.length===1?"":"s"} shown in the log, with your filters, search and time range. Licensed CC BY-NC 4.0: free to share and reuse with credit to Fortryx Threat Atlas; commercial use needs permission.`);$("dlPdf").focus()}};
 $("dlBtn").onclick=e=>{e.stopPropagation();dlOpen($("dlMenu").hidden)};
 $("dlMenu").addEventListener("click",e=>e.stopPropagation());
 document.addEventListener("click",()=>{if(!$("dlMenu").hidden)dlOpen(false)});

@@ -5596,6 +5596,374 @@
    "countries": [
     "NG"
    ]
+  },
+  {
+   "affected": 2760000,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": "A Dutch national (arrested)",
+   "actor_conf": "official",
+   "vector": "vulnerability",
+   "vector_detail": "Unspecified vulnerability, fixed after discovery",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Suspect arrested.",
+   "topics": [],
+   "cves": [],
+   "extra": [],
+   "id": "dmdc-pentagon",
+   "title": "Pentagon personnel database breach exposes about 3 million people",
+   "org": "Defense Manpower Data Center (DoD)",
+   "type": "breach",
+   "gov": true,
+   "sector": "Defense",
+   "ci": "Defense",
+   "place": "Alexandria, Virginia, US",
+   "lat": 38.805,
+   "lon": -77.047,
+   "start": "2026-09-29",
+   "last": "2026-09-29",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "A defense official told ABC News that a small number of unauthorized users accessed personal data in the Defense Manpower Data Center, the Pentagon's main store of personnel records, between October 2025 and July 2026. The center says it fixed the vulnerability once found. A Dutch national was arrested.",
+   "impact": "About 2.76 million living people and 294,000 deceased people; Social Security numbers and job details exposed.",
+   "timeline": [
+    {
+     "d": "2025-10-01",
+     "t": "Unauthorized access begins (runs to July 2026).",
+     "approx": true
+    },
+    {
+     "d": "2026-09-29",
+     "t": "Breach disclosed; a Dutch national has been arrested."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ABC News / GMA",
+     "u": "https://www.goodmorningamerica.com/news/story/pentagon-breach-exposed-sensitive-data-3-million-people-136832909"
+    },
+    {
+     "n": "Fox 11 (TNND)",
+     "u": "https://fox11online.com/news/nation-world/breach-at-the-pentagon-exposed-personal-data-of-millions-of-people-fbi-military-social-security"
+    },
+    {
+     "n": "ABC News",
+     "u": "https://abc7ny.com/story/pentagon-news-breach-exposed-sensitive-data-3-million-people/19888280/"
+    }
+   ],
+   "region": "North America",
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ],
+   "archived": "2026-12-01",
+   "archive_note": "No further public reports after 2026-09-29; moved from the live map on 2026-12-01."
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "WallStreet",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "crcc-sama-saudi-wallstreet",
+   "title": "Hackers claim 1.5 million files from Saudi World Cup builder",
+   "org": "China Railway Construction Corp / Sama Construction consortium",
+   "type": "breach",
+   "gov": false,
+   "sector": "Construction",
+   "ci": null,
+   "region": "Middle East",
+   "countries": [
+    "SA"
+   ],
+   "place": "Riyadh, Saudi Arabia",
+   "lat": 24.71,
+   "lon": 46.68,
+   "start": "2026-10-03",
+   "last": "2026-10-07",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "The UAE firm Hackmanac attributed the Oct 3 intrusion to a group called WallStreet, which is said to have taken more than 1.5 million files from a consortium building 2034 World Cup facilities. The company has not responded and Saudi Arabia's cyber council declined to comment.",
+   "impact": "Not confirmed by the company. Contents of the files have not been described by the company or officials.",
+   "timeline": [
+    {
+     "d": "2026-10-03",
+     "t": "Consortium said to be compromised."
+    },
+    {
+     "d": "2026-10-07",
+     "t": "The National reports Hackmanac attribution; no response from the company."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The National",
+     "u": "https://www.thenationalnews.com/future/technology/2026/10/06/hackers-saudi-arabia-cyberattack-world-cup/"
+    }
+   ],
+   "archived": "2026-12-01",
+   "archive_note": "No further public reports after 2026-10-07; moved from the live map on 2026-12-01."
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "RansomHouse",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "namibia-modva-ransomhouse",
+   "title": "Namibia confirms intrusion at defence ministry network",
+   "org": "Ministry of Defence and Veterans Affairs",
+   "type": "attack",
+   "gov": true,
+   "sector": "Defense",
+   "ci": "Government",
+   "region": "Africa",
+   "countries": [
+    "NA"
+   ],
+   "place": "Windhoek, Namibia",
+   "lat": -22.56,
+   "lon": 17.08,
+   "start": "2026-09-18",
+   "last": "2026-09-21",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Namibia's national CSIRT confirmed unauthorised activity in the ministry's network and linked it to RansomHouse, which had listed the victim on its leak site as the Namibian Defence Force. The minister said staff were having trouble reaching some information.",
+   "impact": "Scope not disclosed. Confirmed access to a ministry network does not show that military operational systems were reached.",
+   "timeline": [
+    {
+     "d": "2026-09-18",
+     "t": "NAM-CSIRT confirms unauthorised activity on the ministry network.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-21",
+     "t": "The Register reports the RansomHouse listing; opposition parties demand details."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Namibian",
+     "u": "https://www.namibian.com.na/cyber-team-confirms-ndf-hack/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://theregister.com/cyber-crime/2026/09/21/ransomhouse-picks-a-fight-with-namibias-defense-establishment/5297816"
+    },
+    {
+     "n": "The Namibian (defence minister)",
+     "u": "https://www.namibian.com.na/hackers-hit-ndf-ransomhouse-threatens-state-secrets/"
+    }
+   ],
+   "archived": "2026-12-01",
+   "archive_note": "No further public reports after 2026-09-21; moved from the live map on 2026-12-01."
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "extra": [],
+   "id": "rand-water",
+   "title": "Rand Water hit by IT security incident",
+   "org": "Rand Water",
+   "type": "attack",
+   "gov": true,
+   "sector": "Water",
+   "ci": "Water",
+   "place": "Johannesburg, South Africa",
+   "lat": -26.204,
+   "lon": 28.047,
+   "start": "2026-09-03",
+   "last": "2026-09-04",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "South Africa's largest bulk water utility told holders of its listed debt that it was responding to a cybersecurity incident affecting some IT systems, with outside specialists helping investigate. Treasury operations moved to its disaster-recovery environment.",
+   "impact": "Water treatment, quality control and bulk supply running normally, the utility says; no sign of missing funds. Type of attack and attackers not disclosed.",
+   "timeline": [
+    {
+     "d": "2026-09-03",
+     "t": "Rand Water discloses the incident to noteholders."
+    },
+    {
+     "d": "2026-09-04",
+     "t": "ITWeb reports Rand Water is operating in a recovery environment while it assesses the damage."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCentral",
+     "u": "https://techcentral.co.za/rand-water-cyberattack/285746/"
+    },
+    {
+     "n": "Engineering News",
+     "u": "https://www.engineeringnews.co.za/article/rand-water-assures-no-water-impact-after-cybersecurity-incident-2026-09-03"
+    },
+    {
+     "n": "ITWeb",
+     "u": "https://www.itweb.co.za/article/hackers-breach-rand-waters-defences/Gb3BwMWaO4ov2k6V"
+    }
+   ],
+   "region": "Africa",
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "ZA"
+   ],
+   "archived": "2026-12-01",
+   "archive_note": "No further public reports after 2026-09-04; moved from the live map on 2026-12-01."
+  },
+  {
+   "extra": [],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "shutdown"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "tigray-telecom-blackout-sep2026",
+   "title": "Phone and internet networks cut in Ethiopia's Tigray region",
+   "org": "Ethio telecom and Safaricom Ethiopia (Tigray)",
+   "type": "outage",
+   "gov": true,
+   "sector": "Telecommunications",
+   "ci": "Communications",
+   "region": "Africa",
+   "countries": [
+    "ET"
+   ],
+   "place": "Tigray region (pinned at Ethio telecom, Addis Ababa)",
+   "lat": 9.03,
+   "lon": 38.74,
+   "start": "2026-09-24",
+   "last": "2026-09-25",
+   "status": "ongoing",
+   "cause": "government",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Phone and internet service failed across Tigray as fighting broke out between federal forces and Tigrayan forces. NetBlocks confirmed a subnational disruption. Four people told Reuters the TPLF ordered both operators to cut service; that attribution is unconfirmed.",
+   "impact": "Mobile money and banking access cut off for Tigray residents; the UN rights chief called the interruptions deeply troubling. No restoration has been reported in the sources found.",
+   "timeline": [
+    {
+     "d": "2026-09-24",
+     "t": "Ethio telecom stops working late in the day, residents say.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-25",
+     "t": "NetBlocks confirms the disruption; Reuters and AFP report near-total loss of connectivity."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Reuters via The Star",
+     "u": "https://www.thestar.com.my/news/world/2026/09/25/internet-and-phone-network-disrupted-in-ethiopia039s-war-hit-tigray-region"
+    },
+    {
+     "n": "Reuters via bdnews24 (NetBlocks)",
+     "u": "https://bdnews24.com/world/africa/pgx4d3q2by"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/9/25/fighting-in-northern-ethiopia-spurs-fears-of-blackout-and-blockade"
+    },
+    {
+     "n": "AFP via eNCA",
+     "u": "https://www.enca.com/news/internet-disrupted-ethiopia-conflict-rages"
+    }
+   ],
+   "archived": "2026-12-01",
+   "archive_note": "No further public reports after 2026-09-25; moved from the live map on 2026-12-01."
   }
  ]
 }
