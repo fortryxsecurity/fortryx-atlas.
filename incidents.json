@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:20:57-05:00",
+ "updated": "2026-12-02T14:21:06-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -6899,6 +6899,10 @@
     {
      "d": "2026-11-29",
      "t": "College Board tells ABC News its preliminary findings point to \"sophisticated AI tools\" and that a spokesperson says the attack has the \"markings\" of ARTEX or another agentic AI attack framework. The FBI is involved. The CSS Profile financial-aid portal is still unavailable Sunday night; no count of affected users given, and no evidence test scores or content were accessed."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "SecurityWeek and Infosecurity Magazine report that the intrusion reached the systems used to create new accounts and to submit CSS Profile financial-aid applications. College Board has paused new registrations, taken the CSS Profile offline and disabled the accounts involved in the unauthorized activity; existing accounts still work with reduced functionality. The organisation says a small portion of its user base is affected but gives no number, and says there is no sign SAT or AP test content or scores were reached. It has not said whether financial-aid documents were viewed. A separate breach at a third-party vendor holding submitted financial-aid information is believed to be connected. No group has claimed the attack or contacted College Board. With aid deadlines close, students risk delays and security specialists expect phishing that impersonates College Board or colleges."
     }
    ],
    "sources": [
@@ -6909,9 +6913,17 @@
     {
      "n": "ABC News",
      "u": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/"
     }
    ],
-   "last": "2026-11-29",
+   "last": "2026-12-01",
    "hospital": false,
    "ai": "attacker",
    "ai_detail": "College Board says attackers used sophisticated AI tools to find the sign-up flaw; a spokesperson says it bears the markings of ARTEX or another agentic AI attack framework.",
@@ -6955,21 +6967,37 @@
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
-   "summary": "Users of pCloud Pass got alerts about an unknown device logging in, some despite having two-factor authentication. pCloud confirmed a small number of users' email addresses were exposed and login attempts were made, and says the attack was quickly contained.",
+   "summary": "Users of pCloud Pass got alerts about an unknown device logging in, some despite having two-factor authentication. pCloud confirmed a small number of users' email addresses were exposed and login attempts were made, and says the attack was quickly contained. A later notification said the attackers could also reach fully encrypted copies of Pass data, while master passwords were unaffected.",
    "impact": "pCloud says stored passwords and notes are safe because they are encrypted on the device; it hasn't said whether encrypted vaults were accessed. Its cloud storage service was not affected.",
    "timeline": [
     {
      "d": "2026-11-27",
      "t": "pCloud confirms Pass users' emails were exposed and login attempts made after users report suspicious login alerts."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "A follow-up notification to users says the attackers could reach email addresses and fully encrypted copies of pCloud Pass data. pCloud says master passwords were not affected and that only pCloud Pass was targeted, with no other pCloud storage services involved, but has not said whether any of the encrypted data was downloaded. It advises enabling two-factor authentication for Pass, or setting it up again in an authenticator app and saving fresh backup codes, and warns users to watch for phishing aimed at the exposed addresses. Neither the attacker nor the way in has been identified."
     }
    ],
    "sources": [
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+    },
+    {
+     "n": "BleepingComputer (encrypted vaults accessed)",
+     "u": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/"
+    },
+    {
+     "n": "heise online",
+     "u": "https://heise.de/en/news/pCloud-reports-successful-attack-on-pCloud-Pass-11544361.html"
     }
    ],
-   "last": "2026-11-27",
+   "last": "2026-11-30",
    "hospital": false,
    "ai": null,
    "ai_detail": null,
@@ -16988,7 +17016,7 @@
    "actor": "Russian armed forces",
    "actor_conf": "official",
    "summary": "Russia keeps hitting Ukraine's power plants and high-voltage substations with waves of attack drones, often alongside missiles, as winter sets in. Grid operator Ukrenergo has had to order emergency and scheduled blackouts across much of the country.",
-   "impact": "Outages hit many regions at once, Kyiv included. Ukrenergo estimates about 40% of its substations have been damaged, and Deputy Energy Minister Artem Nekrasov said Russia hit the energy, oil and gas sectors 79 times in the last week of November alone. Repeated strikes and air-raid alerts keep slowing repairs.",
+   "impact": "Outages hit many regions at once, Kyiv included. Ukrenergo estimates about 40% of its substations have been damaged, and Deputy Energy Minister Artem Nekrasov said Russia hit the energy, oil and gas sectors 79 times in the last week of November alone. Repeated strikes and air-raid alerts keep slowing repairs. On Dec 2 all ground-based electric transport in Kyiv was suspended and eleven hospitals in the capital switched to autonomous power.",
    "timeline": [
     {
      "d": "2026-10-01",
@@ -17017,6 +17045,10 @@
     {
      "d": "2026-12-02",
      "t": "Further strikes over Dec 1–2 damage energy infrastructure and leave parts of Dnipropetrovsk, Zaporizhzhia, Kirovohrad, Odesa, Sumy, Kharkiv, Cherkasy and Chernihiv regions without power; repair crews are slowed by continued attacks."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Ukrenergo imposes emergency cuts in Kyiv city and parts of Kyiv region, including the Vyshhorod and Bucha districts, suspending the hourly outage timetables. The Kyiv City State Administration halts all ground-based electric transport in the capital, with buses replacing trams and trolleybuses and longer intervals on the metro because of voltage fluctuations; eleven hospitals switch to autonomous power. One Kyiv outlet puts the day's scheduled outage windows at 16 to 19.5 hours depending on the group. Ukraine's Air Force says Russia launched 105 drones from the evening of Dec 1, of which 76 were downed or suppressed, with hits recorded at 16 locations. Ukrenergo says it will return to scheduled restrictions once the system allows."
     }
    ],
    "sources": [
@@ -17055,6 +17087,22 @@
     {
      "n": "h.ua (Dec 1–2 strikes, eight regions)",
      "u": "https://en.h.ua/2026/12/02/russian-strikes-disrupt-ukraine-power-grid"
+    },
+    {
+     "n": "The New Voice of Ukraine (emergency blackouts, Kyiv and region)",
+     "u": "https://english.nv.ua/nation/authorities-impose-emergency-blackouts-in-kyiv-and-surrounding-region-50664422.html"
+    },
+    {
+     "n": "ua.news (Kyiv and Kyiv region emergency outages)",
+     "u": "https://ua.news/en/capital/kiyiv-i-chastinu-kiyivshchini-okhopili-avariini-vidkliuchennia-svitla"
+    },
+    {
+     "n": "Sud.ua (Kyiv outage windows, Dec 2)",
+     "u": "https://sud.ua/en/news/ukraine/379208-195-hodyny-bez-elektryky-iaka-sytuatsiia-z-vidkliuchenniamy-svitla-u-kyievi-2-hrudnia"
+    },
+    {
+     "n": "Yahoo News (deaths and power cuts, drone counts)",
+     "u": "https://www.yahoo.com/news/world/articles/deaths-power-cuts-ukraine-fresh-153349724.html"
     }
    ]
   },
@@ -17112,7 +17160,7 @@
     ]
    ],
    "start": "2026-10-16",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17152,6 +17200,10 @@
     {
      "d": "2026-12-01",
      "t": "A Reuters analysis of Rosaviatsiya data finds authorities have restricted operations at at least one of Moscow’s three main airports almost 280 times during 2026, with restrictions becoming markedly more frequent after July. Takeoffs and landings at Sheremetyevo, Vnukovo and Domodedovo fell 3.6% in the first 11 months of the year against the same period in 2025. Rosaviatsiya cites only flight safety in its own notices."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Overnight into Dec 2 Rosaviatsiya restricts arrivals and departures at all three main Moscow airports. Mayor Sergei Sobyanin says 412 drones flew toward the Moscow region from the evening of Dec 1; Russian accounts of how many were shot down over the capital vary between about 70 and 124, and the Defence Ministry separately claims 852 drones were downed across the country in one night - claims that cannot be independently checked. A Rosaviatsiya log compiled by Airports.ru puts the restrictions at 11 hours 4 minutes at Vnukovo and 6 hours 55 minutes at Domodedovo, with Sheremetyevo also restricted; all were lifted by morning."
     }
    ],
    "sources": [
@@ -17182,6 +17234,10 @@
     {
      "n": "Reuters via TVP World",
      "u": "https://tvpworld.com/96805195/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
+    },
+    {
+     "n": "UNN (Moscow drone attack, three airports restricted)",
+     "u": "https://unn.ua/en/news/moscow-authorities-reported-a-massive-drone-attack-and-restricted-operations-at-three-airports"
     }
    ]
   },
@@ -17407,9 +17463,9 @@
    ],
    "title": "Drone strike wrecks Aroma power station in eastern Sudan",
    "org": "Aroma transformer station (Kassala State)",
-   "place": "Aroma, Kassala State, Sudan",
-   "lat": 15.82,
-   "lon": 36.14,
+   "place": "Aroma, Kassala State, Sudan (pinned to Khartoum, the national capital, because the Kassala site falls inside the Middle East region box)",
+   "lat": 15.5007,
+   "lon": 32.5599,
    "countries": [
     "SD"
    ],
@@ -17442,6 +17498,13 @@
      "n": "Al Jazeera",
      "u": "https://www.aljazeera.com/news/2026/11/2/drone-attacks-extend-campaign-targeting-sudans-power-system"
     }
+   ],
+   "extra": [
+    [
+     15.82,
+     36.14,
+     "Aroma power station, Kassala State"
+    ]
    ]
   },
   {
@@ -18279,6 +18342,299 @@
    "ci": null,
    "region": "Global / multi-region",
    "countries": []
+  },
+  {
+   "gov": false,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Pro-Russian hackers (defacement page branded \"Matryoshka 424\")",
+   "actor_conf": "official",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; DTEK and the Center for Countering Disinformation have not said how the website was taken over",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "dtek-kyiv-website-defacement",
+   "title": "Hackers deface Kyiv grid operator DTEK's website during blackouts",
+   "org": "DTEK Kyiv Electric Networks",
+   "type": "attack",
+   "sector": "Electricity distribution",
+   "ci": "Energy",
+   "region": "Europe",
+   "countries": [
+    "UA"
+   ],
+   "place": "Kyiv, Ukraine",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "start": "2026-12-02",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Attackers took over the website of DTEK Kyiv Electric Networks, the company that distributes electricity in Kyiv, on Dec 2 and replaced its content with a propaganda image branded \"Matryoshka 424\" and a link to a Telegram channel tied to Russian hackers. The site then went offline. Ukraine's Center for Countering Disinformation blamed Russian hackers.",
+   "impact": "The site is the main place Kyiv residents check outage schedules, and it was knocked out while the city was under emergency blackouts following the Dec 1 Russian strike. DTEK pointed customers to its chatbot, the Kyiv Digital app and the YASNO website and app instead, and warned people not to click links or hand over personal details in messages claiming to come from the company through unofficial channels. DTEK's statement covered the public website only and reported no interference with electricity distribution systems.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "DTEK Kyiv Electric Networks' website is defaced with a propaganda image carrying \"Matryoshka 424\" branding and a link to a Russian-linked Telegram channel, then goes offline. Ukraine's Center for Countering Disinformation attributes the attack to Russian hackers. DTEK redirects customers to its chatbot, the Kyiv Digital app and YASNO for outage information and says power distribution is not affected."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Kyiv Independent",
+     "u": "https://kyivindependent.com/kyiv-electricity-operators-website-hacked-amid-widespread-power-outage/"
+    },
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/91862"
+    },
+    {
+     "n": "Mezha",
+     "u": "https://mezha.net/eng/news/mezha-e8e57d813d2f8bbb9fb92ef5_dtek_kyiv_electric"
+    },
+    {
+     "n": "h.ua",
+     "u": "https://en.h.ua/2026/12/02/dtek-website-defaced-cyberattack"
+    }
+   ],
+   "last": "2026-12-02"
+  },
+  {
+   "gov": false,
+   "affected": 1689801,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": "Payouts King",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; no vulnerability or CVE has been named for this intrusion",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "proliance-surgeons-breach",
+   "title": "Proliance Surgeons breach exposes data of about 1.69 million patients and staff",
+   "org": "Proliance Surgeons",
+   "type": "breach",
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Seattle, Washington, US",
+   "lat": 47.6062,
+   "lon": -122.3321,
+   "start": "2026-07-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The Washington surgical group found unauthorized activity on its network on Sep 2; regulatory filings put the start of the intrusion at Jul 30. A filing with the Oregon attorney general now puts the number of people affected at 1,689,801, and the Payouts King ransomware group has listed the company on its leak site claiming more than 6 TB of data.",
+   "impact": "Names, dates of birth, demographic details, medical record numbers, clinical and diagnostic information and insurance details were exposed, and Social Security numbers in some cases. Patients, employees and contractors are affected. Proliance disclosed the breach on Nov 7 and began notifying people on Nov 10. It has not said whether care was disrupted, and has not commented on the leak-site claim. This is the group's second major incident after a 2023 ransomware attack that affected 437,392 people.",
+   "timeline": [
+    {
+     "d": "2026-07-30",
+     "t": "Unauthorized access to the network begins, according to regulatory filings.",
+     "approx": true
+    },
+    {
+     "d": "2026-09-02",
+     "t": "Proliance discovers unauthorized activity on its network."
+    },
+    {
+     "d": "2026-11-07",
+     "t": "The company publicly discloses the breach; it starts notifying affected people on Nov 10."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "SecurityWeek reports that a filing with the Oregon attorney general puts the count at 1,689,801 people. The Payouts King ransomware group has listed Proliance on its leak site, claiming more than 6 TB including patient records, employee information and financial and audit documents, and indicating the data has been published. Proliance has not confirmed the claim and no ransom demand or payment has been disclosed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+    },
+    {
+     "n": "HIPAA Journal",
+     "u": "https://www.hipaajournal.com/proliance-surgeons-data-breach/"
+    }
+   ],
+   "last": "2026-12-02"
+  },
+  {
+   "gov": false,
+   "affected": 1491437,
+   "affected_unit": "people",
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; the Oregon filing does not describe the nature of the incident",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "omni-insurance-breach",
+   "title": "Omni Insurance breach affects nearly 1.5 million people",
+   "org": "Omni Insurance Company",
+   "type": "breach",
+   "sector": "Insurance",
+   "ci": "Financial services",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Atlanta, Georgia, US",
+   "lat": 33.8926,
+   "lon": -84.4427,
+   "start": "2026-10-08",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "The nonstandard auto insurer told the Oregon Department of Justice that an intrusion between Oct 8 and Oct 11, discovered on Oct 10, affected 1,491,437 people. It sent notices to those affected on Nov 25.",
+   "impact": "The filing does not say what kinds of information were taken or how the attackers got in, and no cybercrime group has claimed the breach. Law firms have opened class-action investigations.",
+   "timeline": [
+    {
+     "d": "2026-10-08",
+     "t": "Unauthorized activity on Omni Insurance systems runs from Oct 8 to Oct 11, per the regulatory filing."
+    },
+    {
+     "d": "2026-10-10",
+     "t": "The company discovers the intrusion."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Omni notifies affected individuals and files its breach report with the Oregon Department of Justice."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "SecurityWeek reports the Oregon filing puts the number affected at 1,491,437. The disclosure does not specify what data was compromised or the nature of the incident, and no group has taken credit."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+    },
+    {
+     "n": "Beinsure",
+     "u": "https://beinsure.com/news/omni-insurance-data-breach/"
+    }
+   ],
+   "last": "2026-12-02"
+  },
+  {
+   "gov": false,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-125812, an unauthenticated remote code execution flaw in WP Rocket 3.15 to 3.24.1 (CVSS 9.8), used for initial access: a visitor can cause a PHP file to be written to the site and executed when \"LazyLoad for CSS background images\" or \"Host Fonts Locally\" is enabled. Fixed in 3.24.2.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "wp-rocket-mass-exploitation",
+   "title": "Attackers exploit critical WP Rocket flaw to plant backdoors on WordPress sites",
+   "org": "WP Rocket (WP Media) plugin users",
+   "type": "attack",
+   "sector": "Website software",
+   "ci": "IT",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "WordPress sites worldwide (online)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-25",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Patchstack says attackers began exploiting CVE-2026-125812, a critical flaw in the WP Rocket caching plugin, on Nov 25, six days after version 3.24.2 fixed it. The bug lets an unauthenticated visitor write a PHP file to a site and have it executed.",
+   "impact": "Vulnerable sites can be fully taken over and backdoored. Only sites with \"LazyLoad for CSS background images\" or \"Host Fonts Locally\" switched on are exploitable, and both are off by default. Imunify360 warns that updating the plugin does not remove files attackers already planted and advises checking for unknown PHP files under wp-content/, including mu-plugins/, and for unexpected administrator accounts. No affected site owners have been named and no count of compromised sites has been published.",
+   "timeline": [
+    {
+     "d": "2026-11-19",
+     "t": "WP Rocket 3.24.2 is released, fixing CVE-2026-125812 (CVSS 9.8) in versions 3.15 through 3.24.1."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Patchstack records the first attacks using the flaw, six days after the patch."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "SecurityWeek reports the active exploitation, citing Patchstack. Imunify360 publishes indicators and says its web application firewall blocks the exploit requests seen so far, while warning that patching alone leaves any backdoors already dropped in place."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
+    },
+    {
+     "n": "Imunify360 advisory",
+     "u": "https://blog.imunify360.com/wp-rocket-rce-cve-2026-125812"
+    }
+   ],
+   "last": "2026-12-01"
   }
  ],
  "field_notes": {
