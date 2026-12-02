@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:54:33-05:00",
+ "updated": "2026-12-02T07:20:57-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -326,8 +326,8 @@
    "lat": 51.498,
    "lon": -0.135,
    "start": "2026-11-26",
-   "last": "2026-12-01",
-   "status": "ongoing",
+   "last": "2026-12-02",
+   "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
@@ -377,6 +377,10 @@
     {
      "d": "2026-12-01",
      "t": "Day five: Universal Credit, State Pension and PIP online services are still offline with no restoration date. DWP says the access route and the attacker remain unknown and that it has found no evidence personal information was compromised."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Day six: DWP confirms the Universal Credit online service is back, with a phased recovery that may be intermittent at first; several other services stay offline. Around 8.4 million Universal Credit claimants had been unable to reach their online journals for more than five days. Work and Pensions Secretary Pat McFadden says remaining services will return only when it is safe and secure, and DWP maintains there is no evidence of customer data loss."
     }
    ],
    "sources": [
@@ -459,13 +463,17 @@
     {
      "n": "BleepingComputer (AI-powered attack probe)",
      "u": "https://bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department"
+    },
+    {
+     "n": "PA via Yahoo News (Universal Credit back online)",
+     "u": "https://www.yahoo.com/news/us/articles/universal-credit-back-online-cyber-114935831.html"
     }
    ],
    "ci": "Government",
    "region": "Europe",
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
+   "affected": 8400000,
+   "affected_unit": "Universal Credit claimants locked out of their online accounts",
+   "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "unknown",
@@ -7552,6 +7560,14 @@
     {
      "d": "2026-11-27",
      "t": "The Hacker News reports Italy's national CSIRT issued a bulletin on mass compromise campaigns in which AI-directed agents broke into many systems within hours, naming ARTEX among the tools; Switzerland's BACS separately warned about internet-reachable agent frameworks including ARTEX (see Swiss AI-agent attacks)."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "CISA publishes alert \"Defending Against Malicious Use of Agentic Offensive Frameworks\", naming five LLM-driven frameworks — ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI — and saying it has responded to numerous incidents involving them across federal civilian agencies, state, local, tribal and territorial governments and critical infrastructure. CISA says the frameworks do not change attackers’ tactics, techniques or procedures or the vulnerabilities they target; the change is speed and scale. The same day the FBI launches a 90-day \"Countershift\" campaign on shifts in the threat landscape."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Coverage of the CISA alert notes what it leaves out: CISA has not named the affected organizations, given an incident count, said which framework appeared in each case, or attributed the attacks. The FBI’s mid-November ARTEX advisory remains the most specific account, reporting intrusions that reached privileged access in under three hours."
     }
    ],
    "sources": [
@@ -7574,9 +7590,33 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
+    },
+    {
+     "n": "The Record (CISA responding to numerous attacks)",
+     "u": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+    },
+    {
+     "n": "SecurityWeek (CISA, FBI guidance)",
+     "u": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+    },
+    {
+     "n": "Federal News Network",
+     "u": "https://federalnewsnetwork.com/cybersecurity/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+    },
+    {
+     "n": "Computer Weekly",
+     "u": "https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US"
+    },
+    {
+     "n": "Infosecurity Magazine (FBI Countershift)",
+     "u": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/"
+    },
+    {
+     "n": "BleepingComputer (CISA warning)",
+     "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
     }
    ],
-   "last": "2026-11-27",
+   "last": "2026-12-02",
    "countries": []
   },
   {
@@ -12033,7 +12073,8 @@
    "region": "Europe",
    "countries": [
     "DE",
-    "AT"
+    "AT",
+    "NZ"
    ],
    "place": "Karlsruhe, Germany",
    "lat": 49.007,
@@ -12069,6 +12110,14 @@
     {
      "d": "2026-11-29",
      "t": "dm notifies customers in Germany and Austria and says customers of other country units are also affected; it has demanded a full explanation from Bazaarvoice and is considering a criminal complaint. No attacker named; no evidence of misuse so far."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "New Zealand electronics retailer Noel Leeming begins emailing affected customers, saying names, email addresses, order numbers, amounts paid and part of customers’ IP addresses were taken from data held at Bazaarvoice, that customers did not need to have written a review to be affected, that it has stopped sharing customer information with Bazaarvoice and that it is notifying New Zealand’s Office of the Privacy Commissioner."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Security press reports the breach reaching beyond dm: Bazaarvoice told dm that numerous retailers and brands worldwide were affected, and the unauthorized access window of Oct 15–22 is confirmed in dm’s disclosure. Bazaarvoice has published no notice of its own and the total number of people affected is still unknown."
     }
    ],
    "sources": [
@@ -12083,9 +12132,17 @@
     {
      "n": "Berliner Kurier",
      "u": "https://www.berliner-kurier.de/article/dm-datenleck-datenklau-cyberangriff-kundendaten-fake-mails-10647784"
+    },
+    {
+     "n": "Stuff (Noel Leeming)",
+     "u": "https://www.stuff.co.nz/business/361065606/noel-leeming-customers-caught-cyberattack-global-retail-service-provider"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/"
     }
    ],
-   "last": "2026-11-29"
+   "last": "2026-12-01"
   },
   {
    "affected": null,
@@ -13285,8 +13342,8 @@
    "affected": null,
    "affected_unit": null,
    "affected_q": null,
-   "actor": null,
-   "actor_conf": "unknown",
+   "actor": "Scarlettgroup",
+   "actor_conf": "claimed",
    "vector": "unknown",
    "vector_detail": null,
    "restored": null,
@@ -13332,6 +13389,10 @@
     {
      "d": "2026-11-29",
      "t": "CHU statement says about 30 GB was accessed and exfiltrated, including about 2 GB from the patient record system; ANSSI and the CNIL informed and a complaint filed. Patients will be told once those affected are identified."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "The Scarlettgroup extortion group publishes its files on a cybercriminal forum free of charge and claims far more than the hospital has acknowledged: 3,955,176 patient identity records, 3,455,301 social security numbers, more than 71 million prescriptions and 270 million lines of laboratory results, plus a further 1.1 TB it says the CHU has not counted. It had earlier claimed 747 GB, about 25 times the volume the CHU confirmed. The CHU has not confirmed any of these figures and says it will contact affected people individually once the scope is established."
     }
    ],
    "sources": [
@@ -13350,10 +13411,22 @@
     {
      "n": "Le Bonbon",
      "u": "https://www.lebonbon.fr/bordeaux/news/polemique-chu-bordeaux-victime-vaste-cyberattaque-donnees-issues-dossiers-medicaux-derobees/"
+    },
+    {
+     "n": "Clubic",
+     "u": "https://www.clubic.com/actualite-642019-le-chu-de-bordeaux-confirme-le-vol-de-donnees-de-patients.html"
+    },
+    {
+     "n": "Génération-NT",
+     "u": "https://www.generation-nt.com/actualites/chu-bordeaux-cyberattaque-donnees-patients-scarlettgroup-2085302"
+    },
+    {
+     "n": "The Connexion France",
+     "u": "https://www.connexionfrance.com/news/medical-data-stolen-in-bordeaux-university-hospital-cyberattack/833139"
     }
    ],
    "region": "Europe",
-   "last": "2026-11-29"
+   "last": "2026-11-30"
   },
   {
    "affected": null,
@@ -15097,9 +15170,9 @@
    "last": "2026-12-01"
   },
   {
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
+   "affected": 4600,
+   "affected_unit": "people and organizations (NEXCOL export-permit system)",
+   "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "unknown",
@@ -15157,6 +15230,10 @@
     {
      "d": "2026-12-01",
      "t": "Defence Minister David McGuinty confirms attackers stole government data and that his department is among those affected; officials are notifying those affected and have temporarily taken several websites offline, including a military recruitment site. He gives no figures and no origin for the attacks. The Communications Security Establishment is investigating and Prime Minister Mark Carney warns of the AI-enabled threat. Foreign Affairs Minister Anita Anand says the Nov 25 breach hit the NEXCOL export permit system, which was shut down and restored on Nov 28. The Ottawa Citizen reports at least 125,000 files were taken from NEXCOL, which handles permits for mainly military strategic goods and technologies; the government has not confirmed that figure."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Foreign Affairs Minister Anita Anand says the NEXCOL breach affected about 4,600 people and organizations and some 125,000 documents, putting an official number on the earlier reporting. CBC says a source puts the haul at at least 125,000 files containing military and commercial information. Government procurement documents describe NEXCOL as the platform used to process export permits for primarily military strategic goods and technologies. Ottawa still has not said who was responsible or whether personal data was in the files."
     }
    ],
    "sources": [
@@ -15195,9 +15272,17 @@
     {
      "n": "Infobae",
      "u": "https://infobae.com/america/agencias/2026/12/01/el-ciberataque-contra-canada-afecto-al-ministerio-de-defensa-y-consiguio-sustraer-datos"
+    },
+    {
+     "n": "Canada’s National Observer",
+     "u": "https://www.nationalobserver.com/2026/12/02/news/export-data-breach-affected-4600-people-organizations-125000-documents-says-anand"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   {
    "affected": 288,
@@ -16455,7 +16540,7 @@
    "lat": 3.1478,
    "lon": 101.6639,
    "start": "2026-12-01",
-   "status": "ongoing",
+   "status": "recovering",
    "cause": "unknown",
    "confidence": "reported",
    "severity": 2,
@@ -16465,12 +16550,20 @@
     {
      "d": "2026-12-01",
      "t": "Hong Leong Bank reports a service outage affecting some banking services and says card payments and ATM services are unaffected; it gives no timeline for full restoration and no cause. Restoration not reported."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The HLB Connect app is available again after a system refresh and the bank attributes the disruption to an isolated network issue, while warning of intermittent slowness as customers return at once; some customers still report trouble logging in or completing transactions. Card payments and ATMs were unaffected throughout."
     }
    ],
    "sources": [
     {
      "n": "The Malaysian Reserve",
      "u": "https://themalaysianreserve.com/2026/12/01/hong-leong-bank-reports-service-outage-card-payments-and-atms-unaffected"
+    },
+    {
+     "n": "The Malaysian Reserve (app available again)",
+     "u": "https://themalaysianreserve.com/2026/12/01/hlb-connect-app-available-again-after-system-refresh-bank-warns-of-intermittent-slowness/amp/"
     }
    ],
    "region": "Asia-Pacific",
@@ -16884,7 +16977,7 @@
     ]
    ],
    "start": "2026-10-01",
-   "last": "2026-11-30",
+   "last": "2026-12-02",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -16916,6 +17009,14 @@
     {
      "d": "2026-11-30",
      "t": "Overnight strikes hit high-voltage substations in six regions (Dnipropetrovsk, Zhytomyr, Kirovohrad, Mykolaiv, Rivne and Sumy) and leave consumers in nine regions without power. The Air Force says it downed 104 of 139 drones."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Ukrenergo reports consumers in Vinnytsia, Donetsk, Dnipropetrovsk, Zhytomyr, Zaporizhzhia, Rivne, Sumy, Kharkiv and Kherson regions without electricity on the morning of Dec 1, and imposes emergency cuts in Kyiv and Chernihiv regions — including the Boryspil and Brovary districts — in place of the scheduled outage timetables, after damage to energy facilities."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Further strikes over Dec 1–2 damage energy infrastructure and leave parts of Dnipropetrovsk, Zaporizhzhia, Kirovohrad, Odesa, Sumy, Kharkiv, Cherkasy and Chernihiv regions without power; repair crews are slowed by continued attacks."
     }
    ],
    "sources": [
@@ -16942,6 +17043,18 @@
     {
      "n": "Euronews",
      "u": "https://euronews.com/2026/10/01/several-regions-of-ukraine-hit-by-power-cuts-after-russian-strikes-grid-operator-says"
+    },
+    {
+     "n": "Mezha (Ukrenergo, Kyiv and Chernihiv)",
+     "u": "https://mezha.net/eng/news/mezha-a402edf764635ca4dedd24b5_ukrenergo-_russian_strikes"
+    },
+    {
+     "n": "h.ua (emergency blackouts, Kyiv region)",
+     "u": "https://en.h.ua/2026/12/01/emergency-blackouts-kyiv-region-nine-ukrainian-regions"
+    },
+    {
+     "n": "h.ua (Dec 1–2 strikes, eight regions)",
+     "u": "https://en.h.ua/2026/12/02/russian-strikes-disrupt-ukraine-power-grid"
     }
    ]
   },
@@ -16999,7 +17112,7 @@
     ]
    ],
    "start": "2026-10-16",
-   "last": "2026-11-27",
+   "last": "2026-12-01",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17035,6 +17148,10 @@
     {
      "d": "2026-11-27",
      "t": "Pulkovo is restricted from 04:17 to 07:32 Moscow time as the governor reports 45 drones downed. The Slavyansk ECO refinery in Krasnodar Krai says its crude unit was badly damaged in a strike on Nov 26."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "A Reuters analysis of Rosaviatsiya data finds authorities have restricted operations at at least one of Moscow’s three main airports almost 280 times during 2026, with restrictions becoming markedly more frequent after July. Takeoffs and landings at Sheremetyevo, Vnukovo and Domodedovo fell 3.6% in the first 11 months of the year against the same period in 2025. Rosaviatsiya cites only flight safety in its own notices."
     }
    ],
    "sources": [
@@ -17057,6 +17174,14 @@
     {
      "n": "bne IntelliNews via Yahoo News",
      "u": "https://www.yahoo.com/news/world/articles/missile-war-monitor-drone-raid-085134886.html"
+    },
+    {
+     "n": "Reuters via Sowetan",
+     "u": "https://www.sowetan.co.za/news/world/2026-12-01-escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports/"
+    },
+    {
+     "n": "Reuters via TVP World",
+     "u": "https://tvpworld.com/96805195/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports"
     }
    ]
   },
@@ -17721,6 +17846,439 @@
    "ai": "attacker",
    "ai_detail": "Bell calls the intruder an “agentic” threat actor, indicating AI tooling was involved; it has not said what made the activity agentic.",
    "ai_conf": "official"
+  },
+  {
+   "affected": 3336120,
+   "affected_unit": "people",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Osaic has not said how the attacker reached its systems; no CVE or named flaw has been tied to the intrusion.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "osaic-wealth-breach",
+   "title": "Osaic Wealth tells regulators a nine-day intrusion exposed 3.3 million clients",
+   "org": "Osaic Wealth, Inc.",
+   "type": "breach",
+   "gov": false,
+   "sector": "Financial services",
+   "place": "Scottsdale, Arizona, United States",
+   "lat": 33.4942,
+   "lon": -111.9261,
+   "start": "2026-11-01",
+   "last": "2026-12-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Osaic Wealth, one of the largest US independent broker-dealer networks, has told state regulators that an intruder was inside its systems from Nov 1 to Nov 9 and took client data. A filing with the Oregon Department of Justice puts the number of people affected at 3,336,120.",
+   "impact": "Osaic says the exposed information includes names, Social Security numbers, account numbers, email addresses and phone numbers, plus other details clients had given the firm. Notice letters are dated Nov 25 and the firm is offering free credit monitoring and identity-theft protection through Cyberscout. Osaic has not said how the attacker got in, no group has claimed the intrusion, and the firm has not reported any disruption to client accounts or trading. A Vermont filing lists 7,234 residents of that state.",
+   "timeline": [
+    {
+     "d": "2026-11-01",
+     "t": "An unauthorized party gains access to Osaic Wealth systems, per the firm’s later notice."
+    },
+    {
+     "d": "2026-11-09",
+     "t": "Osaic detects evidence of possible unauthorized access and says the intruder’s access ended that day; it brings in an outside cybersecurity firm."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Osaic’s breach notice letters are dated and filed with state regulators."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Reporting on the Oregon Department of Justice filing puts the total at 3,336,120 people and lists Social Security numbers among the exposed data. No group has claimed the attack and Osaic has not named an entry point."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+    },
+    {
+     "n": "AdvisorHub",
+     "u": "https://www.advisorhub.com/osaic-reports-customer-data-breached-in-cybersecurity-incident/"
+    }
+   ],
+   "ci": "Financial services",
+   "region": "North America",
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "physical",
+   "vector_detail": "The line was lost amid military activity around the occupied plant; the IAEA has not attributed the damage and the Russian operators describe protection devices tripping.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "zaporizhzhia-npp-offsite-power-nov2026",
+   "title": "Zaporizhzhia nuclear plant runs on diesel generators after losing its last power line",
+   "org": "Zaporizhzhia Nuclear Power Plant (ZNPP)",
+   "type": "outage",
+   "gov": false,
+   "sector": "Nuclear power generation",
+   "place": "Enerhodar, Zaporizhzhia region, Ukraine (Russian-occupied)",
+   "lat": 47.5094,
+   "lon": 34.5858,
+   "start": "2026-11-25",
+   "last": "2026-12-01",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Europe’s largest nuclear plant lost its last remaining external power line, the 330 kV Ferosplavna-1, on the morning of Nov 25 and has been running safety systems on emergency diesel generators since. The IAEA says it is the 28th time during the war that the plant has had to fall back on diesel, and it is trying to arrange a ninth local ceasefire so the line can be repaired.",
+   "impact": "All six reactors are in shutdown, so the plant generates no electricity, but it still needs off-site power to cool its reactors and spent fuel. Of 19 emergency diesel generators, four went to automatic standby and two are running; the IAEA says there is fuel for that configuration for more than ten days. The plant suspended on-site heating to stretch its diesel reserves. The plant’s Russian operators say protection devices tripped and that the generators are working normally. Rosatom head Alexei Likhachev has proposed a truce from Dec 5 to repair the line and the IAEA is negotiating with both sides; Ukraine had not publicly agreed as of Dec 1. Director General Rafael Grossi has called on both sides to stop military activity against electrical infrastructure, saying restoring a grid line, not stretching diesel, is the fix needed.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "At 05:28 local time the plant loses the 330 kV Ferosplavna-1 line, its last external connection, and switches to emergency diesel generators — the 28th such loss of the war, per IAEA Update 377. On-site heating is suspended to save fuel."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The plant is still on diesel a week on. Rosatom’s Alexei Likhachev proposes a truce from Dec 5 to repair the line; the IAEA says it is seeking a ninth localised ceasefire and negotiating with both sides. Restoration date not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "IAEA (off-site power lost again, diesel generators)",
+     "u": "https://www.iaea.org/newscenter/pressreleases/ukraines-zaporizhzhya-nuclear-power-plant-lost-off-site-power-again-diesel-generators-providing-back-up-electricity"
+    },
+    {
+     "n": "World Nuclear News",
+     "u": "https://world-nuclear-news.org/articles/iaea-seeks-fresh-local-ceasefire-for-zaporizhzhia-power-line-repairs"
+    },
+    {
+     "n": "Kyiv Post",
+     "u": "https://www.kyivpost.com/post/91722"
+    }
+   ],
+   "ci": "Nuclear",
+   "region": "Europe",
+   "countries": [
+    "UA"
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "d6 has not said how the attacker obtained access to the Parent Portal environment.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "d6-parent-portal-breach",
+   "title": "South African school platform d6 says attackers reached Parent Portal data",
+   "org": "d6 (d6 Group)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Education technology",
+   "place": "South Africa — nationwide platform; pinned to the national capital, Pretoria, because sources do not give the company’s head-office location",
+   "lat": -25.7479,
+   "lon": 28.2293,
+   "start": "2026-11-26",
+   "last": "2026-12-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "d6, which runs a parent-communication platform used by South African schools, says an unauthorized party reached information it processes on behalf of certain schools through its Parent Portal. It took the portal offline as a precaution and restored it on Nov 29, and has notified South Africa’s Information Regulator.",
+   "impact": "d6 says the data involved is mainly parents’ and guardians’ information, with some learner data, and that its CEO says no bank account or card details were compromised. The company says fewer than 5% of the schools on the platform were directly affected; reporting puts the platform’s reach at about 2,500 schools and around 3 million parents, but d6 has not confirmed how many schools, parents, learners or staff are involved, what was accessed, when the intrusion began, or whether data was copied. No ransom demand has been received and no one has been identified as responsible. Schools are handling communications with families, and d6 has told parents to verify any urgent payment or login request directly with their school.",
+   "timeline": [
+    {
+     "d": "2026-11-26",
+     "t": "d6 identifies unauthorized access to information processed through the Parent Portal and takes the platform offline as a precaution.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-29",
+     "t": "The Parent Portal is restored after the precautionary shutdown."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "d6 issues an update confirming it notified the Information Regulator, says fewer than 5% of schools on the platform were directly affected and that no banking or card data was compromised, and says the forensic investigation continues. It has received no ransom demand and has not identified the attackers."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCentral",
+     "u": "https://techcentral.co.za/hackers-access-d6-school-parent-portal/288914/"
+    },
+    {
+     "n": "MyBroadband",
+     "u": "https://mybroadband.co.za/news/security/681286-parents-and-learners-at-top-private-and-public-schools-in-south-africa-hit-by-data-breach.html"
+    },
+    {
+     "n": "IT-Online",
+     "u": "https://it-online.co.za/2026/12/01/d6-issues-update-on-parent-portal-hack/"
+    },
+    {
+     "n": "The Citizen",
+     "u": "https://www.citizen.co.za/lifestyle/technology/hackers-target-schools-parents-data-exposed-d6-cyber-breach/"
+    }
+   ],
+   "ci": null,
+   "region": "Africa",
+   "countries": [
+    "ZA"
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "The town has not said how the attackers got in and no flaw has been named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "east-greenwich-ri-ransomware",
+   "title": "East Greenwich, Rhode Island pulls all town computers offline after ransomware attack",
+   "org": "Town of East Greenwich, Rhode Island",
+   "type": "attack",
+   "gov": true,
+   "sector": "Local government",
+   "place": "East Greenwich, Rhode Island, United States",
+   "lat": 41.6601,
+   "lon": -71.4556,
+   "start": "2026-11-25",
+   "last": "2026-12-01",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "East Greenwich took every town computer system offline after third-party vendors and security monitors flagged suspicious activity on Nov 25. Local reporting describes it as a ransomware attack; town officials have confirmed a cybersecurity incident and say systems will stay down until they can be verified as safe.",
+   "impact": "Email, online payments, permitting and other routine town services are disrupted, and staff have been working around the outage using personal phones and manual processes. The phone system has been partly restored and can take incoming calls. The town is working with private cybersecurity specialists and with state and federal officials, and has notified the Rhode Island State Police. It has not said whether personal information was taken and has released no further detail on scope. Residents have been warned to watch for emails, calls and texts claiming to come from the town.",
+   "timeline": [
+    {
+     "d": "2026-11-25",
+     "t": "Third-party vendors and cybersecurity monitors identify suspicious activity on town systems; the town learns of the breach."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "The town takes all local computer systems offline and begins working with outside specialists and state and federal officials; Rhode Island State Police are notified.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Local reporting says town employees are working around the disruption with email, online payments and permitting still down, the phone system partly restored, and systems to stay offline until verified safe. The town has not said whether personal data was taken. Restoration date not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "East Greenwich News",
+     "u": "https://eastgreenwichnews.com/town-employees-work-around-disruptions-after-ransomware-attack/"
+    },
+    {
+     "n": "WJAR / NBC 10 (Turn to 10)",
+     "u": "https://turnto10.com/news/local/east-greenwich-takes-town-computer-systems-offline-after-cybersecurity-incident"
+    },
+    {
+     "n": "WPRI 12",
+     "u": "https://www.wpri.com/video/investigation-underway-into-east-greenwich-cybersecurity-breach/12420337/"
+    }
+   ],
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Neither the company nor the attacker has described how the data was obtained, and no flaw has been named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "shivam-medisoft-extortion",
+   "title": "Indian hospital software vendor Shivam Medisoft confirms extortion demand over claimed patient-record theft",
+   "org": "Shivam Medisoft Services Pvt. Ltd.",
+   "type": "breach",
+   "gov": false,
+   "sector": "Healthcare IT",
+   "place": "Hyderabad, Telangana, India",
+   "lat": 17.385,
+   "lon": 78.4867,
+   "start": "2026-11-19",
+   "last": "2026-12-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Shivam Medisoft, a Hyderabad hospital-information-systems vendor, told MediaNama it has received an extortion demand after a threat actor claimed to be selling 24.5 GB of data said to include 13.6 million patient records taken in November. The company says it has reported the matter to CERT-In and law enforcement and that its own review has not confirmed clinical data was taken.",
+   "impact": "The 13.6 million record figure and the 24.5 GB volume come from the attacker’s forum listing, not from the company. Shivam Medisoft says a forensic and red-team review has so far not confirmed the presence of clinical data and calls the social-media claims unverified. The company says it has served more than 1,000 hospitals across 106 cities since 2002, so any confirmed loss could reach many customers. It is not clear whether the individual hospitals have filed their own reports or whether the company has notified India’s Data Protection Board, and no hospital has reported disruption to care.",
+   "timeline": [
+    {
+     "d": "2026-11-19",
+     "t": "A threat actor lists 24.5 GB of data for sale that it says was taken from Shivam Medisoft in November 2026 and claims 13.6 million patient records.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Shivam Medisoft confirms to MediaNama that it received an extortion demand, says it reported the matter to CERT-In and law enforcement, and says its forensic and red-team review has not so far confirmed clinical data was taken. It calls the claims unverified."
+    }
+   ],
+   "sources": [
+    {
+     "n": "MediaNama",
+     "u": "https://www.medianama.com/2026/12/223-shivam-medisoft-extortion-data-breach/"
+    }
+   ],
+   "ci": "Healthcare",
+   "region": "Asia-Pacific",
+   "countries": [
+    "IN"
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Initial access through an unnamed iOS flaw triggered by visiting a malicious website, with no download or user interaction; neither Telegram, WhatsApp nor any vendor advisory has named the flaw and no matching CVE has been published, so none is recorded here.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "ios-mass-exploitation-telegram-whatsapp",
+   "title": "Telegram and WhatsApp warn older iPhones are being hacked at scale through malicious websites",
+   "org": "Telegram and WhatsApp users on outdated iOS versions",
+   "type": "attack",
+   "gov": false,
+   "sector": "Consumer messaging / mobile",
+   "place": "Global — users of outdated iOS versions worldwide",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-30",
+   "last": "2026-12-01",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Telegram and WhatsApp both told users on Nov 30 and Dec 1 that iPhones running older versions of iOS are being compromised through malicious websites, with no download or user action needed. Telegram founder Pavel Durov said devices are being hacked \"on a massive scale\"; WhatsApp says the flaw is in iOS, not in its app, and will log users out until they update.",
+   "impact": "Both companies pushed in-app warnings telling users on outdated iOS to update immediately. WhatsApp says it will sign out accounts where it sees signs of compromise and will not allow sign-in again until the device is updated, and stresses that updating or reinstalling WhatsApp does not fix the problem. Sources differ on the cutoff: one says the fix is in iOS 15 and later, another that WhatsApp will require iOS 15.5 or newer. Neither company has named the vulnerability, the attackers or the number of devices compromised, and researchers note that no entry in CVE.org, the NVD or CISA’s exploited-vulnerabilities catalog matches the described attacks. Receiving a warning does not mean a device was compromised.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "Telegram sends in-app alerts to users on outdated iOS versions; Pavel Durov says iPhone users are being hacked \"on a massive scale\" through the flaw but does not name the vulnerability, the actors or a number of victims."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "WhatsApp warns that malware is infecting iPhones on older iOS through malicious websites without any download or user action, says it will log out accounts showing signs of compromise until the device is updated, and stresses the flaw is in iOS rather than its app. No CVE has been published that matches the attacks."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
+    },
+    {
+     "n": "TechSpot",
+     "u": "https://www.techspot.com/news/114744-outdated-iphones-can-hacked-visiting-compromised-websites-telegram.html"
+    },
+    {
+     "n": "TechTimes",
+     "u": "https://www.techtimes.com/articles/331785/20261130/telegram-warns-iphone-users-about-security-issue-targeting-older-ios-versions.htm"
+    }
+   ],
+   "ci": null,
+   "region": "Global / multi-region",
+   "countries": []
   }
  ],
  "field_notes": {
