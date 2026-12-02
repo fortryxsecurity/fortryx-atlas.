@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:36:27-05:00",
+ "updated": "2026-12-01T23:54:33-05:00",
  "cadence_hours": 8,
  "window_start": "2026-10-09",
  "incidents": [
@@ -829,6 +829,10 @@
     {
      "d": "2026-11-25",
      "t": "A person familiar with the matter tells AP the system doesn't handle classified data and the issue is resolved."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Defense One reports that the compromised system was an unclassified open-source intelligence analysis platform shared by the CIA and the Office of the Director of National Intelligence, and that ODNI says the breach exposed some unclassified information but did not disrupt critical capabilities or touch classified systems."
     }
    ],
    "sources": [
@@ -843,6 +847,10 @@
     {
      "n": "France 24",
      "u": "https://www.france24.com/en/americas/20261125-cyberattack-exposes-unclassified-information-from-cia-system-us-media-reports"
+    },
+    {
+     "n": "Defense One",
+     "u": "https://www.defenseone.com/threats/2026/11/cia-odni-unclassified-intelligence-system-hacked/417445/"
     }
    ],
    "ci": "Government",
@@ -7962,13 +7970,13 @@
    "lat": 38.886,
    "lon": -77.032,
    "start": "2026-11-16",
-   "last": "2026-11-19",
+   "last": "2026-11-24",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "reported",
    "severity": 2,
-   "summary": "USDA's security operations center found a security incident, and IT staff reset every database password in every environment to contain it. That forced many applications to restart, knocking them offline.",
-   "impact": "Down went financial tools that move payments between USDA and farmers and the apps people use to check loan and aid status, plus some staff VPN access. A Thursday bulletin warned of intermittent outages through the week. Who did it and whether data was taken aren't known.",
+   "summary": "USDA's security operations center found a security incident, and IT staff reset every database password in every environment to contain it. That forced many applications to restart, knocking them offline for days. Under Secretary Richard Fordyce says the department's cybersecurity protections worked and that no data was lost, but USDA has not said publicly what happened, who was behind it, or whether farmer files were accessed or copied.",
+   "impact": "Down went financial tools that move payments between USDA and farmers and the apps people use to check loan and aid status, plus some staff VPN access. Systems named in reporting are the Farm Service Agency's loan software, the Natural Resources Conservation Service's ProTracts payment program and its Service Desk project-mapping software; employees reported problems from Nov 16. Fordyce said he expected most FSA programs back by the end of that week and that the Dec 11 deadline for 2026 ARC and PLC enrollment will not be extended, with producers who contact their local office and try to enroll before then treated as having met it. USDA has issued no formal public statement and has not confirmed that every affected application is restored.",
    "timeline": [
     {
      "d": "2026-11-16",
@@ -7977,12 +7985,37 @@
     {
      "d": "2026-11-19",
      "t": "Nextgov/FCW reports multiple systems offline; technical bulletin warns outages may continue through the week."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Under Secretary for Farm Production and Conservation Richard Fordyce says the cybersecurity measures in place worked effectively and no data was lost, describes the shutdowns as protective while acknowledging limited outages across the country, and says USDA expects most Farm Service Agency programs to be running by the end of business Friday.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-24",
+     "t": "DTN/Progressive Farmer reports the incident leaves key questions unanswered: Fordyce's statement that no data was lost does not address whether information was accessed or copied, and USDA has not disclosed the nature of the incident or whether anyone outside the department reached farmer files. Fordyce says the Dec 11 ARC/PLC enrollment deadline will not be extended — producers who miss it lose eligibility for payments issued in October 2027 — but those who contact their local office and attempt enrollment first will be put on a register and treated as having met the deadline."
     }
    ],
    "sources": [
     {
      "n": "Nextgov/FCW",
      "u": "https://www.nextgov.com/cybersecurity/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417350/"
+    },
+    {
+     "n": "AgWeb",
+     "u": "https://www.agweb.com/news/cyberattack-hits-usda-agency-expects-fsa-programs-be-and-running-soon"
+    },
+    {
+     "n": "DTN/Progressive Farmer",
+     "u": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/24/usda-cybersecurity-incident-leaves"
+    },
+    {
+     "n": "Farm Policy News (University of Illinois)",
+     "u": "https://farmpolicynews.illinois.edu/2026/11/cyberattack-hit-usda-last-week-impacting-payment-systems/"
+    },
+    {
+     "n": "Farm Progress",
+     "u": "https://www.farmprogress.com/tv-and-radio/usda-cyberattack-knocks-out-farm-loan-systems-for-a-week"
     }
    ],
    "region": "North America"
@@ -17609,6 +17642,85 @@
      "u": "https://kyivindependent.com/us-air-force-responds-to-suspected-drone-activity-at-military-base-in-uk/"
     }
    ]
+  },
+  {
+   "id": "bell-canada-agentic-breach",
+   "title": "Bell Canada says an “agentic” attacker stole enterprise customer data",
+   "org": "Bell Canada (BCE Inc.)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Telecommunications",
+   "place": "Verdun, Montreal, Quebec, Canada",
+   "lat": 45.4594,
+   "lon": -73.5683,
+   "start": "2026-11-17",
+   "last": "2026-11-21",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Bell Canada says an unauthorized party reached a system used to order and provision business network circuits on Nov 17 and took some enterprise customer data. The company calls the intruder an “agentic” threat actor, which implies AI tools were involved, but has not explained what made it agentic or how the attacker got in.",
+   "impact": "Bell says the stolen data is business contact information — job titles, email addresses and phone numbers — plus some IP addresses, and that no credentials or highly sensitive personal information were taken. Customer services were not affected. Bell has not said how many enterprise customers are involved or how much data was taken. A breach notice seen by BleepingComputer says the access was to a pre-production copy of Bell's Maximo system. Bell has notified affected customers directly, contacted the RCMP's cybercrime unit and shared indicators of compromise with business customers and the Canadian Centre for Cyber Security. Separately, Bell has tied an email outage affecting Bell MTS residential and small-business customers to a cyberattack on a third-party provider, which it describes as unrelated.",
+   "timeline": [
+    {
+     "d": "2026-11-17",
+     "t": "An unauthorized party reaches the circuit-ordering system and exfiltrates enterprise customer data, per Bell's later statement."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "Bell publicly confirms the cybersecurity incident and says business customer data was stolen.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-21",
+     "t": "CBC News, CTV News and The Globe and Mail report Bell's account: the company describes an “agentic” threat actor, says no highly sensitive private information was taken and that services were unaffected, and says it has gone to the RCMP's cybercrime unit. BleepingComputer reports a breach notice naming a pre-production environment of Bell's Maximo circuit-ordering system."
+    }
+   ],
+   "sources": [
+    {
+     "n": "CBC News",
+     "u": "https://www.cbc.ca/news/business/bell-agentic-cyber-attack-9.7430468"
+    },
+    {
+     "n": "CTV News",
+     "u": "https://www.ctvnews.ca/business/article/bell-investigating-cyberattack-that-exposed-customer-information-last-week/"
+    },
+    {
+     "n": "The Globe and Mail",
+     "u": "https://www.theglobeandmail.com/business/article-bell-cybersecurity-incident-customer-data/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+    }
+   ],
+   "ci": "Communications",
+   "region": "North America",
+   "countries": [
+    "CA"
+   ],
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Unauthorized access to a pre-production environment of Bell's Maximo circuit-ordering system, per the breach notice BleepingComputer saw; Bell has not said how the attacker obtained access.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Bell calls the intruder an “agentic” threat actor, indicating AI tooling was involved; it has not said what made the activity agentic.",
+   "ai_conf": "official"
   }
  ],
  "field_notes": {
