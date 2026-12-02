@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:54:00-05:00",
+ "updated": "2026-12-02T18:09:00-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -19168,6 +19168,137 @@
      "u": "https://www.kyivpost.com/post/91313"
     }
    ]
+  },
+  {
+   "id": "foxconn-whitearmor-extortion",
+   "title": "Foxconn confirms servers breached as WhiteArmor demands $15 million",
+   "org": "Hon Hai Precision Industry (Foxconn)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Electronics manufacturing",
+   "place": "Tucheng, New Taipei City, Taiwan (company headquarters)",
+   "lat": 25.03,
+   "lon": 121.44,
+   "start": "2026-11-29",
+   "last": "2026-12-02",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Foxconn, the world's largest contract electronics manufacturer, confirmed that attackers compromised some of its servers after the WhiteArmor extortion group listed the company and demanded $15 million. Foxconn says its security team has secured the systems and patched the vulnerabilities involved, and that no malicious encryption of host systems was found.",
+   "impact": "Foxconn says IT services are running normally and that it sees no material impact on operations, finances or business. The group has threatened to publish the data it claims to hold on December 19.",
+   "timeline": [
+    {
+     "d": "2026-11-29",
+     "t": "WhiteArmor lists Foxconn on its dark-web leak site, claiming it stole about 55GB across roughly 30,120 files covering employees, suppliers and factories, and demanding $15 million in bitcoin with a December 19 publication deadline. The claim is the group's own and is unverified."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Foxconn confirms to BleepingComputer that its servers were compromised, says its cybersecurity team has secured the systems and patched the vulnerabilities involved, and reports no malicious encryption of host systems and no material impact on operations. The company does not confirm the type or volume of data taken; reported figures for the claimed haul differ between outlets."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    }
+   ],
+   "ci": "Critical manufacturing",
+   "region": "Asia-Pacific",
+   "countries": [
+    "TW"
+   ],
+   "extra": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "WhiteArmor",
+   "actor_conf": "claimed",
+   "vector": "vulnerability",
+   "vector_detail": "Foxconn says it has patched the vulnerabilities involved in the intrusion, but neither the company nor reporting has named a specific flaw or CVE.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": 15000000,
+   "ransom_paid": null,
+   "ransom_note": "WhiteArmor demanded USD 15 million in bitcoin and threatened to publish on December 19 (attacker claim).",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null
+  },
+  {
+   "id": "accenture-inc-ransom-claim",
+   "title": "Accenture investigates INC Ransom claim of 35GB data theft",
+   "org": "Accenture",
+   "type": "breach",
+   "gov": false,
+   "sector": "IT services / Consulting",
+   "place": "Dublin, Ireland (company headquarters; the claim concerns Accenture's US operations)",
+   "lat": 53.35,
+   "lon": -6.26,
+   "start": "2026-12-02",
+   "last": "2026-12-02",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The INC Ransom extortion group listed Accenture on its leak site, claiming about 35GB of data including employee records, network infrastructure details and files belonging to organisations Accenture works for. Accenture says it is aware of the claims, has opened an investigation, and that the matter is limited to a single environment.",
+   "impact": "Accenture says there is no evidence of widespread impact to its own or client systems. The attackers' claims about what was taken are unverified.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "INC Ransom posts Accenture on its leak site claiming roughly 35GB of data, including employee and network-infrastructure material and files from client organisations; some reporting says the listing points to an AWS storage bucket. An Accenture spokesperson says the company is aware of the claims, is investigating, and that the matter is limited to a single environment with no evidence of widespread impact to Accenture or client systems. The attacker claims are unverified."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    },
+    {
+     "n": "Cybernews",
+     "u": "https://cybernews.com/security/accenture-inc-ransom-claims-data-breach/"
+    }
+   ],
+   "ci": "IT",
+   "region": "Europe",
+   "countries": [
+    "IE",
+    "US"
+   ],
+   "extra": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "INC Ransom",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null
   }
  ],
  "field_notes": {
