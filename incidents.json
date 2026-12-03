@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:23:05-05:00",
+ "updated": "2026-12-03T14:16:52-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -14228,9 +14228,9 @@
    "last": "2026-11-30"
   },
   {
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
+   "affected": 500000,
+   "affected_unit": "customers",
+   "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "supply-chain",
@@ -14275,6 +14275,14 @@
     {
      "d": "2026-11-26",
      "t": "FLT discloses unusual activity in a third-party accommodation booking system to the ASX; working with the vendor and Mandiant and rotating keys and credentials."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "A Travel Associates customer FAQ says the number of records taken is still unknown."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Reporting on the breach puts its likely scale at about 500,000 customer names, a figure attributed to chief executive Graham Turner; Flight Centre has not published a confirmed count. Most records are said to hold names and basic travel details, with a smaller share including passport details, email addresses, phone numbers and dates of birth, and health or mobility information in rare cases. Preliminary investigation suggests credit card, payment and banking details were not accessed. The third-party accommodation booking supplier has still not been named."
     }
    ],
    "sources": [
@@ -14285,9 +14293,21 @@
     {
      "n": "Help Net Security",
      "u": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/"
+    },
+    {
+     "n": "eSecurity Planet",
+     "u": "https://www.esecurityplanet.com/data-breach/news-flight-centre-data-breach-apac-australia/"
+    },
+    {
+     "n": "ACS Information Age",
+     "u": "https://ia.acs.org.au/article/2026/flight-centre-investigates-massive-data-breach.html"
+    },
+    {
+     "n": "SC Media",
+     "u": "https://www.scworld.com/brief/flight-centre-investigates-third-party-data-breach"
     }
    ],
-   "last": "2026-11-26"
+   "last": "2026-12-03"
   },
   {
    "affected": 166,
@@ -15696,6 +15716,10 @@
     {
      "d": "2026-12-01",
      "t": "The PTA reports a fault on the PEACE submarine cable and says repair work started to rectify a shunt fault, with splicing to continue until Dec 10. Cybernet says it has added capacity on alternative submarine cable systems."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Cable operator Cybernet says it expects the PEACE repair and splicing work to finish by Dec 6, ahead of the PTA's Dec 10 outside date. Users are still seeing slower international speeds while traffic is rerouted."
     }
    ],
    "sources": [
@@ -15714,9 +15738,13 @@
     {
      "n": "Daily Pakistan",
      "u": "https://en.dailypakistan.com.pk/01-Dec-2026/slow-internet-in-pakistan-expected-until-dec-10-as-submarine-cable-repairs-underway"
+    },
+    {
+     "n": "Daily Times (provider expects repairs done by Dec 6)",
+     "u": "https://dailytimes.com.pk/1585076/internet-provider-expects-submarine-cable-repairs-to-be-completed-by-dec-6/"
     }
    ],
-   "last": "2026-12-01",
+   "last": "2026-12-03",
    "stories": [
     "pakistan-cable-faults-2026"
    ]
@@ -16246,6 +16274,10 @@
     {
      "d": "2026-11-30",
      "t": "The Port of Rotterdam Authority discloses the incident, saying employees' names, job titles, business phone numbers and email addresses were accessed. It says it acted immediately to protect internal systems and informed staff, is investigating with external specialists, and that shipping traffic and third-party data are unaffected."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Security press picks up the disclosure. The authority still has not said when the breach was detected, how many employees are affected or who was behind it, and repeats that there are no indications customers, suppliers or other parties in the port area were affected. A claim circulating that the Qilin ransomware group was responsible is not supported by the authority or by any independent reporting."
     }
    ],
    "sources": [
@@ -16264,9 +16296,13 @@
     {
      "n": "Nationale Transportgids",
      "u": "https://www.nationaletransportgids.nl/scheepvaart/cyberincident-havenbedrijf-rotterdam-doet-grondig-onderzoek/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-12-03"
   },
   {
    "affected": null,
@@ -17754,10 +17790,15 @@
      45.2585,
      38.1243,
      "Slavyansk ECO refinery, Krasnodar Krai"
+    ],
+    [
+     55.64,
+     51.82,
+     "TANECO refinery, Nizhnekamsk, Tatarstan"
     ]
    ],
    "start": "2026-10-16",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17801,6 +17842,10 @@
     {
      "d": "2026-12-02",
      "t": "Overnight into Dec 2 Rosaviatsiya restricts arrivals and departures at all three main Moscow airports. Mayor Sergei Sobyanin says 412 drones flew toward the Moscow region from the evening of Dec 1; Russian accounts of how many were shot down over the capital vary between about 70 and 124, and the Defence Ministry separately claims 852 drones were downed across the country in one night - claims that cannot be independently checked. A Rosaviatsiya log compiled by Airports.ru puts the restrictions at 11 hours 4 minutes at Vnukovo and 6 hours 55 minutes at Domodedovo, with Sheremetyevo also restricted; all were lifted by morning."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Drones hit the industrial zone of Nizhnekamsk in Tatarstan, more than 1,000 km from the front. Mayor Radmir Belyaev confirms a major drone attack damaged facilities in the zone, which houses the TANECO and TAIF-NK refineries and the Nizhnekamskneftekhim petrochemical plant; workers at three plants were told to evacuate. Ukraine's General Staff says its forces, with the Chornaya Iskra resistance group, struck TANECO's AVT-9 primary processing unit and an RVS-2000 storage tank — the refinery's fifth reported hit this year — but Tatarstan officials have not confirmed damage to the refinery itself. Residents report electricity and water supply disruptions in the city, which officials have not confirmed. Airports at Nizhnekamsk and Bugulma temporarily restricted arrivals and departures. Russia's Defence Ministry claims 918 Ukrainian drones were downed nationwide overnight, a figure that cannot be checked independently."
     }
    ],
    "sources": [
@@ -17835,6 +17880,18 @@
     {
      "n": "UNN (Moscow drone attack, three airports restricted)",
      "u": "https://unn.ua/en/news/moscow-authorities-reported-a-massive-drone-attack-and-restricted-operations-at-three-airports"
+    },
+    {
+     "n": "Ukrinform (drones hit Nizhnekamsk refinery)",
+     "u": "https://www.ukrinform.net/rubric-ato/4191307-ukrainian-drones-hit-oil-refinery-in-russias-nizhnekamsk.html"
+    },
+    {
+     "n": "Kyiv Post (TANECO strike, 918 drones claimed)",
+     "u": "https://www.kyivpost.com/post/91932"
+    },
+    {
+     "n": "Militarnyi (Nizhnekamsk industrial zone)",
+     "u": "https://militarnyi.com/en/news/drones-strike-russia-s-nizhnekamsk-industrial-zone-housing-two-oil-refineries-and-petrochemical-facility/"
     }
    ],
    "stories": [
@@ -17976,7 +18033,7 @@
     ]
    ],
    "start": "2026-10-20",
-   "last": "2026-11-15",
+   "last": "2026-12-01",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -18013,6 +18070,10 @@
     {
      "d": "2026-11-15",
      "t": "Al Jazeera reports a month of intensified attacks on power stations around Khartoum state, leaving the capital in an energy crisis. Restoration not reported."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "An international coalition of Western governments and the European Union, meeting in London, condemns the surge in drone strikes across Sudan, warns they are deepening famine risk and may amount to war crimes, and calls for a halt to foreign arms transfers to the warring parties. It cites UN human rights office figures that drone strikes have killed at least 1,630 civilians in Sudan this year and account for more than 70% of recorded civilian deaths nationwide."
     }
    ],
    "sources": [
@@ -18035,6 +18096,14 @@
     {
      "n": "AFP via Saudi Gazette",
      "u": "https://saudigazette.com.sa/article/665740/world/rsf-drone-strikes-on-sudan-power-stations-cause-mass-outages"
+    },
+    {
+     "n": "Sudan Tribune (coalition condemns drone strikes)",
+     "u": "https://sudantribune.com/article/321879"
+    },
+    {
+     "n": "Dabanga (UN warns on power infrastructure strikes)",
+     "u": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-civilians-and-cripple-sudans-power-infrastructure-un-warns-of-growing-humanitarian-toll"
     }
    ],
    "stories": [
@@ -19333,7 +19402,7 @@
     ]
    ],
    "start": "2026-08-09",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19377,6 +19446,10 @@
     {
      "d": "2026-12-02",
      "t": "Drones aimed at the Riyadh region and the western and southern regions are intercepted, along with a ballistic missile fired toward Jazan. The US Embassy issues a security alert: staff need special authorization to use any Saudi airport after missile and drone attacks on airports."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The Saudi-led coalition says it intercepted and destroyed a Houthi drone heading for the kingdom's southern region. Houthi officials separately claim attacks on Saudi military camps; those claims are not independently confirmed."
     }
    ],
    "sources": [
@@ -19423,6 +19496,14 @@
     {
      "n": "US Embassy Riyadh security alert",
      "u": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/"
+    },
+    {
+     "n": "Middle East Eye (coalition downs drone, Dec 3)",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-downed-houthi-drone-targeting-saudi-arabia"
+    },
+    {
+     "n": "Khaleej Times (live updates, Dec 3)",
+     "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
     }
    ],
    "stories": [
@@ -19853,7 +19934,7 @@
    "lat": 25.03,
    "lon": 121.44,
    "start": "2026-11-29",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19868,6 +19949,10 @@
     {
      "d": "2026-12-02",
      "t": "Foxconn confirms to BleepingComputer that its servers were compromised, says its cybersecurity team has secured the systems and patched the vulnerabilities involved, and reports no malicious encryption of host systems and no material impact on operations. The company does not confirm the type or volume of data taken; reported figures for the claimed haul differ between outlets."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Hon Hai Precision Industry's Dec 2 filing to the Taiwan Stock Exchange is reported: it discloses the intrusion and says the incident has had no material effect on the company's operations or finances. Foxconn has not said which facilities or subsidiaries were hit, how long the intruders had access, or which vulnerabilities were patched, and has not confirmed WhiteArmor's claim to hold 55GB of data. The group's Dec 19 publication deadline stands."
     }
    ],
    "sources": [
@@ -19878,6 +19963,10 @@
     {
      "n": "The Record",
      "u": "https://therecord.media/accenture-foxconn-ransomware-cyber"
+    },
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/"
     }
    ],
    "ci": "Critical manufacturing",
@@ -20350,6 +20439,69 @@
    "countries": [
     "US"
    ]
+  },
+  {
+   "id": "dan-murphys-my-dans-breach",
+   "title": "Dan Murphy's My Dan's membership platform breached",
+   "org": "Dan Murphy's (Endeavour Group)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Retail (liquor)",
+   "ci": null,
+   "region": "Asia-Pacific",
+   "countries": [
+    "AU"
+   ],
+   "place": "Sydney, New South Wales, Australia (Endeavour Group head office)",
+   "lat": -33.885,
+   "lon": 151.211,
+   "extra": null,
+   "start": "2026-12-02",
+   "last": "2026-12-03",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Endeavour Group confirmed that someone gained unauthorised access to customer data held in the My Dan's membership platform run by its Dan Murphy's liquor chain. The company says internal investigation found that fewer than 0.5% of My Dan's members may have had personal information accessed.",
+   "impact": "Notified members were told their full names, email addresses, phone numbers and dates of birth were accessed. Endeavour Group says no payment details or passwords were compromised and that it moved immediately to secure the affected system and block further access. My Dan's had at least 5.5 million Australian members as of February 2025, so even the under-0.5% figure covers tens of thousands of people. Stores and other Endeavour brands were not reported affected.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "Endeavour Group emails affected My Dan's members to tell them their personal information was accessed."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The company confirms the breach to the ABC, saying its investigation found fewer than 0.5% of My Dan's members may have been affected and that payment details and passwords were not compromised. How the access happened has not been established, and the matter has not been referred to police."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ABC News (Australia)",
+     "u": "https://www.abc.net.au/news/2026-12-03/dan-murphys-my-dans-customer-information-data-breach/107459406"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
   }
  ],
  "field_notes": {
