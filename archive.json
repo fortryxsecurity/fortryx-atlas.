@@ -518,6 +518,12 @@
     "UA",
     "DK",
     "NL"
+   ],
+   "vendors": [
+    {
+     "v": "M.E.Doc",
+     "r": "via"
+    }
    ]
   },
   {
@@ -716,6 +722,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "SolarWinds",
+     "r": "self"
+    }
    ]
   },
   {
@@ -1041,6 +1053,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Kaseya",
+     "r": "self"
+    }
    ]
   },
   {
@@ -1491,6 +1509,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Progress Software (MOVEit)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -1914,6 +1938,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Change Healthcare (UnitedHealth)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2034,6 +2064,12 @@
    "ai_conf": null,
    "countries": [
     "GB"
+   ],
+   "vendors": [
+    {
+     "v": "Synnovis",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2092,6 +2128,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "CrowdStrike",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2154,6 +2196,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "CrowdStrike",
+     "r": "via"
+    }
    ]
   },
   {
@@ -2573,6 +2621,12 @@
     "GB",
     "DE",
     "IE"
+   ],
+   "vendors": [
+    {
+     "v": "Collins Aerospace (MUSE)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2696,6 +2750,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Amazon Web Services",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2754,6 +2814,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Cloudflare",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2814,6 +2880,12 @@
    "ai_conf": null,
    "countries": [
     "IT"
+   ],
+   "vendors": [
+    {
+     "v": "Almaviva",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2874,6 +2946,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "OnSolve (CodeRED)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -3273,6 +3351,9 @@
    "ai_conf": null,
    "countries": [
     "IR"
+   ],
+   "stories": [
+    "iran-war-2026"
    ]
   },
   {
@@ -3340,6 +3421,19 @@
    "countries": [
     "AE",
     "BH"
+   ],
+   "stories": [
+    "iran-war-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Amazon Web Services",
+     "r": "self"
+    },
+    {
+     "v": "Oracle",
+     "r": "self"
+    }
    ]
   },
   {
@@ -3559,6 +3653,15 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "stories": [
+    "iran-linked-ics-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Rockwell Automation",
+     "r": "product"
+    }
    ]
   },
   {
@@ -3625,6 +3728,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Instructure (Canvas)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -5239,7 +5348,10 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "countries": []
+   "countries": [],
+   "stories": [
+    "iran-war-2026"
+   ]
   },
   {
    "id": "ngcert-ddos-2026",
@@ -5520,6 +5632,9 @@
    "ai_conf": null,
    "countries": [
     "IR"
+   ],
+   "stories": [
+    "iran-war-2026"
    ]
   },
   {
@@ -5595,6 +5710,9 @@
    "ai_conf": null,
    "countries": [
     "NG"
+   ],
+   "stories": [
+    "bytetobreach-africa-2026"
    ]
   },
   {

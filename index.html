@@ -10,6 +10,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://atlas.fortryx.io/thumb.png">
 <link rel="icon" href="fortryx-logo.png">
+
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="artifact-thumbnail" href="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -344,6 +345,90 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
 .st.ongoing{background:var(--live);border-color:var(--live);color:#fff}
 .ciT.hot{box-shadow:inset 3px 0 0 var(--live)}
 .ciT.hot small{color:var(--live)}
+
+/* --- Dec 2: linked stories, new since last visit, trends, vendors --- */
+.fresh .inner{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;padding-block:0 12px;font-size:13px;color:var(--steel)}
+.fresh .inner>b{font:700 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--bg);background:var(--tx);padding:4px 7px;border-radius:2px;white-space:nowrap}
+.fresh .inner strong{font:700 13px var(--mono);color:var(--tx)}
+.fresh .chip{min-height:28px;font-size:11px}
+.nw{font:700 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--bg);background:var(--tx);border-radius:2px;padding:2px 4px;margin-right:6px;vertical-align:1px}
+.nw.up{background:none;color:var(--tx);box-shadow:inset 0 0 0 1px var(--tx)}
+.mk .frr{display:none;fill:none;stroke:var(--tx);stroke-width:1.2;opacity:.85}.mk.fr .frr{display:inline}
+.sty{color:var(--steel)}
+.focus{border-bottom:1px solid var(--line);background:var(--panel2);padding:12px 14px 12px;display:flex;flex-direction:column;gap:8px;max-height:48vh;overflow:auto}
+.focus .fh{display:flex;align-items:flex-start;gap:10px}
+.focus .fh small{display:block;font:700 10px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin-bottom:4px}
+.focus .fh h3{font:600 16px/1.3 var(--body);margin:0;color:var(--tx)}
+.focus .fh .back{margin-left:auto;flex:none}
+.focus p{margin:0;font-size:13px;line-height:1.55;color:var(--steel)}
+.focus .fs{font:500 11.5px/1.5 var(--mono);color:var(--mut)}.focus .fs b{color:var(--tx)}
+.focus details>summary{cursor:pointer;font:700 10.5px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);list-style:none}
+.focus details>summary::-webkit-details-marker{display:none}
+.focus details>summary::after{content:" +";color:var(--mut)}.focus details[open]>summary::after{content:" −"}
+.ctl{list-style:none;margin:8px 0 0;padding:0}
+.ctl li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:8px;padding:5px 0;border-top:1px dashed var(--line);font-size:12.5px;line-height:1.45;color:var(--tx)}
+.ctl time{font:500 11px/1.6 var(--mono);color:var(--mut);white-space:nowrap}
+.ctl button{all:unset;cursor:pointer;font:600 11px var(--mono);color:var(--accent2);margin-right:6px}
+.ctl button:hover{text-decoration:underline}
+.vtag{font:500 10px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--steel);border:1px solid var(--line2);border-radius:2px;padding:0 5px;white-space:nowrap}
+.stGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.stc{display:flex;flex-direction:column;gap:6px;text-align:left;border:1px solid var(--line);border-radius:2px;background:var(--panel);padding:12px 14px;cursor:pointer;color:var(--tx)}
+.stc:hover{background:var(--panel2);border-color:var(--line2)}
+.stc[aria-pressed=true]{background:var(--raise);box-shadow:inset 0 -2px 0 var(--accent)}
+.stc small{font:700 10px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent2)}
+.stc b{font:600 14.5px/1.3 var(--body)}
+.stc span{font:500 11.5px/1.45 var(--mono);color:var(--mut)}
+.stc .mix{width:100%;gap:2px}
+.trTiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:14px}
+.trTiles .ciT{cursor:default}
+.trGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tcard{border:1px solid var(--line);border-radius:2px;padding:12px 14px 14px;background:var(--panel)}
+.tcard h3{font:700 10.5px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin:0 0 4px}
+.tcard>p{margin:0 0 10px;font-size:12.5px;color:var(--mut);line-height:1.5}
+.tbars{display:flex;align-items:flex-end;gap:2px;height:150px;border-bottom:1px solid var(--line2);background:repeating-linear-gradient(0deg,transparent 0 36.5px,var(--line) 36.5px 37.5px)}
+.tbars .bar{flex:1;display:flex;flex-direction:column-reverse;height:100%;cursor:default;min-width:0}
+.tbars .bar span{display:block;width:100%;border-top:2px solid var(--panel)}
+.tbars .bar span:last-child{border-radius:3px 3px 0 0}
+.tbars .bar:hover span,.tbars .bar:focus span{filter:brightness(1.15)}
+.tbars .bar:focus{outline:none}.tbars .bar:focus-visible{outline:1px solid var(--accent)}
+.tlg{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;font:500 11px/1.4 var(--mono);color:var(--mut)}.tlg i{display:inline-block;width:8px;height:8px;margin-right:6px;vertical-align:0}
+.hrow{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 44px;gap:10px;align-items:center;padding:5px 0;border:0;background:none;width:100%;text-align:left;font:500 12px var(--mono);color:var(--steel);cursor:pointer}
+.hrow:hover span:first-child{color:var(--tx);text-decoration:underline;text-decoration-color:var(--accent)}
+.hrow .hb{height:6px;background:var(--line);border-radius:0 3px 3px 0;overflow:hidden}.hrow .hb i{display:block;height:100%;background:var(--steel);border-radius:0 3px 3px 0}
+.hrow b{text-align:right;color:var(--tx);font-variant-numeric:tabular-nums}
+.hrow span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dsx{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 118px;gap:10px;align-items:center;padding:5px 0;font:500 12px var(--mono);color:var(--steel)}
+.dsx>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dsx .trk{position:relative;height:18px;border-left:1px solid var(--line2)}
+.dsx .trk::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
+.dsx .trk i{position:absolute;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--outage);opacity:.45;border:1px solid var(--panel)}
+.dsx .trk em{position:absolute;top:1px;bottom:1px;width:3px;margin-left:-1.5px;background:var(--tx);border-radius:1px}
+.dsx b{color:var(--tx);font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.dsx b small{color:var(--dim)}
+.dsAxis{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) 118px;gap:10px;font:500 10.5px var(--mono);color:var(--dim)}
+.dsAxis div{position:relative;height:14px}.dsAxis div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.cvTop{list-style:none;margin:10px 0 0;padding:0}
+.cvTop li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:6px 0;border-top:1px solid var(--line);font-size:12.5px}
+.cvTop button{all:unset;cursor:pointer}.cvTop code{color:var(--accent2);font-weight:700}
+.cvTop small{color:var(--mut)}.cvTop b{font:700 12px var(--mono);color:var(--tx)}
+.ttab{width:100%;border-collapse:collapse;font:500 12px/1.4 var(--mono);color:var(--steel)}
+.ttab th,.ttab td{border-top:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}
+.ttab th:first-child,.ttab td:first-child{text-align:left;white-space:normal}
+.ttab th{color:var(--dim);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:10.5px}
+.ttip{position:fixed;z-index:60;pointer-events:none;background:#03070f;color:var(--tx);font:500 12px/1.5 var(--mono);padding:8px 10px;border:1px solid var(--line2);border-left:2px solid var(--accent);border-radius:2px;max-width:280px;opacity:0;transition:opacity .1s;white-space:pre-line;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.vendCtl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.vendCtl input{flex:1 1 260px;min-height:38px;padding:0 12px}
+.vendCtl input::placeholder{color:var(--dim)}
+.vchips{display:flex;flex-wrap:wrap;gap:5px}
+.vchips .chip b{color:var(--tx);font-weight:700}
+.vcard{margin-top:14px;border-top:1px solid var(--line2);padding-top:12px}
+.vcard h3{font:700 17px/1.2 var(--mono);margin:0 0 6px}
+.vcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px;margin-top:8px}
+.vcols h4{font:700 10.5px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin:12px 0 2px}
+.empty.sm{padding:6px 0;font-size:12px}
+@media(max-width:640px){.dsAxis span.mn{display:none}}
+@media(max-width:1100px){.trGrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.trTiles{grid-template-columns:repeat(2,minmax(0,1fr))}.vcols{grid-template-columns:minmax(0,1fr)}.hrow,.dsx,.dsAxis{grid-template-columns:minmax(0,100px) minmax(0,1fr) 92px}.hrow{grid-template-columns:minmax(0,110px) minmax(0,1fr) 34px}.stGrid{grid-template-columns:minmax(0,1fr)}.focus{max-height:none}}
 </style>
 <div class="brandbar gut"><div class="inner"><a href="https://fortryx.io" target="_blank" rel="noopener"><img src="fortryx-logo.png" alt="Fortryx" width="520" height="106"></a><span>Threat Atlas · fortryx.io</span></div></div>
 <div class="band gut"><div class="inner"><span class="cls"><b>■</b> Open-source intelligence<span class="x"> · Public sources only</span></span><span class="clk"><span>Local <b id="clkL">--:--</b></span><span>UTC <b id="clkU">--:--:--</b></span><span id="clkD">—</span></span></div></div>
@@ -353,6 +438,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
 </div></header>
 <div class="sitrep gut"><div class="inner"><span class="lbl">Sitrep</span><p id="finding">Loading incidents…</p></div></div>
 <div class="notice gut"><div class="inner"><b>Notice</b><span>Compiled from public reporting; details can change as stories develop. Being listed doesn't mean an organization was at fault, and named attackers reflect what the cited sources report. <button class="linkbtn" id="toLegal">Disclaimer and corrections</button> · <button class="linkbtn" id="toMeth">Methodology and sourcing</button></span></div></div>
+<div class="fresh gut" id="freshBar" hidden><div class="inner"><b>Since last visit</b><span id="freshTxt"></span><button class="chip" id="freshShow" aria-pressed="false">Show only these</button><button class="chip" id="freshSeen">Mark all as seen</button></div></div>
 <main class="wrap gut"><div class="inner">
   <section class="kpis" id="kpis" aria-label="Counters"></section>
   <section class="board">
@@ -388,9 +474,28 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
           <select id="range" aria-label="Time range"><option value="t">Today</option><option value="7">7 days</option><option value="14">14 days</option><option value="30">30 days</option><option value="90" selected>90 days</option><option value="365">12 months</option><option value="0">All time</option></select></div>
         <div class="count" id="count"></div>
       </div>
+      <div class="focus" id="focus" hidden aria-live="polite"></div>
       <div class="list" id="list"></div>
       <div class="detail" id="detail" hidden></div>
     </aside>
+  </section>
+  <section class="panel sec" id="stories">
+    <div class="ph"><span class="code">Story</span><h2>Linked stories</h2><span class="pm" id="stSub"></span></div>
+    <div class="body"><div class="sechead"><p>Incidents that sources tie together: one campaign, attacker or exploited flaw, a vendor breach and the customers it reached, a war's effect on infrastructure, or a run of incidents reporting treats as a wave. Open one to see every part on the map with a combined timeline.</p>
+      <div class="seg" id="stKind" role="group" aria-label="Story type"><button data-sk="all">All</button><button data-sk="camp">Campaigns &amp; attackers</button><button data-sk="sc">Supply chain</button><button data-sk="conf">Conflicts</button><button data-sk="wave">Runs of incidents</button></div></div>
+    <div class="stGrid" id="stGrid"></div><button class="chip" id="stMore" style="margin-top:10px" hidden></button></div>
+  </section>
+  <section class="panel sec" id="trends">
+    <div class="ph"><span class="code">Trend</span><h2>Trends</h2><span class="pm">From incidents on this atlas</span></div>
+    <div class="body"><div class="sechead"><p id="trNote"></p>
+      <div class="row"><div class="seg" id="trRange" role="group" aria-label="Trends time range"><button data-tr="90">90 days</button><button data-tr="365">12 months</button><button data-tr="0">All time</button></div><button class="chip" id="trTab" aria-pressed="false">Show as tables</button></div></div>
+    <div class="trTiles" id="trTiles"></div><div class="trGrid" id="trGrid"></div></div>
+  </section>
+  <section class="panel sec" id="vendors">
+    <div class="ph"><span class="code">Vend</span><h2>Vendors and supply chain</h2><span class="pm" id="vSub"></span></div>
+    <div class="body"><div class="sechead"><p>Search a technology or service supplier to see every incident that touches it: incidents at the vendor itself, organizations hit through it, its products being exploited, and accounts abused on its platform.</p></div>
+    <div class="vendCtl"><input id="vQ" type="search" placeholder="Search a vendor, for example Microsoft, Fireworks AI or AT&amp;T" list="vList" aria-label="Search vendors" autocomplete="off"><datalist id="vList"></datalist></div>
+    <div class="vchips" id="vChips"></div><div class="vcard" id="vCard" hidden></div></div>
   </section>
   <section class="panel sec" id="ci-watch">
     <div class="ph"><span class="code">CI</span><h2 id="ciTitle">Critical infrastructure watch</h2></div>
@@ -422,9 +527,9 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
     <div class="ph"><span class="code">Meth</span><h2>Method and sourcing</h2></div>
     <div class="notes">
     <div><h3>What's tracked</h3><p>Cyberattacks and ransomware that knock systems offline, confirmed data breaches, technical outages at major platforms, airline and air-traffic disruptions, and any government agency whose systems become inaccessible or compromised.</p><p>Drones (lime, four-rotor marker, and the Drones layer): one running entry per war where drones are used at scale, with its timeline and the main strike sites; separate pins for drone strikes that knock out power, water, transport, telecoms or hospitals; and drone sightings that close or delay airports or are reported by officials over military bases, power plants, ports or other critical sites. Single strikes on the front line and sightings that disrupt nothing are left out.</p><p>Also followed as topics: government internet shutdowns, GPS jamming and spoofing, undersea cable cuts and satellite outages, card and payment network outages, 911 and emergency-alert failures, rail and transit signalling, mass exploitation of a single software flaw, and waves of DDoS takedowns by hacktivist groups.</p></div>
-    <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
+    <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Linked stories group incidents only when the sources tie them together (the same campaign, attacker, flaw, vendor breach or war, or a run that reporting itself calls a wave). Vendor links name a supplier only when a source does, and say what part it played; they are not findings of fault.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
     <div><h3>Confidence and severity</h3><p>Confidence: three bars means confirmed by the organization or officials, two means reported by a single outlet or unnamed sources, one means claimed only by the attackers.</p><p>Severity: one bar is local, two is a major organization or region, three is national, global or millions of people. Critical-infrastructure tags follow the US CISA sector list, applied worldwide.</p></div>
-    <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p></div>
+    <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p><p>"New" and "Updated" badges compare the data with what this browser showed on your last visit. That record stays in your browser and isn't sent anywhere.</p></div>
     <div><h3>Using this data</h3><p>The atlas data (incident summaries, timelines, fields and the downloads) is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)</a>. You can share and adapt it for free, including in news reporting, research, teaching and internal security work, as long as you credit "Fortryx Threat Atlas" with a link to fortryx.io and don't use it commercially.</p><p>Commercial use, such as putting it in a product, feed or service you sell, needs permission first: get in touch through <a href="https://fortryx.io" target="_blank" rel="noopener">fortryx.io</a>. The licence covers Fortryx's own work only. Linked articles belong to their publishers, and the Fortryx name and logo aren't licensed.</p></div>
     </div>
   </section>
@@ -465,7 +570,7 @@ const stCls=i=>i.archived?"":stale(i)?"stale":esc(i.status);
 const statLabel=i=>i.archived&&i.status!=="resolved"?`Last reported: ${STAT[i.status]||i.status}`:stale(i)?"No recent reports":(STAT[i.status]||i.status);
 const localDay=t=>{const z=n=>String(n).padStart(2,"0");return `${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`};
 let store={};try{store=JSON.parse(localStorage.getItem("ct-filters")||"{}")}catch(e){}
-const S={types:new Set(store.types?[...store.types,...(store.tv>=2?[]:["drone"])]:Object.keys(TYPES)),stat:store.stat||"all",gov:false,ci:false,ciSector:null,q:"",range:store.range??"90",sel:null,ciRange:store.ciRange??"365",g:store.g||"year",ay:"all",ar:"all",at:"all",aci:false,topic:null,vec:"all",att:"all",sort:store.sort||"new",atop:"all",cvr:store.cvr||"30",cvq:"",cvrw:false,cvcrit:false,cvv:null,cvAll:false,layer:store.layer||"all",ctry:store.ctry||"all",actry:"all"};
+const S={types:new Set(store.types?[...store.types,...(store.tv>=2?[]:["drone"])]:Object.keys(TYPES)),stat:store.stat||"all",gov:false,ci:false,ciSector:null,q:"",range:store.range??"90",sel:null,ciRange:store.ciRange??"365",g:store.g||"year",ay:"all",ar:"all",at:"all",aci:false,topic:null,vec:"all",att:"all",sort:store.sort||"new",atop:"all",cvr:store.cvr||"30",cvq:"",cvrw:false,cvcrit:false,cvv:null,cvAll:false,layer:store.layer||"all",ctry:store.ctry||"all",actry:"all",focus:null,fresh:false,sk:"all",stAll:false,tr:store.tr||"90",trt:false,vq:"",vsel:null,vAll:false};
 let CV=null,CVX=new Map(),LIVE=false;
 const SECTORS=["Energy","Water","Healthcare","Transportation","Communications","Government","Financial services","Food & agriculture","IT","Critical manufacturing","Defense","Emergency services","Nuclear","Chemical","Multiple"];
 const REGIONS=["North America","Europe","Asia-Pacific","Middle East","Africa","Latin America & Caribbean","Global / multi-region"];
@@ -506,17 +611,17 @@ const EXP=new Set();
 let DATA=[],META={},world=null,proj,path,zoomer,gMap,gMk,K=1;
 const $=id=>document.getElementById(id);
 $("range").value=String(S.range);
-const save=()=>{try{localStorage.setItem("ct-filters",JSON.stringify({tv:2,types:[...S.types],stat:S.stat,range:S.range,ciRange:S.ciRange,g:S.g,sort:S.sort,cvr:S.cvr,layer:S.layer,ctry:S.ctry}))}catch(e){}};
+const save=()=>{try{localStorage.setItem("ct-filters",JSON.stringify({tv:2,types:[...S.types],stat:S.stat,range:S.range,ciRange:S.ciRange,g:S.g,sort:S.sort,cvr:S.cvr,layer:S.layer,ctry:S.ctry,tr:S.tr}))}catch(e){}};
 const today=()=>new Date();
 const rDays=r=>r==="t"?0:Number(r);
 const rOff=r=>Math.max(0,rDays(r)-1);
 const within=(i,r)=>{if(r==="0")return true;const n=today(),lim=localDay(new Date(n.getFullYear(),n.getMonth(),n.getDate()-rOff(r)));return (i.last||i.start)>=lim};
 const inRange=i=>within(i,S.range);
-const matches=i=>{if(!S.types.has(i.type))return false;if(S.ctry!=="all"&&!ctryOf(i).includes(S.ctry))return false;if(S.layer!=="all"&&!LAYERS[S.layer].t(i))return false;if(S.gov&&!i.gov)return false;if(S.ci&&!i.ci)return false;if(S.ciSector&&i.ci!==S.ciSector)return false;
+const matches=i=>{if(S.focus)return focusSet().has(i.id);if(S.fresh&&!freshOf(i))return false;if(!S.types.has(i.type))return false;if(S.ctry!=="all"&&!ctryOf(i).includes(S.ctry))return false;if(S.layer!=="all"&&!LAYERS[S.layer].t(i))return false;if(S.gov&&!i.gov)return false;if(S.ci&&!i.ci)return false;if(S.ciSector&&i.ci!==S.ciSector)return false;
   if(S.stat==="active"&&!active(i))return false;if(S.stat==="investigating"&&(i.status!=="investigating"||stale(i)))return false;if(S.stat==="stale"&&!stale(i))return false;if(S.stat==="resolved"&&i.status!=="resolved")return false;
   if(S.topic&&!hasTopic(i,S.topic))return false;if(S.vec!=="all"&&i.vector!==S.vec)return false;
   if(S.att!=="all"&&(S.att==="named"?!i.actor||i.actor_conf==="unknown":i.actor_conf!==S.att))return false;
-  if(!inRange(i))return false;if(S.q){const h=(i.title+" "+i.org+" "+i.place+" "+i.sector+" "+(i.ci||"")+" "+(i.region||"")+" "+(i.actor||"")+" "+(i.vector_detail||"")+" "+ctryOf(i).map(cname).join(" ")).toLowerCase();if(!h.includes(S.q))return false}return true};
+  if(!S.fresh&&!inRange(i))return false;if(S.q){const h=(i.title+" "+i.org+" "+i.place+" "+i.sector+" "+(i.ci||"")+" "+(i.region||"")+" "+(i.actor||"")+" "+(i.vector_detail||"")+" "+ctryOf(i).map(cname).join(" ")).toLowerCase();if(!h.includes(S.q))return false}return true};
 
 function drawControls(){
   $("types").innerHTML=Object.entries(TYPES).map(([k,v])=>`<button class="chip" data-t="${k}" aria-pressed="${S.types.has(k)}"><i style="background:${v.c}"></i>${v.l}</button>`).join("");
@@ -556,10 +661,10 @@ function nextRun(u){const t=+u,runs=(META.schedule_utc||RUNS_UTC).map(r=>r.split
 function runLabel(ms){const d=new Date(ms),n=new Date(),same=d.toDateString()===n.toDateString(),tm=d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"});
   if(same)return tm;const tmw=new Date(n);tmw.setDate(n.getDate()+1);return(d.toDateString()===tmw.toDateString()?"tomorrow ":d.toLocaleDateString(undefined,{weekday:"short"})+" ")+tm}
 let VIEW=[];
-const EXP_COLS=["id","title","org","type","status","confidence","severity","start","last","restored","duration_h","place","countries","region","lat","lon","sector","ci","gov","hospital","vector","vector_detail","actor","actor_conf","affected","affected_unit","affected_q","ransom_demanded","ransom_paid","cost_usd","cves","topics","ai","summary","impact","sources"];
-function expRows(){return VIEW.map(i=>{const o={};for(const k of EXP_COLS)o[k]=i[k];o.countries=ctryOf(i);o.sources=(i.sources||[]).map(s=>({name:s.n,url:s.u}));if(i.archived)o.archived=true;return o})}
+const EXP_COLS=["id","title","org","type","status","confidence","severity","start","last","restored","duration_h","place","countries","region","lat","lon","sector","ci","gov","hospital","vector","vector_detail","actor","actor_conf","affected","affected_unit","affected_q","ransom_demanded","ransom_paid","cost_usd","cves","topics","ai","stories","vendors","summary","impact","sources"];
+function expRows(){return VIEW.map(i=>{const o={};for(const k of EXP_COLS)o[k]=i[k];o.countries=ctryOf(i);o.sources=(i.sources||[]).map(s=>({name:s.n,url:s.u}));o.stories=(i.stories||[]).map(stTitle);o.vendors=vendorsOf(i).map(x=>`${x.v} (${ROLE[x.r]})`);if(i.archived)o.archived=true;return o})}
 function expName(ext){const r=S.range==="0"?"all-time":S.range==="t"?"today":S.range==="365"?"12-months":`${S.range}-days`;return `fortryx-threat-atlas-${localDay(new Date())}-${r}.${ext}`}
-function expFilters(){const f={time_range:S.range==="0"?"all time":S.range==="t"?"today":S.range==="365"?"12 months":`${S.range} days`};if(S.types.size<Object.keys(TYPES).length)f.types=[...S.types].map(t=>TYPES[t].l);if(S.stat!=="all")f.status=S.stat;if(S.layer!=="all")f.layer=S.layer;if(S.gov)f.government_only=true;if(S.ci)f.critical_infrastructure_only=true;if(S.ciSector)f.ci_sector=S.ciSector;if(S.topic)f.topic=S.topic;if(S.vec!=="all")f.vector=S.vec;if(S.att!=="all")f.attribution=S.att;if(S.ctry!=="all")f.country=S.ctry;if(S.q)f.search=S.q;f.sort=S.sort;return f}
+function expFilters(){const f={time_range:S.range==="0"?"all time":S.range==="t"?"today":S.range==="365"?"12 months":`${S.range} days`};if(S.types.size<Object.keys(TYPES).length)f.types=[...S.types].map(t=>TYPES[t].l);if(S.stat!=="all")f.status=S.stat;if(S.layer!=="all")f.layer=S.layer;if(S.gov)f.government_only=true;if(S.ci)f.critical_infrastructure_only=true;if(S.ciSector)f.ci_sector=S.ciSector;if(S.topic)f.topic=S.topic;if(S.vec!=="all")f.vector=S.vec;if(S.att!=="all")f.attribution=S.att;if(S.ctry!=="all")f.country=S.ctry;if(S.q)f.search=S.q;if(S.fresh)f.new_since_last_visit=true;if(S.focus){return {time_range:"all time",[S.focus.k==="story"?"linked_story":"vendor"]:S.focus.k==="story"?stTitle(S.focus.id):S.focus.id}}f.sort=S.sort;return f}
 function dlNote(t){const n=$("dlNote");if(n)n.textContent=t}
 async function dlBlob(blob,name){
   let ns=null;try{if(window.claude&&typeof claude.use==="function")ns=await claude.use("downloads")}catch(e){}
@@ -625,11 +730,11 @@ function drawList(){
   const F=DATA.filter(matches).sort(val?(a,b)=>((val(b)??-1)-(val(a)??-1))||byNew(a,b):byNew);
   const known=F.filter(i=>i.affected!=null&&PEOPLE.has(i.affected_unit)),tot=known.reduce((s,i)=>s+i.affected,0);
   const sl={new:"newest activity first",aff:"most affected first",dur:"longest disruption first",cost:"highest cost or ransom first"}[S.sort];
-  $("count").innerHTML=`<b>${F.length}</b> / ${DATA.length} incidents · ${sl}`+(known.length?` · known exposure <b>${fmtN(tot)}</b> people, records and accounts across ${known.length}`:"");
+  $("count").innerHTML=S.focus?`<b>${F.length}</b> incidents in this ${S.focus.k==="story"?"story":"vendor view"}, all dates · ${sl}`:`<b>${F.length}</b> / ${DATA.length} incidents${S.fresh?" new or updated since your last visit":""} · ${sl}`+(known.length?` · known exposure <b>${fmtN(tot)}</b> people, records and accounts across ${known.length}`:"");
   VIEW=F;
   $("logMeta").textContent=`${F.length} shown`;
   {const rl=S.range==="0"?"All time":S.range==="t"?"Today":S.range==="365"?"12 months":`${S.range} days`;$("ftogSum").textContent=`${rl} · ${F.length} shown`}
-  $("list").innerHTML=F.length?F.map(i=>`<button class="item" data-id="${esc(i.id)}"><i class="tk" style="background:${TYPES[i.type].c}"></i><span class="im">${layerOf(i)?icon(layerOf(i),"var(--steel)",11)+" ":""}${fmtC(i.last||i.start)} · <span title="${esc(ctryOf(i).map(cname).join(", "))}">${esc(ccTxt(i))}</span> · ${esc(TYPES[i.type].l)}${isHosp(i)?" · Hospital":i.ci?` · CI ${esc(i.ci)}`:""}${isAI(i)?` · <span class="aitag">AI</span>`:""}${trust(i)}</span><b>${esc(i.title)}</b><span class="is"><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${bars3(i.severity||1,"sv")}</span><small>${esc(i.org)} · ${esc(i.place)}${S.sort==="aff"&&i.affected!=null?` · <b class="num">${esc(affTxt(i))}</b>`:S.sort==="dur"&&i.duration_h!=null?` · <b class="num">${esc(durTxt(i))}</b>`:S.sort==="cost"&&money(i)?` · <b class="num">${fmtUSD(money(i))}</b>`:""}</small></button>`).join(""):`<div class="empty">No incidents match these filters. Try a wider time range or clear the search.</div>`;
+  $("list").innerHTML=F.length?F.map(i=>`<button class="item" data-id="${esc(i.id)}"><i class="tk" style="background:${TYPES[i.type].c}"></i><span class="im">${freshBadge(i)}${layerOf(i)?icon(layerOf(i),"var(--steel)",11)+" ":""}${fmtC(i.last||i.start)} · <span title="${esc(ctryOf(i).map(cname).join(", "))}">${esc(ccTxt(i))}</span> · ${esc(TYPES[i.type].l)}${isHosp(i)?" · Hospital":i.ci?` · CI ${esc(i.ci)}`:""}${isAI(i)?` · <span class="aitag">AI</span>`:""}${(i.stories||[]).length&&!(S.focus&&S.focus.k==="story")?` · <span class="sty" title="${esc((i.stories||[]).map(stTitle).join("; "))}">◆ Story</span>`:""}${trust(i)}</span><b>${esc(i.title)}</b><span class="is"><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${bars3(i.severity||1,"sv")}</span><small>${S.focus&&S.focus.k==="vendor"?(x=>x?`<span class="vtag">${ROLEX[x.r]}</span> `:"")(vendorsOf(i).find(x=>x.v===S.focus.id)):""}${esc(i.org)} · ${esc(i.place)}${S.sort==="aff"&&i.affected!=null?` · <b class="num">${esc(affTxt(i))}</b>`:S.sort==="dur"&&i.duration_h!=null?` · <b class="num">${esc(durTxt(i))}</b>`:S.sort==="cost"&&money(i)?` · <b class="num">${fmtUSD(money(i))}</b>`:""}</small></button>`).join(""):`<div class="empty">No incidents match these filters. Try a wider time range or clear the search.</div>`;
   const ids=new Set(F.map(i=>i.id));
   if(gMk){gMk.selectAll(".mk").classed("dim",d=>!ids.has(d.id));gMap.selectAll(".extra,.link").style("display",d=>ids.has(d.i.id)||d.i.id===S.sel?null:"none");recluster()}
   const glob=F.filter(i=>i.lat==null);$("tray").hidden=!glob.length;
@@ -637,14 +742,14 @@ function drawList(){
 }
 function drawDetail(){
   const i=DATA.find(x=>x.id===S.sel);
-  if(!i){$("detail").hidden=true;$("list").hidden=false;document.querySelector(".filters").hidden=false;return}
-  $("list").hidden=true;document.querySelector(".filters").hidden=true;$("detail").hidden=false;
+  if(!i){$("detail").hidden=true;$("list").hidden=false;document.querySelector(".filters").hidden=!!S.focus;$("ftog").hidden=!!S.focus;drawFocus();return}
+  $("list").hidden=true;document.querySelector(".filters").hidden=true;$("focus").hidden=true;$("detail").hidden=false;
   const tl=[...(i.timeline||[])].sort((a,b)=>a.d.localeCompare(b.d));
   const cl=CLV[i.confidence]||1;
-  $("detail").innerHTML=`<button class="back" id="back">← Event log</button>
+  $("detail").innerHTML=`<button class="back" id="back">← ${S.focus?(S.focus.k==="story"?"Story":"Vendor view"):"Event log"}</button>
   <div class="ref"><span>Ref <b>FTA-${esc(i.id.toUpperCase())}</b></span><span>${esc(RCODE[i.region]||"")}</span><span>${ll(i.lat,i.lon)}</span></div>
   <h2>${esc(i.title)}</h2>
-  <div class="badges"><span class="chip" style="cursor:default"><i style="background:${TYPES[i.type].c}"></i>${TYPES[i.type].l}</span><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${i.gov?`<span class="st gov">Government</span>`:""}${i.ci?`<span class="tag ci" style="margin-left:0">CI · ${esc(i.ci)}</span>`:""}${isHosp(i)?`<span class="tag hosp" style="margin-left:0">${icon("hospital","var(--tx)",11)} Hospital</span>`:""}${isAI(i)?`<span class="tag ai" style="margin-left:0">AI · ${esc(AIROLE[i.ai])}</span>`:""}</div>
+  <div class="badges"><span class="chip" style="cursor:default"><i style="background:${TYPES[i.type].c}"></i>${TYPES[i.type].l}</span><span class="st ${stCls(i)}">${esc(statLabel(i))}</span>${i.gov?`<span class="st gov">Government</span>`:""}${i.ci?`<span class="tag ci" style="margin-left:0">CI · ${esc(i.ci)}</span>`:""}${isHosp(i)?`<span class="tag hosp" style="margin-left:0">${icon("hospital","var(--tx)",11)} Hospital</span>`:""}${isAI(i)?`<span class="tag ai" style="margin-left:0">AI · ${esc(AIROLE[i.ai])}</span>`:""}${freshBadge(i)}</div>${(i.stories||[]).length?`<p class="srcnote" style="margin:10px 0 0">Part of ${i.stories.map(s=>{const n=stMembers(s).length;return `<button class="linkbtn" data-story="${esc(s)}">${esc(stTitle(s))}</button> (${n} incident${n===1?"":"s"})`}).join("; ")}</p>`:""}
   <dl class="readout">
    <div><dt>Organization</dt><dd>${esc(i.org)}</dd></div><div><dt>Location</dt><dd>${esc(i.place)}</dd></div>
    <div><dt>Severity</dt><dd>${bars3(i.severity||1,"sevm")}${["","Local","Major / regional","National / global"][i.severity||1]}</dd></div>
@@ -676,6 +781,7 @@ function detailRows(i){const mal=i.cause==="malicious",r=[],na=t=>`<dd class="na
     r.push(`<dt>Ransom</dt>${p.length?`<dd>${p.join(" · ")}</dd>`:na("Not disclosed")}`)}
   if(i.cost_usd||i.cost_note)r.push(`<dt>Cost or loss</dt><dd>${i.cost_usd?fmtUSD(i.cost_usd):""}${i.cost_usd&&i.cost_note?" · ":""}${esc(i.cost_note||"")}</dd>`);
   if(i.legal)r.push(`<dt>Fines, lawsuits, probes</dt><dd>${esc(i.legal)}</dd>`);
+  {const vs=vendorsOf(i);if(vs.length)r.push(`<dt>Vendors involved</dt><dd>${vs.map(x=>`<button class="linkbtn" data-vendor="${esc(x.v)}">${esc(x.v)}</button> <small>${esc(ROLE[x.r])}</small>`).join("<br>")}</dd>`)}
   if((i.cves||[]).length)r.push(`<dt>Software flaws</dt><dd>${i.cves.map(c=>{const k=CVX.get(c);const bits=[];if(k&&k.cvss!=null)bits.push(`CVSS ${k.cvss}`);if(k&&k.added)bits.push(`on CISA's exploited list since ${fmt(k.added)}`);if(k&&k.ransom)bits.push("used in ransomware");
     return `<a href="https://nvd.nist.gov/vuln/detail/${encodeURIComponent(c)}" target="_blank" rel="noopener noreferrer"><code>${esc(c)}</code></a>${bits.length?` <small>(${esc(bits.join(", "))})</small>`:""}`}).join("<br>")}</dd>`);
   return r.join("")}
@@ -733,7 +839,7 @@ function drawCves(){
     <p><a href="https://nvd.nist.gov/vuln/detail/${encodeURIComponent(x.id)}" target="_blank" rel="noopener noreferrer">NVD</a> · <a href="https://www.cve.org/CVERecord?id=${encodeURIComponent(x.id)}" target="_blank" rel="noopener noreferrer">CVE.org</a></p>
     ${(x.incidents||[]).map(id=>{const i=DATA.find(d=>d.id===id);return i?`<button class="chip" data-id="${esc(i.id)}"><i style="background:${TYPES[i.type].c}"></i>${esc(i.title)}</button>`:""}).join("")}</div></details>`).join("")+(F.length>25?`<button class="chip" id="cvMore" style="margin:10px 0">${S.cvAll?"Show fewer":`Show all ${F.length}`}</button>`:""):`<p class="empty">No exploited vulnerabilities match. Try a longer period or clear a filter.</p>`;
 }
-function loadCves(){fetch("cves.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;CV=d;CVX=new Map([...(d.other||[]),...d.items].map(x=>[x.id,x]));drawCves();if(S.sel)drawDetail()}).catch(()=>{$("cvList").innerHTML=`<p class="empty">Couldn't load vulnerability data.</p>`})}
+function loadCves(){fetch("cves.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;CV=d;CVX=new Map([...(d.other||[]),...d.items].map(x=>[x.id,x]));VC.clear();VIDX=null;FS=null;drawCves();drawTrends();drawVendors();if(!S.focus&&/^#vendor-/.test(location.hash))route();if(S.focus&&S.focus.k==="vendor"){refresh();drawFocus()}if(S.sel)drawDetail()}).catch(()=>{$("cvList").innerHTML=`<p class="empty">Couldn't load vulnerability data.</p>`})}
 /* live push: shared db rows written at each refresh are merged into the page as they arrive */
 function toast(kind,title,id){const t=document.createElement("button");t.innerHTML=`<small>${esc(kind)}</small>${esc(title)}`;if(id)t.dataset.id=id;$("toast").prepend(t);setTimeout(()=>t.remove(),12000);while($("toast").children.length>4)$("toast").lastChild.remove()}
 function applyLive(docs,first){let mapChanged=false,cvChanged=false;
@@ -744,7 +850,7 @@ function applyLive(docs,first){let mapChanged=false,cvChanged=false;
       if(ix>=0)DATA[ix]=inc;else DATA.push(inc);mapChanged=true;if(!first)toast(prev?"Updated":"New incident",inc.title,inc.id)}
     else if(b._kind==="cve"&&b.id&&b.added&&CV){const x={...b};delete x._kind;const ix=CV.items.findIndex(c=>c.id===x.id);if(ix>=0){if(JSON.stringify(CV.items[ix])===JSON.stringify(x))continue;CV.items[ix]=x}else{CV.items.unshift(x);if(!first)toast("Newly exploited flaw",`${x.id} · ${x.vendor} ${x.product}`,null)}CVX.set(x.id,x);cvChanged=true}
     else if(b._kind==="meta"&&b.updated&&(!META.updated||b.updated>META.updated)){META={...META,updated:b.updated};drawHeader()}}
-  if(mapChanged){refresh();drawArchive();drawBars();drawMap();route()}
+  if(mapChanged){VC.clear();VIDX=null;FS=null;saveSeen();refresh();drawArchive();drawBars();drawMap();route();drawStories();drawTrends();drawVendors()}
   if(cvChanged){CV.items.sort((a,b)=>b.added.localeCompare(a.added)||b.id.localeCompare(a.id));drawCves()}}
 async function goLive(){if(!(window.claude&&typeof window.claude.use==="function"))return;let db=null;try{db=await window.claude.use("db")}catch(e){return}if(!db)return;
   let first=true;const timer=setTimeout(()=>{},10000);
@@ -790,6 +896,7 @@ function drawMap(){
   mk.classed("act",active);mk.append("circle").attr("class","halo").attr("fill",d=>TYPES[d.type].c);
   mk.filter(isAI).append("circle").attr("class","airing").attr("vector-effect","non-scaling-stroke");
   mk.filter(active).append("circle").attr("class","pulse").attr("stroke","var(--live)");
+  mk.append("circle").attr("class","frr").attr("vector-effect","non-scaling-stroke");
   const sym=mk.append("g").attr("class","sym");sym.append("path").attr("class","dot").attr("vector-effect","non-scaling-stroke").attr("d",d=>SHP[layerOf(d)||"dot"]).attr("fill",d=>TYPES[d.type].c);
   sym.filter(d=>GLY[layerOf(d)]).append("path").attr("class","gly").attr("d",d=>GLY[layerOf(d)].d).attr("fill",d=>GLY[layerOf(d)].s?"none":null).attr("stroke",d=>GLY[layerOf(d)].s?"var(--bg)":null).attr("stroke-width",d=>GLY[layerOf(d)].s||null).attr("stroke-linecap","round");
   gCl=gMap.append("g").attr("class","clusters");
@@ -799,10 +906,10 @@ function drawMap(){
   svg.on("mousemove.coord",ev=>{const t=d3.zoomTransform(svg.node()),p=t.invert(d3.pointer(ev,svg.node())),g=proj.invert(p);$("coord").textContent=g&&isFinite(g[0])&&Math.abs(g[1])<=90&&Math.abs(g[0])<=180?`LAT ${g[1].toFixed(2)}  LON ${g[0].toFixed(2)}  ·  Z ${K.toFixed(1)}×`:`LAT —  LON —  ·  Z ${K.toFixed(1)}×`});
   $("mapMeta").textContent=`${pts.length} plotted · ${DATA.filter(i=>i.lat==null).length} global`;
   size();drawList();mark();recluster();
-  function size(){const sz=d=>layerOf(d)?Math.max(rad(d),7.5):rad(d);mk.selectAll("circle").attr("r",d=>sz(d)/KS());mk.select(".halo").attr("r",d=>sz(d)*2.1/KS());mk.select(".airing").attr("r",d=>sz(d)*1.6/KS());mk.select(".sym").attr("transform",d=>`scale(${sz(d)/KS()})`);ex.attr("r",3/KS());
+  function size(){const sz=d=>layerOf(d)?Math.max(rad(d),7.5):rad(d);mk.selectAll("circle").attr("r",d=>sz(d)/KS());mk.select(".halo").attr("r",d=>sz(d)*2.1/KS());mk.select(".airing").attr("r",d=>sz(d)*1.6/KS());mk.select(".frr").attr("r",d=>sz(d)*1.35/KS());mk.select(".sym").attr("transform",d=>`scale(${sz(d)/KS()})`);ex.attr("r",3/KS());
     gMap.selectAll(".land,.grat").attr("stroke-width",.5/K);gMap.selectAll(".sphere").attr("stroke-width",1/K);gMap.selectAll(".link").attr("stroke-width",1/K)}
 }
-function mark(){if(gMk){gMk.selectAll(".mk").classed("sel",d=>d.id===S.sel);recluster()}}
+function mark(){if(gMk){gMk.selectAll(".mk").classed("sel",d=>d.id===S.sel).classed("fr",d=>!!freshOf(d));recluster()}}
 /* marker clustering: nearby markers (on screen) merge into a numbered bubble; click to zoom in */
 let RAW=new Map(),gCl=null,MW=0,MH=0,clRAF=0;const KS=()=>Math.pow(K,.8);
 function reclusterSoon(){if(clRAF)return;clRAF=requestAnimationFrame(()=>{clRAF=0;recluster()})}
@@ -841,9 +948,175 @@ function flyTo(i){if(!zoomer||i.lat==null)return;const p=proj([i.lon,i.lat]),W=$
   const t=d3.zoomIdentity.translate(W/2-p[0]*k,H/2-p[1]*k).scale(k);const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
   (reduce?d3.select("#map"):d3.select("#map").transition().duration(650)).call(zoomer.transform,t)}
 function select(id){if(location.hash.slice(1)!==id)location.hash=id;else route()}
-function route(){const id=decodeURIComponent(location.hash.slice(1));S.sel=DATA.some(i=>i.id===id)?id:null;drawDetail();mark();
+function route(){const id=decodeURIComponent(location.hash.slice(1));
+  const fm=/^(story|vendor)-(.+)$/.exec(id),fid=fm?(fm[1]==="story"?(STORIES[fm[2]]||DATA.some(i=>(i.stories||[]).includes(fm[2]))?fm[2]:null):[...vIndex().keys()].find(v=>vSlug(v)===fm[2])||null):null;
+  if(fm&&fid){const same=S.focus&&S.focus.k===fm[1]&&S.focus.id===fid;S.focus={k:fm[1],id:fid};if(fm[1]==="vendor")S.vsel=fid;if(!same){FS=null;S.fresh=false}S.sel=null;drawDetail();refresh();drawStories();drawVendors();mark();if(!same)fitIds(focusSet());return}
+  S.sel=DATA.some(i=>i.id===id)?id:null;drawDetail();mark();
   const i=DATA.find(x=>x.id===S.sel);if(i){flyTo(i);if(innerWidth<1000)$("side").scrollIntoView({behavior:"smooth",block:"start"})}}
-function refresh(){save();drawControls();drawKpis();drawHeader();drawList();drawCI()}
+/* ---------- Dec 2: linked stories, vendors, new since last visit, trends ---------- */
+const SKIND={campaign:"Campaign",flaw:"Exploited flaw","supply-chain":"Supply chain",actor:"Attacker spree",conflict:"Conflict",wave:"Run of incidents"};
+const SKGRP={all:["All stories",null],camp:["Campaigns, flaws & attackers",["campaign","flaw","actor"]],sc:["Supply chain",["supply-chain"]],conf:["Conflicts",["conflict"]],wave:["Runs of incidents",["wave"]]};
+const ROLE={self:"incident at the vendor",via:"hit through the vendor",product:"vendor's product exploited or abused",platform:"account on the vendor's platform abused"};
+const ROLEH={self:"At the vendor",via:"Organizations hit through it",product:"Its products exploited or abused",platform:"Accounts abused on its platform"};
+const ROLEX={self:"At",via:"Through",product:"Product",platform:"Platform"};
+const RORD={self:0,via:1,product:2,platform:3};
+const VALIAS={broadcom:"Broadcom (VMware)",vmware:"Broadcom (VMware)",meta:"Meta (React)",react:"Meta (React)",aws:"Amazon Web Services",amazon:"Amazon Web Services",progress:"Progress Software (MOVEit)",moveit:"Progress Software (MOVEit)","next.js":"Vercel (Next.js)",nextjs:"Vercel (Next.js)",vercel:"Vercel (Next.js)",azure:"Microsoft",outlook:"Microsoft",office:"Microsoft",m365:"Microsoft",github:"GitHub",pypi:"PyPI",att:"AT&T","at&t":"AT&T",crowdstrike:"CrowdStrike",cloudflare:"Cloudflare",vmware:"Broadcom (VMware)",cuenote:"Yumirulink (Cuenote FC)",canvas:"Instructure (Canvas)",muse:"Collins Aerospace (MUSE)",codered:"OnSolve (CodeRED)",karte:"PLAID (KARTE)",todoist:"Doist (Todoist)","wp rocket":"WP Media (WP Rocket)",contabilis:"3Tecnos (Contabilis)",docomo:"NTT Docomo",telcel:"Telcel (América Móvil)"};
+const vCanon=v=>{const k=String(v||"").trim();return VALIAS[k.toLowerCase()]||k};
+let STORIES={},VC=new Map(),VIDX=null,FS=null;
+function vendorsOf(i){if(VC.has(i.id))return VC.get(i.id);const out=[],seen=new Map();
+  const add=(v,r)=>{v=vCanon(v);if(!v)return;const p=seen.get(v);if(p==null){seen.set(v,out.length);out.push({v,r})}else if(RORD[r]<RORD[out[p].r])out[p].r=r};
+  (i.vendors||[]).forEach(x=>x&&add(x.v,ROLE[x.r]?x.r:"self"));
+  (i.cves||[]).forEach(c=>{const k=CVX.get(c);if(k&&k.vendor)add(k.vendor,"product")});
+  if(CV)VC.set(i.id,out);return out}
+function vIndex(){if(VIDX)return VIDX;const m=new Map();DATA.forEach(i=>vendorsOf(i).forEach(({v,r})=>{if(!m.has(v))m.set(v,{v,items:[]});m.get(v).items.push({i,r})}));if(CV)VIDX=m;return m}
+const vFind=q=>{q=String(q||"").trim().toLowerCase();if(!q)return null;const a=VALIAS[q];if(a&&vIndex().has(a))return a;for(const v of vIndex().keys())if(v.toLowerCase()===q)return v;return null};
+const escRe=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function vMentions(v,skip){const parts=v.split(/ \(|\)/).map(s=>s.trim()).filter(s=>s.length>2);if(!parts.length)return [];
+  const rx=new RegExp(`(^|[^\\w])(${parts.map(escRe).join("|")})($|[^\\w])`,"i");
+  return DATA.filter(i=>!skip.has(i.id)&&rx.test(`${i.title} ${i.org} ${i.summary||""} ${i.impact||""} ${i.vector_detail||""}`))}
+const stTitle=id=>(STORIES[id]&&STORIES[id].title)||id.replace(/-/g," ");
+const stMembers=id=>DATA.filter(i=>(i.stories||[]).includes(id));
+function focusSet(){if(FS)return FS;let s=new Set();if(S.focus){if(S.focus.k==="story")s=new Set(stMembers(S.focus.id).map(i=>i.id));else{const e=vIndex().get(S.focus.id);if(e)s=new Set(e.items.map(x=>x.i.id))}}FS=s;return s}
+const vSlug=v=>String(v).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const fKey=f=>f?`${f.k}-${f.k==="story"?f.id:vSlug(f.id)}`:"";
+const fHash=()=>fKey(S.focus);
+const shortOrg=i=>{const o=String(i.org||i.title);return o.length>42?o.slice(0,40)+"…":o};
+function setFocus(f){if(f){const h=fKey(f);if(location.hash.slice(1)!==h)location.hash=h;else{S.focus=null;route()}}
+  else{S.focus=null;FS=null;if(/^#(story|vendor)-/.test(location.hash))history.pushState("",document.title,location.pathname+location.search);S.sel=null;drawDetail();refresh();drawStories();drawVendors();mark()}}
+function unfocus(){if(!S.focus)return;S.focus=null;FS=null;if(/^#(story|vendor)-/.test(location.hash))history.pushState("",document.title,location.pathname+location.search);drawStories();drawVendors()}
+function drawFocus(){const el=$("focus");if(!el)return;if(!S.focus){el.hidden=true;el.innerHTML="";return}
+  el.hidden=!!S.sel;const L=DATA.filter(i=>focusSet().has(i.id));
+  const first=L.map(i=>i.start).sort()[0],last=L.map(i=>i.last||i.start).sort().pop(),cs=new Set(L.flatMap(ctryOf)),act=L.filter(active).length;
+  const known=L.filter(i=>i.affected!=null&&PEOPLE.has(i.affected_unit)),tot=known.reduce((s,i)=>s+i.affected,0);
+  const stats=`<b>${L.length}</b> incident${L.length===1?"":"s"}${first?` · ${fmt(first)} to ${fmt(last)}`:""}${cs.size?` · <b>${cs.size}</b> countr${cs.size===1?"y":"ies"}`:""}${act?` · <b>${act}</b> still disrupting`:""}${known.length?` · at least <b>${fmtN(tot)}</b> people, records or accounts`:""}`;
+  if(S.focus.k==="story"){const st=STORIES[S.focus.id]||{};
+    const T=L.flatMap(i=>(i.timeline||[]).map(e=>({...e,i}))).sort((a,b)=>a.d.localeCompare(b.d)||a.i.id.localeCompare(b.i.id));
+    el.innerHTML=`<div class="fh"><div><small>Linked story · ${esc(SKIND[st.kind]||"Story")}</small><h3>${esc(stTitle(S.focus.id))}</h3></div><button class="back" data-fclear>✕ Close</button></div>${st.summary?`<p>${esc(st.summary)}</p>`:""}<div class="fs">${stats}</div>
+    <details${L.length<=3?" open":""}><summary>Combined timeline · ${T.length} entries</summary><ol class="ctl">${T.map(e=>`<li><time>${e.approx?"≈ ":""}${fmtC(e.d)}</time><span><button data-id="${esc(e.i.id)}" title="${esc(e.i.title)}">${esc(shortOrg(e.i))}</button>${esc(e.t)}</span></li>`).join("")}</ol></details>`}
+  else{const v=S.focus.id,e=vIndex().get(v),items=e?e.items:[],rc={};items.forEach(x=>rc[x.r]=(rc[x.r]||0)+1);
+    el.innerHTML=`<div class="fh"><div><small>Vendor and supply chain</small><h3>${esc(v)}</h3></div><button class="back" data-fclear>✕ Close</button></div><div class="fs">${stats}</div><div class="fs">${Object.keys(ROLE).filter(r=>rc[r]).map(r=>`<b>${rc[r]}</b> ${esc(ROLE[r].replace("the vendor",v))}`).join(" · ")}</div><p class="srcnote" style="margin:0">Links follow what the sources say. Being listed doesn't mean the vendor was at fault.</p>`}}
+/* new since your last visit: compared with what this browser saw last time; stored only in this browser */
+const sig=i=>`${i.last||i.start}|${(i.timeline||[]).length}|${i.status}|${(i.sources||[]).length}`;
+let BASE=null,BASE_AT=null;
+function snapNow(){const s={};DATA.forEach(i=>{if(!i.archived)s[i.id]=sig(i)});return s}
+function saveSeen(){try{localStorage.setItem("fta-seen",JSON.stringify({at:META.updated||new Date().toISOString(),snap:snapNow()}))}catch(e){}}
+function initSeen(){let v=null;try{const s=sessionStorage.getItem("fta-base");if(s)v=JSON.parse(s)}catch(e){}
+  if(!v){try{v=JSON.parse(localStorage.getItem("fta-seen")||"null")}catch(e){}try{if(v)sessionStorage.setItem("fta-base",JSON.stringify(v))}catch(e){}}
+  if(v&&v.snap&&typeof v.snap==="object"){BASE=v.snap;BASE_AT=v.at||null}saveSeen()}
+const freshOf=i=>{if(!BASE||i.archived)return null;const b=BASE[i.id];return b==null?"new":b!==sig(i)?"upd":null};
+const freshBadge=i=>{const f=freshOf(i);return f==="new"?`<span class="nw">New</span>`:f==="upd"?`<span class="nw up">Updated</span>`:""};
+function markSeen(){BASE=snapNow();BASE_AT=META.updated||null;try{sessionStorage.setItem("fta-base",JSON.stringify({at:BASE_AT,snap:BASE}))}catch(e){}S.fresh=false;saveSeen();refresh();drawStories();mark()}
+function drawFresh(){const el=$("freshBar");if(!el)return;if(!BASE){el.hidden=true;return}
+  const L=DATA.filter(i=>!i.archived),n=L.filter(i=>freshOf(i)==="new").length,u=L.filter(i=>freshOf(i)==="upd").length,at=BASE_AT?new Date(BASE_AT):null;
+  const when=at&&!isNaN(at)?` <span style="color:var(--mut)">(your last visit showed data from ${esc(at.toLocaleString(undefined,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))})</span>`:"";
+  el.hidden=false;$("freshTxt").innerHTML=n||u?`<strong>${n}</strong> new and <strong>${u}</strong> updated since your last visit${when}`:`Nothing new since your last visit${when}`;
+  $("freshShow").hidden=!(n||u);$("freshShow").setAttribute("aria-pressed",S.fresh);$("freshShow").textContent=S.fresh?"Showing only these ✕":"Show only these";$("freshSeen").hidden=!(n||u)}
+/* map: fit the view to a set of incidents */
+function fitIds(ids){if(!zoomer||!proj)return;const P=DATA.filter(i=>ids.has(i.id)&&i.lat!=null).flatMap(i=>[[i.lon,i.lat],...(i.extra||[]).map(e=>[e[1],e[0]])]).map(p=>proj(p)).filter(Boolean);if(!P.length)return;
+  const x0=d3.min(P,p=>p[0]),x1=d3.max(P,p=>p[0]),y0=d3.min(P,p=>p[1]),y1=d3.max(P,p=>p[1]),pad=60;
+  const k=Math.max(1,Math.min(5,(MW-pad*2)/Math.max(x1-x0,1),(MH-pad*2)/Math.max(y1-y0,1)));
+  const t=d3.zoomIdentity.translate(MW/2-((x0+x1)/2)*k,MH/2-((y0+y1)/2)*k).scale(k);const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  (reduce?d3.select("#map"):d3.select("#map").transition().duration(650)).call(zoomer.transform,t)}
+/* linked stories section */
+function drawStories(){const el=$("stGrid");if(!el)return;const all=new Map();DATA.forEach(i=>(i.stories||[]).forEach(s=>{if(!all.has(s))all.set(s,[]);all.get(s).push(i)}));
+  document.querySelectorAll("#stKind button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sk===S.sk));
+  const kinds=SKGRP[S.sk]?SKGRP[S.sk][1]:null;
+  let list=[...all].filter(([s,L])=>L.length>=2&&(!kinds||kinds.includes((STORIES[s]||{}).kind))).map(([s,L])=>({s,L,first:L.map(i=>i.start).sort()[0],last:L.map(i=>i.last||i.start).sort().pop()})).sort((a,b)=>b.last.localeCompare(a.last)||b.L.length-a.L.length);
+  const tot=[...all.values()].filter(L=>L.length>=2);$("stSub").textContent=`${tot.length} stories · ${new Set(tot.flat().map(i=>i.id)).size} incidents`;
+  const show=S.stAll?list:list.slice(0,8);
+  el.innerHTML=show.length?show.map(({s,L,first,last})=>{const st=STORIES[s]||{},act=L.filter(active).length,fr=L.filter(freshOf).length,cs=new Set(L.flatMap(ctryOf)).size;
+    const mix=Object.keys(TYPES).map(t=>{const n=L.filter(i=>i.type===t).length;return n?`<span style="flex:${n};background:${TYPES[t].c}" title="${TYPES[t].l}: ${n}"></span>`:""}).join("");
+    return `<button class="stc" data-story="${esc(s)}" aria-pressed="${!!(S.focus&&S.focus.k==="story"&&S.focus.id===s)}"><small>${esc(SKIND[st.kind]||"Story")}</small><b>${esc(stTitle(s))}</b><span>${L.length} incidents · ${fmt(first)} to ${fmt(last)}${cs>1?` · ${cs} countries`:""}${act?` · <span style="color:var(--live)">${act} disrupting</span>`:""}${fr?` · ${fr} new or updated`:""}</span><span class="mix" aria-hidden="true">${mix}</span></button>`}).join(""):`<p class="empty">No stories of this kind yet.</p>`;
+  $("stMore").hidden=list.length<=8;$("stMore").textContent=S.stAll?"Show fewer":`Show all ${list.length}`}
+/* vendors section */
+function drawVendors(){const el=$("vChips");if(!el)return;const idx=vIndex(),q=S.vq.toLowerCase();
+  const all=[...idx.values()].map(e=>({v:e.v,n:new Set(e.items.map(x=>x.i.id)).size})).sort((a,b)=>b.n-a.n||a.v.localeCompare(b.v));
+  $("vList").innerHTML=all.map(e=>`<option value="${esc(e.v)}">`).join("");
+  $("vSub").textContent=`${all.length} vendors linked to ${new Set([...idx.values()].flatMap(e=>e.items.map(x=>x.i.id))).size} incidents`;
+  const aliasHit=new Set(Object.entries(VALIAS).filter(([k])=>q&&k.includes(q)).map(([,v])=>v));
+  const L=q?all.filter(e=>e.v.toLowerCase().includes(q)||aliasHit.has(e.v)):all;const show=S.vAll||q?L:L.slice(0,24);
+  el.innerHTML=show.map(e=>`<button class="chip" data-vsel="${esc(e.v)}" aria-pressed="${S.vsel===e.v}">${esc(e.v)} <b>${e.n}</b></button>`).join("")+(!q&&L.length>24?`<button class="chip" id="vMore">${S.vAll?"Show fewer":`All ${L.length} vendors`}</button>`:"")+(q&&!L.length?`<span class="count">No vendor tagged "${esc(S.vq)}". Press Enter to search every incident for it.</span>`:"");
+  const card=$("vCard");if(!S.vsel){card.hidden=true;card.innerHTML="";return}card.hidden=false;
+  const v=S.vsel,e=idx.get(v),items=e?e.items:[],ids=new Set(items.map(x=>x.i.id)),men=vMentions(v,ids).sort((a,b)=>(b.last||b.start).localeCompare(a.last||a.start));
+  const by={};items.forEach(x=>{(by[x.r]=by[x.r]||[]).push(x.i)});
+  const col=(h,L)=>`<div><h4>${esc(h)} · ${L.length}</h4>${L.sort((a,b)=>(b.last||b.start).localeCompare(a.last||a.start)).map(i=>rowHTML(i,true,true)).join("")}</div>`;
+  card.innerHTML=`<div class="sechead" style="margin-bottom:4px"><div><h3>${esc(v)}</h3><span class="count">${ids.size?`${ids.size} linked incident${ids.size===1?"":"s"}`:"No incidents linked to this vendor"}${men.length?` · mentioned in ${men.length} more`:""}</span></div><div class="row">${ids.size?`<button class="chip" data-vendor="${esc(v)}" aria-pressed="${!!(S.focus&&S.focus.k==="vendor"&&S.focus.id===v)}">Show on map and log</button>`:""}<button class="chip" data-vsel="">Clear ✕</button></div></div>
+  <div class="vcols">${Object.keys(ROLEH).filter(r=>by[r]).map(r=>col(ROLEH[r],by[r])).join("")}${men.length?col("Also mentioned (not linked)",men.slice(0,30)):""}</div>
+  <p class="srcnote">Linked incidents follow what the sources say about the vendor's part. "Also mentioned" is a plain text match and may be incidental. Being listed doesn't mean the vendor was at fault.</p>`}
+/* trends */
+const TRR={"90":"90 days","365":"12 months","0":"All time"};
+function trLim(){if(S.tr==="0")return "0000";const n=today();return localDay(new Date(n.getFullYear(),n.getMonth(),n.getDate()-(Number(S.tr)-1)))}
+const dOf=s=>new Date(s+"T12:00:00");
+const durS=h=>h<1?`${Math.round(h*60)} min`:h<48?`${+h.toFixed(1)} h`:`${Math.round(h/24)} days`;
+const med=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+const ANON=/^(unnamed|unattributed|not |unconfirmed|unknown|suspected|russian-installed)/i;
+const actName=a=>String(a).split(/;|, | \(| - /)[0].replace(/\b(ransomware|extortion|data extortion)?\s*(group|gang|crew)\b/ig,"").replace(/^["'“]+|["'”]+$/g,"").trim();
+function trBuckets(R,lim){const n=today();let keys=[],kf,lab;
+  if(S.tr==="90"){const mon=d=>{const x=dOf(d),w=(x.getDay()+6)%7;return localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()-w))};kf=i=>mon(i.start);let k=mon(lim);const end=localDay(n);while(k<=end){keys.push(k);const x=dOf(k);k=localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()+7))}
+    lab=k=>`Week of ${dOf(k).toLocaleDateString(undefined,{month:"short",day:"numeric"})}`}
+  else if(S.tr==="365"){kf=i=>i.start.slice(0,7);let y=+lim.slice(0,4),m=+lim.slice(5,7);const ey=n.getFullYear(),em=n.getMonth()+1;while(y<ey||y===ey&&m<=em){keys.push(`${y}-${String(m).padStart(2,"0")}`);m++;if(m>12){m=1;y++}}
+    lab=k=>dOf(k+"-15").toLocaleDateString(undefined,{month:"short",year:"numeric"})}
+  else{kf=i=>i.start.slice(0,4);const y0=Math.min(...R.map(i=>+i.start.slice(0,4)),n.getFullYear());for(let y=y0;y<=n.getFullYear();y++)keys.push(String(y));lab=k=>k}
+  const cnt=new Map(keys.map(k=>[k,{}]));R.forEach(i=>{const o=cnt.get(kf(i));if(o)o[i.type]=(o[i.type]||0)+1});return {keys,cnt,lab}}
+function drawTrends(){const el=$("trGrid");if(!el)return;if(!TRR[S.tr])S.tr="90";
+  document.querySelectorAll("#trRange button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tr===S.tr));$("trTab").setAttribute("aria-pressed",S.trt);$("trTab").textContent=S.trt?"Show as charts":"Show as tables";
+  const lim=trLim(),R=DATA.filter(i=>i.start>=lim),ws=META.window_start||"2026-10-09";
+  const D=R.filter(i=>i.duration_h!=null&&i.duration_h>0),conf=R.filter(i=>i.confidence==="confirmed").length,known=R.filter(i=>i.affected!=null&&PEOPLE.has(i.affected_unit));
+  $("trTiles").innerHTML=[[R.length,"Incidents first reported"],[R.length?Math.round(conf/R.length*100)+"%":"–","Confirmed by the organization or officials"],[D.length?durS(med(D.map(i=>i.duration_h))):"–",`Median time to restore (${D.length} with a known length)`],[known.length?fmtN(known.reduce((s,i)=>s+i.affected,0)):"–",`People, records and accounts exposed (known counts, ${known.length} incidents)`]].map(([n,l])=>`<div class="ciT"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
+  $("trNote").textContent=lim<ws?`Live tracking began ${fmt(ws)}. Earlier periods only include major incidents added to the archive, so they aren't comparable with recent weeks.`:`Counts cover incidents first reported in the last ${TRR[S.tr]}. They describe this atlas, not every incident worldwide.`;
+  /* 1. per period by type */
+  const {keys,cnt,lab}=trBuckets(R,lim),TK=Object.keys(TYPES),tot=k=>TK.reduce((s,t)=>s+(cnt.get(k)[t]||0),0),mx=Math.max(1,...keys.map(tot)),per=S.tr==="90"?"week":S.tr==="365"?"month":"year";
+  const c1=S.trt?`<table class="ttab"><thead><tr><th>${per}</th>${TK.map(t=>`<th>${esc(TYPES[t].l)}</th>`).join("")}<th>Total</th></tr></thead><tbody>${keys.map(k=>`<tr><td>${esc(lab(k))}</td>${TK.map(t=>`<td>${cnt.get(k)[t]||0}</td>`).join("")}<td>${tot(k)}</td></tr>`).join("")}</tbody></table>`
+    :`<div class="tbars" role="img" aria-label="Incidents per ${per} by type; tallest bar ${mx}">${keys.map(k=>{const o=cnt.get(k),n=tot(k);return `<div class="bar" tabindex="0" data-tt="${esc(`${lab(k)}: ${n} incident${n===1?"":"s"}\n${TK.filter(t=>o[t]).map(t=>`${TYPES[t].l}: ${o[t]}`).join("\n")}`)}">${TK.map(t=>o[t]?`<span style="height:${o[t]/mx*100}%;background:${TYPES[t].c}"></span>`:"").join("")}</div>`}).join("")}</div>
+    <div class="ticks">${keys.map((k,ix)=>{const step=Math.ceil(keys.length/7);return `<span>${ix%step===0?esc(S.tr==="90"?dOf(k).toLocaleDateString(undefined,{month:"short",day:"numeric"}):S.tr==="365"?dOf(k+"-15").toLocaleDateString(undefined,{month:"short"}):k):""}</span>`}).join("")}</div>
+    <div class="tlg">${TK.map(t=>`<span><i style="background:${TYPES[t].c}"></i>${esc(TYPES[t].l)}</span>`).join("")}</div>`;
+  /* 2. median restore by sector */
+  const G=new Map();D.forEach(i=>{const k=i.ci||"Not critical infrastructure";if(!G.has(k))G.set(k,[]);G.get(k).push(i)});
+  const rows=[...G].map(([k,L])=>({k,L,m:med(L.map(i=>i.duration_h))})).sort((a,b)=>b.L.length-a.L.length||b.m-a.m).slice(0,10).sort((a,b)=>b.m-a.m);
+  const lo=.25,hi=Math.max(24*30*6,...D.map(i=>i.duration_h)),xs=h=>Math.max(0,Math.min(100,(Math.log(Math.max(h,lo))-Math.log(lo))/(Math.log(hi)-Math.log(lo))*100));
+  const TKS=[[1,"1 h"],[6,"6 h"],[24,"1 day"],[168,"1 wk"],[720,"1 mo"],[4320,"6 mo"],[8760,"1 yr"]].filter(t=>t[0]<=hi);
+  const c2=!rows.length?`<p class="empty sm">No incidents with a known restoration time in this period.</p>`:S.trt?`<table class="ttab"><thead><tr><th>Sector</th><th>Incidents</th><th>Median</th><th>Shortest</th><th>Longest</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.k)}</td><td>${r.L.length}</td><td>${durS(r.m)}</td><td>${durS(Math.min(...r.L.map(i=>i.duration_h)))}</td><td>${durS(Math.max(...r.L.map(i=>i.duration_h)))}</td></tr>`).join("")}</tbody></table>`
+    :`<div class="dsAxis"><span></span><div>${TKS.map(([h,l])=>`<span class="${[6,168,4320].includes(h)?"mn":""}" style="left:${xs(h)}%">${l}</span>`).join("")}</div><span></span></div>${rows.map(r=>`<div class="dsx"><span title="${esc(r.k)}">${esc(r.k)}</span><div class="trk">${r.L.map(i=>`<i style="left:${xs(i.duration_h)}%" data-tt="${esc(`${i.title}\n${durS(i.duration_h)}`)}" data-id="${esc(i.id)}"></i>`).join("")}<em style="left:${xs(r.m)}%" data-tt="${esc(`${r.k}: median ${durS(r.m)} across ${r.L.length} incident${r.L.length===1?"":"s"}`)}"></em></div><b>${durS(r.m)} <small>· ${r.L.length}</small></b></div>`).join("")}`;
+  /* 3. named actors */
+  const A=new Map();R.forEach(i=>{if(!i.actor||!["official","assessed","claimed"].includes(i.actor_conf)||ANON.test(i.actor))return;const nm=actName(i.actor);if(!nm||nm.length<2)return;const k=nm.toLowerCase().replace(/[\s'’-]/g,"");if(!A.has(k))A.set(k,{nm,L:[]});A.get(k).L.push(i)});
+  const AL=[...A.values()].sort((a,b)=>b.L.length-a.L.length||a.nm.localeCompare(b.nm)).slice(0,10),amx=AL.length?AL[0].L.length:1;
+  const c3=!AL.length?`<p class="empty sm">No named attackers in this period.</p>`:S.trt?`<table class="ttab"><thead><tr><th>Named as responsible</th><th>Incidents</th><th>Only claimed</th></tr></thead><tbody>${AL.map(a=>`<tr><td>${esc(a.nm)}</td><td>${a.L.length}</td><td>${a.L.filter(i=>i.actor_conf==="claimed").length}</td></tr>`).join("")}</tbody></table>`
+    :AL.map(a=>{const cl=a.L.every(i=>i.actor_conf==="claimed");return `<button class="hrow" data-actor="${esc(a.nm)}" data-tt="${esc(`${a.nm}: ${a.L.length} incident${a.L.length===1?"":"s"}${cl?" (claimed by the group only)":""}\n${a.L.slice(0,4).map(i=>i.title).join("\n")}`)}"><span>${esc(a.nm)}${cl?` <small style="color:var(--dim)">claimed</small>`:""}</span><span class="hb"><i style="width:${Math.max(4,a.L.length/amx*100)}%"></i></span><b>${a.L.length}</b></button>`}).join("");
+  /* 4. exploited vendors and flaws */
+  const VP=new Map(),CC=new Map();R.forEach(i=>{vendorsOf(i).filter(x=>x.r==="product").forEach(x=>{if(!VP.has(x.v))VP.set(x.v,new Set());VP.get(x.v).add(i.id)});(i.cves||[]).forEach(c=>{if(!CC.has(c))CC.set(c,[]);CC.get(c).push(i)})});
+  const VL=[...VP].map(([v,s])=>({v,n:s.size})).sort((a,b)=>b.n-a.n||a.v.localeCompare(b.v)).slice(0,8),vmx=VL.length?VL[0].n:1;
+  const CL=[...CC].sort((a,b)=>b[1].length-a[1].length||((CVX.get(b[0])||{}).cvss||0)-((CVX.get(a[0])||{}).cvss||0)).slice(0,6);
+  const c4=!VL.length&&!CL.length?`<p class="empty sm">No exploited products tied to incidents in this period.</p>`:S.trt?`<table class="ttab"><thead><tr><th>Vendor (product exploited)</th><th>Incidents</th></tr></thead><tbody>${VL.map(x=>`<tr><td>${esc(x.v)}</td><td>${x.n}</td></tr>`).join("")}</tbody></table><table class="ttab" style="margin-top:10px"><thead><tr><th>CVE</th><th>Product</th><th>CVSS</th><th>Incidents</th></tr></thead><tbody>${CL.map(([c,L])=>{const k=CVX.get(c)||{};return `<tr><td>${esc(c)}</td><td>${esc([k.vendor,k.product].filter(Boolean).join(" "))}</td><td>${k.cvss??"–"}</td><td>${L.length}</td></tr>`}).join("")}</tbody></table>`
+    :VL.map(x=>`<button class="hrow" data-vendor="${esc(x.v)}" data-tt="${esc(`${x.v}: products exploited or abused in ${x.n} incident${x.n===1?"":"s"}`)}"><span>${esc(x.v)}</span><span class="hb"><i style="width:${Math.max(4,x.n/vmx*100)}%"></i></span><b>${x.n}</b></button>`).join("")+(CL.length?`<ul class="cvTop">${CL.map(([c,L])=>{const k=CVX.get(c)||{};return `<li><button data-cve="${esc(c)}"><code>${esc(c)}</code> <small>${esc([k.vendor,k.product].filter(Boolean).join(" "))}${k.cvss!=null?` · CVSS ${esc(k.cvss)}`:""}</small></button><b>${L.length} incident${L.length===1?"":"s"}</b></li>`}).join("")}</ul>`:"");
+  el.innerHTML=`<div class="tcard"><h3>Incidents per ${per}, by type</h3><p>By the date each incident was first reported. Tallest bar: ${mx}.</p>${c1}</div>
+  <div class="tcard"><h3>Time to restore, by sector</h3><p>Known outage lengths, first report to service back. Each dot is an incident, the white tick is the median. Log scale. Breaches with no outage are left out.</p>${c2}</div>
+  <div class="tcard"><h3>Who's named most often</h3><p>Attackers and armed groups named by officials or researchers, or claiming responsibility themselves. Select one to search the log.</p>${c3}</div>
+  <div class="tcard"><h3>Most-exploited vendors and flaws</h3><p>Vendors whose products were exploited or abused, and the CVEs tied to the most incidents. Select one to open it.</p>${c4}</div>`}
+/* hover tooltip for trends marks */
+{const tt=document.createElement("div");tt.className="ttip";tt.setAttribute("role","tooltip");document.body.appendChild(tt);
+ const show=(t,x,y)=>{tt.textContent=t.dataset.tt;tt.style.opacity=1;const w=tt.offsetWidth,h=tt.offsetHeight;tt.style.left=Math.min(innerWidth-w-8,x+14)+"px";tt.style.top=(y+h+20>innerHeight?y-h-10:y+14)+"px"};
+ document.addEventListener("mousemove",e=>{const t=e.target.closest&&e.target.closest("[data-tt]");if(t)show(t,e.clientX,e.clientY);else tt.style.opacity=0});
+ document.addEventListener("focusin",e=>{const t=e.target.closest&&e.target.closest("[data-tt]");if(t){const r=t.getBoundingClientRect();show(t,r.left,r.bottom)}else tt.style.opacity=0});
+ document.addEventListener("scroll",()=>{tt.style.opacity=0},{passive:true})}
+document.addEventListener("click",ev=>{const t=ev.target.closest("[data-story],[data-vendor],[data-vsel],[data-fclear],#freshShow,#freshSeen,[data-tr],#trTab,[data-actor],[data-cve],[data-sk],#stMore,#vMore");if(!t)return;
+  const toBoard=()=>document.querySelector(".board").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+  if(t.dataset.story){setFocus({k:"story",id:t.dataset.story});toBoard();return}
+  if(t.dataset.vendor){S.vsel=t.dataset.vendor;setFocus({k:"vendor",id:t.dataset.vendor});toBoard();return}
+  if(t.dataset.vsel!=null){S.vsel=t.dataset.vsel||null;if(!S.vsel){S.vq="";$("vQ").value=""}drawVendors();return}
+  if(t.dataset.fclear!=null){setFocus(null);return}
+  if(t.id==="freshShow"){S.fresh=!S.fresh;unfocus();S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();if(S.fresh)toBoard();return}
+  if(t.id==="freshSeen"){markSeen();return}
+  if(t.dataset.tr){S.tr=t.dataset.tr;save();drawTrends();return}
+  if(t.id==="trTab"){S.trt=!S.trt;drawTrends();return}
+  if(t.dataset.sk){S.sk=t.dataset.sk;S.stAll=false;drawStories();return}
+  if(t.id==="stMore"){S.stAll=!S.stAll;drawStories();return}
+  if(t.id==="vMore"){S.vAll=!S.vAll;drawVendors();return}
+  if(t.dataset.actor){unfocus();S.fresh=false;S.q=t.dataset.actor.toLowerCase();$("q").value=t.dataset.actor;S.range="0";$("range").value="0";S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();toBoard();return}
+  if(t.dataset.cve){S.cvr="365";S.cvq=t.dataset.cve.toLowerCase();$("cvQ").value=t.dataset.cve;S.cvrw=false;S.cvcrit=false;S.cvv=null;drawCves();$("cves").scrollIntoView({behavior:"smooth",block:"start"});return}});
+$("vQ").addEventListener("input",e=>{S.vq=e.target.value.trim();const hit=vFind(S.vq);if(hit){S.vsel=hit}drawVendors()});
+$("vQ").addEventListener("keydown",e=>{if(e.key!=="Enter")return;e.preventDefault();const q=S.vq;if(!q)return;const hit=vFind(q);if(hit){S.vsel=hit}else{const c=$("vChips").querySelector("[data-vsel]");S.vsel=c?c.dataset.vsel:q}drawVendors()});
+
+function refresh(){save();drawControls();drawKpis();drawHeader();drawList();drawCI();drawFocus();drawFresh()}
 
 document.addEventListener("click",ev=>{
   const t=ev.target.closest("#toLegal,#toLegal2,#toMeth,#corrOpen,#corrCopy,[data-layer],[data-cvr],[data-vend],#cvRw,#cvCrit,#cvMore,[data-topic],[data-t],[data-s],#govBtn,#ciBtn,#ciClear,[data-k],[data-sec],[data-cr],[data-g],[data-more],#arcCi,.item,[data-id],#back");if(!t)return;
@@ -851,7 +1124,7 @@ document.addEventListener("click",ev=>{
   if(t.id==="toMeth"){$("method").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.id==="corrOpen"){const b=$("corrBody"),o=b.hidden;b.hidden=!o;t.setAttribute("aria-expanded",String(o));t.lastElementChild.textContent=o?"−":"+";return}
   if(t.id==="corrCopy"){const ta=$("corrText"),done=m=>{$("corrOk").textContent=m};try{navigator.clipboard.writeText(ta.value).then(()=>done("Copied. Paste it into your message to Fortryx."),()=>{ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")})}catch(e){ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")}return}
-  if(t.dataset.layer){S.layer=t.dataset.layer;S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();return}
+  if(t.dataset.layer){unfocus();S.layer=t.dataset.layer;S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();return}
   if(t.dataset.cvr){S.cvr=t.dataset.cvr;S.cvAll=false;save();drawCves();return}
   if(t.dataset.vend!=null){S.cvv=t.dataset.vend&&S.cvv!==t.dataset.vend?t.dataset.vend:null;drawCves();return}
   if(t.id==="cvRw"){S.cvrw=!S.cvrw;drawCves();return}
@@ -860,21 +1133,21 @@ document.addEventListener("click",ev=>{
   if(t.dataset.topic){S.topic=S.topic===t.dataset.topic?null:t.dataset.topic;refresh();return}
   if(t.id==="ciBtn"){S.ci=!S.ci;if(!S.ci)S.ciSector=null;refresh();return}
   if(t.id==="ciClear"){S.ciSector=null;refresh();return}
-  if(t.dataset.sec){S.ciSector=S.ciSector===t.dataset.sec?null:t.dataset.sec;if(S.ciSector){S.ci=true;if(S.range!=="0"&&rDays(S.range)<Number(S.ciRange)||S.ciRange==="0"){S.range=S.ciRange;$("range").value=S.range}}
+  if(t.dataset.sec){unfocus();S.ciSector=S.ciSector===t.dataset.sec?null:t.dataset.sec;if(S.ciSector){S.ci=true;if(S.range!=="0"&&rDays(S.range)<Number(S.ciRange)||S.ciRange==="0"){S.range=S.ciRange;$("range").value=S.range}}
     S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();document.querySelector(".board").scrollIntoView({behavior:"smooth",block:"start"});return}
   if(t.dataset.cr){S.ciRange=t.dataset.cr;save();drawCI();return}
   if(t.dataset.g){S.g=t.dataset.g;save();drawArchive();return}
   if(t.id==="arcCi"){S.aci=!S.aci;drawArchive();return}
   if(t.dataset.more!=null){const k=t.dataset.more;EXP.has(k)?EXP.delete(k):EXP.add(k);const op=[...document.querySelectorAll("#arcBody details")].map(d=>d.open);drawArchive();document.querySelectorAll("#arcBody details").forEach((d,ix)=>d.open=op[ix]??d.open);return}
-  if(t.id==="back"){history.pushState("",document.title,location.pathname+location.search);route();return}
+  if(t.id==="back"){if(S.focus){const h=fHash();if(location.hash.slice(1)!==h){location.hash=h;return}}history.pushState("",document.title,location.pathname+location.search);route();return}
   if(t.dataset.t){const k=t.dataset.t;if(S.types.has(k)&&S.types.size>1)S.types.delete(k);else S.types.add(k);refresh();return}
   if(t.dataset.s){S.stat=t.dataset.s;refresh();return}
   if(t.id==="govBtn"){S.gov=!S.gov;refresh();return}
-  if(t.dataset.k){const k=t.dataset.k;if(k==="active")S.stat=S.stat==="active"?"all":"active";else if(k==="gov")S.gov=!S.gov;else if(k==="ci"){S.ci=!S.ci;if(!S.ci)S.ciSector=null}
+  if(t.dataset.k){unfocus();const k=t.dataset.k;if(k==="active")S.stat=S.stat==="active"?"all":"active";else if(k==="gov")S.gov=!S.gov;else if(k==="ci"){S.ci=!S.ci;if(!S.ci)S.ciSector=null}
     else S.types=(S.types.size===1&&S.types.has(k))?new Set(Object.keys(TYPES)):new Set([k]);
     S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();return}
-  if(t.dataset.id){const i=DATA.find(x=>x.id===t.dataset.id);if(i&&!matches(i)&&t.closest("#ci-watch,#archive,#cves,#toast")){S.range="0";$("range").value="0";S.types=new Set(Object.keys(TYPES));S.stat="all";S.gov=false;S.ci=false;S.ciSector=null;S.q="";S.topic=null;S.vec="all";S.att="all";$("q").value="";refresh()}
-    select(t.dataset.id);if(t.closest("#ci-watch,#archive,#cves,#toast"))document.querySelector(".board").scrollIntoView({behavior:"smooth",block:"start"})}
+  if(t.dataset.id){const i=DATA.find(x=>x.id===t.dataset.id);if(i&&!matches(i)&&t.closest("#ci-watch,#archive,#cves,#toast,#vendors,#trends")){S.range="0";$("range").value="0";S.types=new Set(Object.keys(TYPES));S.stat="all";S.gov=false;S.ci=false;S.ciSector=null;S.q="";S.topic=null;S.vec="all";S.att="all";$("q").value="";refresh()}
+    select(t.dataset.id);if(t.closest("#ci-watch,#archive,#cves,#toast,#vendors,#trends"))document.querySelector(".board").scrollIntoView({behavior:"smooth",block:"start"})}
 });
 ["arcYear","arcRegion","arcType","arcTopic","arcCtry"].forEach(id=>$(id).addEventListener("change",e=>{S[{arcYear:"ay",arcRegion:"ar",arcType:"at",arcTopic:"atop",arcCtry:"actry"}[id]]=e.target.value;drawArchive()}));
 [["vec","vec"],["att","att"],["sort","sort"],["ctry","ctry"]].forEach(([id,k])=>$(id).addEventListener("change",e=>{S[k]=e.target.value;refresh()}));
@@ -896,8 +1169,8 @@ const clk=()=>{const n=new Date(),z=v=>String(v).padStart(2,"0");$("clkU").textC
 let lastW=0;const ro=new ResizeObserver(()=>{const w=$("fig").clientWidth;if(world&&Math.abs(w-lastW)>2){lastW=w;drawMap();mark()}drawBars()});
 
 Promise.all([fetch("incidents.json",{cache:"no-store"}).then(r=>r.json()),fetch("world-110m.json").then(r=>r.json()),fetch("archive.json").then(r=>r.ok?r.json():{incidents:[]}).catch(()=>({incidents:[]}))]).then(([inc,w,arc])=>{
-  META=inc;const seen=new Set();DATA=[...(inc.incidents||[]),...(arc.incidents||[]).map(i=>({...i,archived:true}))].filter(i=>TYPES[i.type]&&i.start&&!seen.has(i.id)&&seen.add(i.id));world=w;
-  refresh();drawArchive();drawBars();lastW=$("fig").clientWidth;drawMap();ro.observe($("fig"));ro.observe($("bars"));route();loadCves();goLive();
+  META=inc;STORIES=(inc.stories&&typeof inc.stories==="object")?inc.stories:{};const seen=new Set();DATA=[...(inc.incidents||[]),...(arc.incidents||[]).map(i=>({...i,archived:true}))].filter(i=>TYPES[i.type]&&i.start&&!seen.has(i.id)&&seen.add(i.id));world=w;
+  initSeen();refresh();drawArchive();drawBars();drawStories();drawTrends();drawVendors();lastW=$("fig").clientWidth;drawMap();ro.observe($("fig"));ro.observe($("bars"));route();loadCves();goLive();
 }).catch(err=>{$("finding").textContent="Couldn't load the incident data. Reload the page to try again.";console.error(err)});
 }
 </script>

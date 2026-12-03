@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:09:00-05:00",
+ "updated": "2026-12-02T21:16:06-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -145,6 +145,12 @@
    "ai_conf": null,
    "countries": [
     "NL"
+   ],
+   "vendors": [
+    {
+     "v": "Wolters Kluwer",
+     "r": "self"
+    }
    ]
   },
   {
@@ -227,6 +233,16 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "self"
+    },
+    {
+     "v": "PyPI",
+     "r": "platform"
+    }
    ]
   },
   {
@@ -1173,7 +1189,13 @@
    "countries": [
     "IL"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Radware",
+     "r": "self"
+    }
+   ]
   },
   {
    "id": "mcdonalds-japan",
@@ -1314,6 +1336,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Turnitin",
+     "r": "self"
+    }
    ]
   },
   {
@@ -1373,7 +1401,13 @@
    "countries": [
     "US"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Rackspace",
+     "r": "self"
+    }
+   ]
   },
   {
    "id": "1password-github",
@@ -1431,6 +1465,16 @@
    "ai_conf": null,
    "countries": [
     "CA"
+   ],
+   "vendors": [
+    {
+     "v": "1Password",
+     "r": "self"
+    },
+    {
+     "v": "GitHub",
+     "r": "platform"
+    }
    ]
   },
   {
@@ -1610,6 +1654,9 @@
    "ai_conf": "official",
    "countries": [
     "BE"
+   ],
+   "stories": [
+    "artex-ai-framework-2026"
    ]
   },
   {
@@ -1682,6 +1729,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Apple",
+     "r": "self"
+    }
    ]
   },
   {
@@ -1904,6 +1957,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Journal Technologies",
+     "r": "via"
+    }
    ]
   },
   {
@@ -2133,7 +2192,7 @@
    "lat": 42.879,
    "lon": -71.951,
    "start": "2026-11-16",
-   "last": "2026-11-30",
+   "last": "2026-12-02",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -2148,6 +2207,10 @@
     {
      "d": "2026-11-30",
      "t": "WMUR: about three weeks after the outage began, phones and online billing are back but outpatient lab visits, radiology appointments and major elective surgeries are still being postponed; staff are still restoring systems and the investigation continues."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "The Monadnock Ledger-Transcript reports the outage has entered its fourth week. Outpatient lab and radiology visits remain suspended and the hospital is still on ambulance diversion, while the emergency department stays open around the clock and server restoration continues. The hospital gives no timeline for rescheduled appointments or full restoration, has not said whether patient data was affected, and a federal law enforcement investigation is ongoing."
     }
    ],
    "sources": [
@@ -2162,6 +2225,10 @@
     {
      "n": "WMUR",
      "u": "https://www.wmur.com/article/monadnock-hospital-cyber-investigation-11302026/74562585"
+    },
+    {
+     "n": "Monadnock Ledger-Transcript (fourth week of outage)",
+     "u": "https://ledgertranscript.com/2026/12/02/mch-computer-outage-fourth-week/"
     }
    ],
    "ci": "Healthcare",
@@ -2272,6 +2339,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Optimizely",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2468,7 +2541,13 @@
    "countries": [
     "US"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Infoblox",
+     "r": "self"
+    }
+   ]
   },
   {
    "id": "aws-us-east-1",
@@ -2530,6 +2609,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Amazon Web Services",
+     "r": "self"
+    }
    ]
   },
   {
@@ -2815,6 +2900,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Workday",
+     "r": "self"
+    }
    ]
   },
   {
@@ -3071,6 +3162,12 @@
     "PH",
     "KE",
     "ZA"
+   ],
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "self"
+    }
    ]
   },
   {
@@ -3138,7 +3235,10 @@
    "countries": [
     "US"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "stories": [
+    "n0n-vendor-extortion-2026"
+   ]
   },
   {
    "id": "tsmc-employee-data",
@@ -3262,6 +3362,15 @@
    "ai_conf": null,
    "countries": [
     "JP"
+   ],
+   "stories": [
+    "arara-email-platform-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Arara",
+     "r": "via"
+    }
    ]
   },
   {
@@ -3346,6 +3455,9 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "stories": [
+    "byod-ransomware-2026"
    ]
   },
   {
@@ -3424,6 +3536,9 @@
    "ai_conf": null,
    "countries": [
     "DK"
+   ],
+   "stories": [
+    "whitearmor-extortion-2026"
    ]
   },
   {
@@ -3973,6 +4088,12 @@
     "NL",
     "LU",
     "FR"
+   ],
+   "vendors": [
+    {
+     "v": "Danfoss",
+     "r": "product"
+    }
    ]
   },
   {
@@ -4381,6 +4502,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "BAE Systems",
+     "r": "via"
+    }
    ]
   },
   {
@@ -4469,6 +4596,9 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "stories": [
+    "n0n-vendor-extortion-2026"
    ]
   },
   {
@@ -4988,6 +5118,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "AT&T",
+     "r": "via"
+    }
    ]
   },
   {
@@ -5053,6 +5189,16 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "AT&T",
+     "r": "via"
+    },
+    {
+     "v": "T-Mobile",
+     "r": "via"
+    }
    ]
   },
   {
@@ -5156,6 +5302,15 @@
    "ai_conf": null,
    "countries": [
     "NO"
+   ],
+   "stories": [
+    "azure-apim-norway-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "product"
+    }
    ]
   },
   {
@@ -5243,6 +5398,15 @@
    "ai_conf": null,
    "countries": [
     "NO"
+   ],
+   "stories": [
+    "azure-apim-norway-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "product"
+    }
    ]
   },
   {
@@ -5328,7 +5492,13 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "countries": []
+   "countries": [],
+   "vendors": [
+    {
+     "v": "ConnectWise",
+     "r": "product"
+    }
+   ]
   },
   {
    "affected": 7700000,
@@ -5484,6 +5654,12 @@
    "ai_conf": null,
    "countries": [
     "US"
+   ],
+   "vendors": [
+    {
+     "v": "Frontline Education",
+     "r": "self"
+    }
    ]
   },
   {
@@ -5714,7 +5890,13 @@
    "countries": [
     "US"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "AT&T",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -5997,7 +6179,13 @@
    "ai_detail": null,
    "ai_conf": null,
    "countries": [],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Bitrise",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -6068,7 +6256,13 @@
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
-   "countries": []
+   "countries": [],
+   "vendors": [
+    {
+     "v": "N-able",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -6146,7 +6340,13 @@
    "countries": [
     "BY"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "ActiveCloud",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -6213,6 +6413,16 @@
    "ai_conf": null,
    "countries": [
     "DE"
+   ],
+   "vendors": [
+    {
+     "v": "SAP",
+     "r": "self"
+    },
+    {
+     "v": "GitHub",
+     "r": "platform"
+    }
    ]
   },
   {
@@ -6367,6 +6577,15 @@
    "ai_conf": "official",
    "countries": [
     "US"
+   ],
+   "stories": [
+    "fireworks-ai-supply-chain-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Fireworks AI",
+     "r": "via"
+    }
    ]
   },
   {
@@ -6429,7 +6648,10 @@
    "countries": [
     "HK"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "affected": null,
@@ -6553,6 +6775,12 @@
    "ai_conf": null,
    "countries": [
     "JP"
+   ],
+   "vendors": [
+    {
+     "v": "PLAID (KARTE)",
+     "r": "self"
+    }
    ]
   },
   {
@@ -6782,6 +7010,12 @@
    "ai_conf": null,
    "countries": [
     "JP"
+   ],
+   "vendors": [
+    {
+     "v": "Yumirulink (Cuenote FC)",
+     "r": "via"
+    }
    ]
   },
   {
@@ -6848,6 +7082,12 @@
    "ai_conf": null,
    "countries": [
     "JP"
+   ],
+   "vendors": [
+    {
+     "v": "GMO Pepabo",
+     "r": "self"
+    }
    ]
   },
   {
@@ -6930,6 +7170,9 @@
    "ai_conf": "official",
    "countries": [
     "US"
+   ],
+   "stories": [
+    "artex-ai-framework-2026"
    ]
   },
   {
@@ -7005,7 +7248,13 @@
    "countries": [
     "CH"
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "pCloud",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -7296,6 +7545,9 @@
    "ai_conf": null,
    "countries": [
     "CO"
+   ],
+   "stories": [
+    "colombia-grid-attacks-2026"
    ]
   },
   {
@@ -7365,6 +7617,9 @@
    "ai_conf": null,
    "countries": [
     "CO"
+   ],
+   "stories": [
+    "colombia-grid-attacks-2026"
    ]
   },
   {
@@ -7529,6 +7784,15 @@
    "last": "2026-11-16",
    "countries": [
     "US"
+   ],
+   "stories": [
+    "fireworks-ai-supply-chain-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Fireworks AI",
+     "r": "self"
+    }
    ]
   },
   {
@@ -7653,7 +7917,20 @@
     }
    ],
    "last": "2026-12-02",
-   "countries": []
+   "countries": [],
+   "stories": [
+    "artex-ai-framework-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "platform"
+    },
+    {
+     "v": "ConnectWise",
+     "r": "platform"
+    }
+   ]
   },
   {
    "affected": 140,
@@ -7765,7 +8042,10 @@
      "u": "https://www.aa.com.tr/en/eurasia/russian-warship-accused-of-jamming-gps-signals-on-dozens-of-uk-flights/4137184"
     }
    ],
-   "last": "2026-11-24"
+   "last": "2026-11-24",
+   "stories": [
+    "north-europe-gnss-2026"
+   ]
   },
   {
    "affected": null,
@@ -7857,7 +8137,10 @@
      "u": "https://www.nation.com.pk/29-Nov-2026/pta-announces-internet-services-return-normal-submarine-cable-fault-rectified"
     }
    ],
-   "last": "2026-11-28"
+   "last": "2026-11-28",
+   "stories": [
+    "pakistan-cable-faults-2026"
+   ]
   },
   {
    "affected": null,
@@ -8171,7 +8454,10 @@
      "u": "https://www.thejournal.ie/halfords-cyber-attack-breach-7238790-Nov2026/"
     }
    ],
-   "region": "Europe"
+   "region": "Europe",
+   "stories": [
+    "n0n-vendor-extortion-2026"
+   ]
   },
   {
    "affected": null,
@@ -8248,7 +8534,13 @@
     }
    ],
    "region": "Europe",
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Quantum Systems",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 50,
@@ -8329,7 +8621,13 @@
      "u": "https://www.securityweek.com/cyberattacks-on-two-oil-tankers-prompt-coast-guard-fbi-to-board-vessels/amp/"
     }
    ],
-   "region": "Europe"
+   "region": "Europe",
+   "vendors": [
+    {
+     "v": "Fortinet",
+     "r": "product"
+    }
+   ]
   },
   {
    "affected": null,
@@ -8553,7 +8851,10 @@
      "u": "https://hapakenya.com/2026/11/29/kenyan-government-remains-silent-on-alleged-32-million-ecitizen-id-leak/"
     }
    ],
-   "region": "Africa"
+   "region": "Africa",
+   "stories": [
+    "bytetobreach-africa-2026"
+   ]
   },
   {
    "id": "planet-ic-schwerin",
@@ -8631,7 +8932,13 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null
+   "legal": null,
+   "vendors": [
+    {
+     "v": "Planet IC",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 18,
@@ -8702,7 +9009,13 @@
      "u": "https://fanf1.com.br/2026/11/27/sistema-contabil-usado-por-prefeituras-de-sergipe-fica-fora-do-ar-apos-tentativa-de-ataque-cibernetico-ao-menos-18-municipios-sao-afetados/"
     }
    ],
-   "region": "Latin America & Caribbean"
+   "region": "Latin America & Caribbean",
+   "vendors": [
+    {
+     "v": "3Tecnos (Contabilis)",
+     "r": "via"
+    }
+   ]
   },
   {
    "affected": 1600,
@@ -9235,7 +9548,10 @@
    ],
    "region": "Asia-Pacific",
    "last": "2026-11-26",
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "affected": null,
@@ -9764,7 +10080,13 @@
      "u": "https://www.itmedia.co.jp/news/article/2611/24/2000003405/"
     }
    ],
-   "last": "2026-11-17"
+   "last": "2026-11-17",
+   "vendors": [
+    {
+     "v": "NTT Docomo",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -9843,7 +10165,13 @@
      "u": "https://www.nmas.com.mx/sociedad/telcel-bonificara-usuarios-afectados-falla-red-20-de-noviembre-2026-que-regalaran-linea/"
     }
    ],
-   "last": "2026-11-25"
+   "last": "2026-11-25",
+   "vendors": [
+    {
+     "v": "Telcel (América Móvil)",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -9932,7 +10260,10 @@
      "u": "https://ukdefencejournal.org.uk/mp-urges-defence-secretary-to-base-warships-further-north/"
     }
    ],
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "stories": [
+    "north-europe-gnss-2026"
+   ]
   },
   {
    "affected": null,
@@ -10115,7 +10446,10 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "stories": [
+    "korea-securities-intrusions-2026"
+   ]
   },
   {
    "affected": null,
@@ -10553,7 +10887,13 @@
    ],
    "region": "North America",
    "last": "2026-11-07",
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Chainalysis",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -10642,7 +10982,10 @@
    ],
    "region": "North America",
    "last": "2026-10-28",
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "stories": [
+    "byod-ransomware-2026"
+   ]
   },
   {
    "affected": null,
@@ -11001,6 +11344,15 @@
    "ai_conf": null,
    "countries": [
     "IL"
+   ],
+   "stories": [
+    "php2shell-gateways-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Check Point",
+     "r": "product"
+    }
    ]
   },
   {
@@ -11215,7 +11567,13 @@
     }
    ],
    "region": "Europe",
-   "last": "2026-11-23"
+   "last": "2026-11-23",
+   "vendors": [
+    {
+     "v": "Cleverbridge",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 6,
@@ -11284,7 +11642,13 @@
     }
    ],
    "region": "Global / multi-region",
-   "last": "2026-11-25"
+   "last": "2026-11-25",
+   "vendors": [
+    {
+     "v": "Hex.pm",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 2,
@@ -11441,7 +11805,16 @@
     }
    ],
    "region": "Global / multi-region",
-   "last": "2026-11-24"
+   "last": "2026-11-24",
+   "stories": [
+    "php2shell-gateways-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Palo Alto Networks",
+     "r": "product"
+    }
+   ]
   },
   {
    "affected": null,
@@ -11672,7 +12045,10 @@
      "u": "https://www.aastocks.com/share/news/aafn/NOW.1557019?lang=eng"
     }
    ],
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "affected": 90000,
@@ -11738,7 +12114,10 @@
      "u": "https://www.dimsumdaily.hk/suspected-smartplay-data-breach-may-affect-90000-users/"
     }
    ],
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "affected": null,
@@ -12178,7 +12557,13 @@
      "u": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "vendors": [
+    {
+     "v": "Bazaarvoice",
+     "r": "via"
+    }
+   ]
   },
   {
    "affected": null,
@@ -12238,7 +12623,13 @@
      "u": "https://bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat"
     }
    ],
-   "last": "2026-11-28"
+   "last": "2026-11-28",
+   "vendors": [
+    {
+     "v": "SoftwareOK",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 137500,
@@ -12470,7 +12861,16 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-16"
+   "last": "2026-11-16",
+   "stories": [
+    "arara-email-platform-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Arara",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 5940000,
@@ -13224,7 +13624,13 @@
     }
    ],
    "region": "Middle East",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "vendors": [
+    {
+     "v": "019 Mobile",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 138,
@@ -13302,7 +13708,10 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "stories": [
+    "korea-securities-intrusions-2026"
+   ]
   },
   {
    "affected": 16,
@@ -13372,7 +13781,10 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "stories": [
+    "korea-securities-intrusions-2026"
+   ]
   },
   {
    "affected": null,
@@ -13616,7 +14028,13 @@
      "u": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU"
     }
    ],
-   "last": "2026-11-25"
+   "last": "2026-11-25",
+   "vendors": [
+    {
+     "v": "Doist (Todoist)",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 100000,
@@ -13687,7 +14105,13 @@
     }
    ],
    "last": "2026-11-30",
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "vendors": [
+    {
+     "v": "easyDNS",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 177789,
@@ -13889,7 +14313,13 @@
      "u": "https://www.gl-inet.com/en-eu/blogs/blog/glinet-security-notice-2026-11-20"
     }
    ],
-   "last": "2026-11-23"
+   "last": "2026-11-23",
+   "vendors": [
+    {
+     "v": "GL.iNet",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": 8000,
@@ -14020,7 +14450,13 @@
     }
    ],
    "region": "Global / multi-region",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "vendors": [
+    {
+     "v": "Vercel (Next.js)",
+     "r": "product"
+    }
+   ]
   },
   {
    "gov": false,
@@ -14098,7 +14534,13 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "vendors": [
+    {
+     "v": "Internet Initiative Japan (IIJ)",
+     "r": "self"
+    }
+   ]
   },
   {
    "gov": false,
@@ -14374,7 +14816,13 @@
     }
    ],
    "region": "Asia-Pacific",
-   "last": "2026-11-27"
+   "last": "2026-11-27",
+   "vendors": [
+    {
+     "v": "NS Solutions",
+     "r": "self"
+    }
+   ]
   },
   {
    "gov": false,
@@ -14668,7 +15116,16 @@
     }
    ],
    "region": "North America",
-   "last": "2026-11-16"
+   "last": "2026-11-16",
+   "stories": [
+    "artex-ai-framework-2026"
+   ],
+   "vendors": [
+    {
+     "v": "Barracuda Networks",
+     "r": "self"
+    }
+   ]
   },
   {
    "gov": false,
@@ -15203,7 +15660,10 @@
      "u": "https://en.dailypakistan.com.pk/01-Dec-2026/slow-internet-in-pakistan-expected-until-dec-10-as-submarine-cable-repairs-underway"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "stories": [
+    "pakistan-cable-faults-2026"
+   ]
   },
   {
    "affected": 4600,
@@ -15474,7 +15934,10 @@
      "u": "https://www.dailian.co.kr/news/view/1721906/"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "stories": [
+    "korea-securities-intrusions-2026"
+   ]
   },
   {
    "affected": null,
@@ -15548,7 +16011,10 @@
      "u": "https://news.jkn.co.kr/post/1138235"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "stories": [
+    "korea-securities-intrusions-2026"
+   ]
   },
   {
    "affected": 2800,
@@ -15668,7 +16134,13 @@
      "u": "https://ascii.jp/elem/000/004/456/4456478/"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "vendors": [
+    {
+     "v": "Microsoft",
+     "r": "platform"
+    }
+   ]
   },
   {
    "affected": null,
@@ -15807,7 +16279,13 @@
      "u": "https://www.ispreview.co.uk/index.php/2026/12/bt-business-customers-struggling-to-pay-bills-as-uk-account-page-still-offline.html"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "vendors": [
+    {
+     "v": "BT",
+     "r": "self"
+    }
+   ]
   },
   {
    "extra": [
@@ -16222,7 +16700,13 @@
      "u": "https://www.t-online.de/digital/aktuelles/id_101555230/deutschlandticket-app-gestoert-dahinter-wird-ein-cyber-angriff-vermutet.html"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "vendors": [
+    {
+     "v": "INIT",
+     "r": "self"
+    }
+   ]
   },
   {
    "extra": [],
@@ -16470,7 +16954,10 @@
      "u": "https://www.egypttoday.com/Article/1/149963/EgyptAir-suspends-flights-to-Riyadh-after-airport-attack"
     }
    ],
-   "checked": "2026-12-01"
+   "checked": "2026-12-01",
+   "stories": [
+    "houthi-saudi-2026"
+   ]
   },
   {
    "affected": null,
@@ -16535,7 +17022,13 @@
     }
    ],
    "region": "Global / multi-region",
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "vendors": [
+    {
+     "v": "OpenAI",
+     "r": "self"
+    }
+   ]
   },
   {
    "affected": null,
@@ -16737,7 +17230,10 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null
+   "legal": null,
+   "stories": [
+    "iran-linked-ics-2026"
+   ]
   },
   {
    "id": "first-citizens-tt-online-banking",
@@ -16887,7 +17383,10 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null
+   "legal": null,
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "id": "fwd-hk-platform-breach",
@@ -16958,7 +17457,10 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null
+   "legal": null,
+   "stories": [
+    "hong-kong-breach-wave-nov-2026"
+   ]
   },
   {
    "affected": null,
@@ -17112,6 +17614,9 @@
      "n": "Yahoo News (deaths and power cuts, drone counts)",
      "u": "https://www.yahoo.com/news/world/articles/deaths-power-cuts-ukraine-fresh-153349724.html"
     }
+   ],
+   "stories": [
+    "russia-ukraine-energy-war-2026"
    ]
   },
   {
@@ -17247,6 +17752,9 @@
      "n": "UNN (Moscow drone attack, three airports restricted)",
      "u": "https://unn.ua/en/news/moscow-authorities-reported-a-massive-drone-attack-and-restricted-operations-at-three-airports"
     }
+   ],
+   "stories": [
+    "russia-ukraine-energy-war-2026"
    ]
   },
   {
@@ -17316,6 +17824,9 @@
      "n": "Kyiv Independent",
      "u": "https://kyivindependent.com/ukrainian-forces-reportedly-strike-russias-second-largest-oil-refinery-in-overnight-drone-attack/"
     }
+   ],
+   "stories": [
+    "russia-ukraine-energy-war-2026"
    ]
   },
   {
@@ -17441,6 +17952,9 @@
      "n": "AFP via Saudi Gazette",
      "u": "https://saudigazette.com.sa/article/665740/world/rsf-drone-strikes-on-sudan-power-stations-cause-mass-outages"
     }
+   ],
+   "stories": [
+    "sudan-power-war-2026"
    ]
   },
   {
@@ -17513,6 +18027,9 @@
      36.14,
      "Aroma power station, Kassala State"
     ]
+   ],
+   "stories": [
+    "sudan-power-war-2026"
    ]
   },
   {
@@ -17598,6 +18115,9 @@
      "n": "Khaleej Times (third attack)",
      "u": "https://www.khaleejtimes.com/world/mena/iran-drone-attacks-bahrain-middle-east-war-ramps-up"
     }
+   ],
+   "stories": [
+    "iran-war-2026"
    ]
   },
   {
@@ -18060,6 +18580,9 @@
    "region": "Europe",
    "countries": [
     "UA"
+   ],
+   "stories": [
+    "russia-ukraine-energy-war-2026"
    ]
   },
   {
@@ -18139,6 +18662,12 @@
    "region": "Africa",
    "countries": [
     "ZA"
+   ],
+   "vendors": [
+    {
+     "v": "d6",
+     "r": "self"
+    }
    ]
   },
   {
@@ -18349,7 +18878,13 @@
    ],
    "ci": null,
    "region": "Global / multi-region",
-   "countries": []
+   "countries": [],
+   "vendors": [
+    {
+     "v": "Apple",
+     "r": "product"
+    }
+   ]
   },
   {
    "gov": false,
@@ -18419,7 +18954,10 @@
      "u": "https://en.h.ua/2026/12/02/dtek-website-defaced-cyberattack"
     }
    ],
-   "last": "2026-12-02"
+   "last": "2026-12-02",
+   "stories": [
+    "russia-ukraine-energy-war-2026"
+   ]
   },
   {
    "gov": false,
@@ -18642,7 +19180,13 @@
      "u": "https://blog.imunify360.com/wp-rocket-rce-cve-2026-125812"
     }
    ],
-   "last": "2026-12-01"
+   "last": "2026-12-01",
+   "vendors": [
+    {
+     "v": "WP Media (WP Rocket)",
+     "r": "product"
+    }
+   ]
   },
   {
    "affected": null,
@@ -18788,6 +19332,9 @@
      "n": "US Embassy Riyadh security alert",
      "u": "https://sa.usembassy.gov/security-alert-u-s-mission-to-saudi-arabia-december-2-2026/"
     }
+   ],
+   "stories": [
+    "houthi-saudi-2026"
    ]
   },
   {
@@ -18922,6 +19469,9 @@
      "n": "Seatrade Maritime News",
      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
     }
+   ],
+   "stories": [
+    "iran-war-2026"
    ]
   },
   {
@@ -19167,6 +19717,9 @@
      "n": "Kyiv Post (Nov 26)",
      "u": "https://www.kyivpost.com/post/91313"
     }
+   ],
+   "stories": [
+    "russia-ukraine-energy-war-2026"
    ]
   },
   {
@@ -19234,7 +19787,10 @@
    "hospital": false,
    "ai": null,
    "ai_detail": null,
-   "ai_conf": null
+   "ai_conf": null,
+   "stories": [
+    "whitearmor-extortion-2026"
+   ]
   },
   {
    "id": "accenture-inc-ransom-claim",
@@ -19298,7 +19854,159 @@
    "hospital": false,
    "ai": null,
    "ai_detail": null,
-   "ai_conf": null
+   "ai_conf": null,
+   "vendors": [
+    {
+     "v": "Accenture",
+     "r": "self"
+    }
+   ]
+  },
+  {
+   "affected": 51000,
+   "affected_unit": "customers",
+   "affected_q": "max",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "The bank says it notified CNIL, the French data protection authority.",
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "title": "Cyberattack on BRED Banque Populaire leaks customer data and halts online banking",
+   "org": "BRED Banque Populaire",
+   "type": "breach",
+   "gov": false,
+   "sector": "Banking",
+   "ci": "Financial services",
+   "countries": [
+    "FR"
+   ],
+   "place": "Paris, France",
+   "lat": 48.8465,
+   "lon": 2.367,
+   "extra": null,
+   "start": "2026-12-01",
+   "last": "2026-12-02",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "region": "Europe",
+   "summary": "BRED Banque Populaire, a regional bank in the French BPCE group, said a cyberattack on December 1 led to a leak of customer data. It cut off its online banking portal and the BRED Connect app and suspended some transactions as a precaution.",
+   "impact": "Online banking, the mobile app and some transactions were unavailable for at least two days. The bank says fewer than 3% of its more than 1.7 million customers had data exposed, covering identity details and, for some, IBANs.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "Customers report being unable to check accounts or make transactions. The bank later dates the attack to this day."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "BRED confirms the cyberattack and a data leak, and says it suspended its website, the BRED Connect app and some transactions to prevent fraud. Its customer Q&A says fewer than 3% of customers are affected — identity data and, for some, IBANs — and that no financial impact or fraudulent operation has been identified so far. The bank says it has notified CNIL and that services are reopening progressively; no restoration date is given."
+    }
+   ],
+   "sources": [
+    {
+     "n": "France-Guyane (bank suspends site and app after data theft)",
+     "u": "https://www.franceguyane.fr/actualite/faitsdivers/affectee-par-un-vol-de-donnees-la-bred-suspend-lacces-a-son-site-internet-et-a-son-appli-1101676.php"
+    },
+    {
+     "n": "Selectra (bank Q&A: under 3% of customers, identity data and IBANs)",
+     "u": "https://selectra.info/finance/actualites/marche/bred-banque-populaire-2026-cyberattaque-donnees"
+    },
+    {
+     "n": "ToutSurMesFinances (online accounts inaccessible after data leak)",
+     "u": "https://www.toutsurmesfinances.com/actualites/a/bred-banque-populaire-les-comptes-en-ligne-inaccessibles-apres-une-fuite-de-donnees"
+    }
+   ],
+   "id": "bred-banque-populaire-breach"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "The bank says it informed the ACPR and CNIL and filed a criminal complaint.",
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "title": "Banque Delubac blocks fraudulent transfers but confirms customer data leak",
+   "org": "Banque Delubac & Cie",
+   "type": "breach",
+   "gov": false,
+   "sector": "Banking",
+   "ci": "Financial services",
+   "countries": [
+    "FR"
+   ],
+   "place": "Le Cheylard, Ardèche, France",
+   "lat": 44.9033,
+   "lon": 4.4283,
+   "extra": null,
+   "start": "2026-11-20",
+   "last": "2026-11-23",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "region": "Europe",
+   "summary": "The French family-owned bank Delubac & Cie detected an intrusion into its information systems together with an attempt to make fraudulent transfers. The bank says no transfer went through and customer assets were untouched, but it confirmed that data on some customers leaked.",
+   "impact": "The bank suspended its portals, online banking and fund movements as a precaution. Fund movements resumed on the morning of November 23; other services came back progressively. The size and nature of the leaked data have not been made public.",
+   "timeline": [
+    {
+     "d": "2026-11-20",
+     "t": "The bank detects an intrusion into its systems alongside an attempt at fraudulent financial operations, which fails. It suspends its portals, online banking and fund movements. Fraudulent SMS messages impersonating the bank are reported the same day."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Delubac announces the incident publicly, saying no transfer was completed by the attackers and client assets are unaffected, but confirming a data leak affecting part of its customer base, with investigations continuing into its extent. Fund movements resume that morning; other services return progressively with no date given. The bank says it notified the ACPR and CNIL and filed a complaint."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Le Monde Informatique (failed fraud attempt, data leak)",
+     "u": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-la-banque-delubac-cie-dejoue-une-tentative-de-fraude-mais-subit-une-fuite-de-donnees"
+    },
+    {
+     "n": "Zonebourse (bank hit by cyberattack)",
+     "u": "https://ch.zonebourse.com/actualite-bourse/la-banque-delubac-victime-d-une-cyberattaque-ce7851dadc89f025"
+    },
+    {
+     "n": "Selectra (theft narrowly avoided, data compromised)",
+     "u": "https://selectra.info/finance/actualites/marche/banque-delubac-cyberattaque-2026-fuite-donnees"
+    }
+   ],
+   "id": "banque-delubac-intrusion"
   }
  ],
  "field_notes": {
@@ -19311,11 +20019,110 @@
   "ai": "null, or how AI figures in the incident: attacker (AI tools used by attackers), target (AI company, model or platform breached or manipulated), outage (an AI service itself went down), deepfake (AI impersonation used for fraud against a named organization). ai_detail: one line on what the AI did. ai_conf: official | assessed | claimed — who says AI was involved.",
   "countries": "ISO 3166-1 alpha-2 codes of affected countries, main location first; [] for global or unknown.",
   "cause_government": "cause 'government' = deliberate government order (e.g. internet shutdowns).",
-  "drone": "Only on type \"drone\" incidents: conflict (one running entry per war, with strike sites in extra), strike (a single drone strike that knocks out power, water, transport, telecoms or hospitals) or sighting (a sighting that closes or delays an airport, or is reported by officials over a military base, power plant, port or other critical site). Topic \"drones\" goes on every drone incident; topic \"flights\" on any drone incident that closed or restricted an airport."
+  "drone": "Only on type \"drone\" incidents: conflict (one running entry per war, with strike sites in extra), strike (a single drone strike that knocks out power, water, transport, telecoms or hospitals) or sighting (a sighting that closes or delays an airport, or is reported by officials over a military base, power plant, port or other critical site). Topic \"drones\" goes on every drone incident; topic \"flights\" on any drone incident that closed or restricted an airport.",
+  "stories": "IDs of linked stories (top-level \"stories\") this incident belongs to. A story groups incidents that sources tie together: the same campaign, attacker, exploited flaw, vendor breach, conflict, or a run of incidents that reporting treats as a wave. Same sector or same week alone isn't enough.",
+  "vendors": "Technology or service suppliers involved, as [{\"v\": name, \"r\": role}]. r: self (incident at the vendor or its service), via (this organization was hit through the vendor), product (the vendor's product was exploited or abused), platform (an account on the vendor's platform was abused). Vendors of listed CVEs are added by the page automatically. Name the vendor only when a source does."
  },
  "schedule_utc": [
   "02:04",
   "12:04",
   "19:04"
- ]
+ ],
+ "stories": {
+  "php2shell-gateways-2026": {
+   "title": "PHP2Shell attacks on firewalls and security gateways",
+   "kind": "flaw",
+   "summary": "Attackers used the PHP2Shell flaw (CVE-2026-109618) to get into internet-facing security devices, then a second bug to get root. A Chinese-speaking group planted webshells on Palo Alto Networks firewalls, and separate attacks on Check Point gateways ended with wiped servers at Israeli victims. Sources don't tie the two strands to one attacker."
+  },
+  "artex-ai-framework-2026": {
+   "title": "ARTEX: the AI hacking framework behind a run of intrusions",
+   "kind": "campaign",
+   "summary": "ARTEX is an open-source AI penetration-testing framework that state and criminal hackers are using to automate break-ins. Microsoft, the FBI and CISA have all warned about it. The European Commission and Barracuda say their attackers used it, and College Board says its breach has ARTEX's markings."
+  },
+  "fireworks-ai-supply-chain-2026": {
+   "title": "Fireworks AI breach and its downstream victims",
+   "kind": "supply-chain",
+   "summary": "AI model host Fireworks AI was breached twice, and the stolen access reached its customers. Uber says 149,346 drivers' license details were taken through the vendor; Notion and Cursor were also hit."
+  },
+  "arara-email-platform-2026": {
+   "title": "Arara Message breach spreads to its clients",
+   "kind": "supply-chain",
+   "summary": "Intruders got into Arara Message, a bulk email service used by hundreds of Japanese companies and public bodies, and used it to send millions of phishing emails. Client companies have since disclosed their own exposure, SEGA among them."
+  },
+  "n0n-vendor-extortion-2026": {
+   "title": "n0n group's extortion through outside vendors",
+   "kind": "actor",
+   "summary": "The n0n data-extortion group is tied to breaches that reached big brands through third-party service providers rather than their own networks: Expedia, Visa, Mastercard and JPMorgan Chase, and UK retailer Halfords."
+  },
+  "whitearmor-extortion-2026": {
+   "title": "WhiteArmor extortion group: Maersk and Foxconn",
+   "kind": "actor",
+   "summary": "A group calling itself WhiteArmor claimed data thefts at Maersk and Foxconn within weeks, demanding $5 million and $15 million. Both companies confirmed unauthorized access."
+  },
+  "byod-ransomware-2026": {
+   "title": "Byod ransomware group hits university systems",
+   "kind": "actor",
+   "summary": "A new ransomware group calling itself Byod (or BYOD) claimed attacks on UNM Health and Vanderbilt University, saying it stole data in both. Neither institution has confirmed data theft."
+  },
+  "bytetobreach-africa-2026": {
+   "title": "ByteToBreach leaks African government data",
+   "kind": "actor",
+   "summary": "A hacker going by ByteToBreach has been linked to large leaks from government systems in Nigeria (the Corporate Affairs Commission, and earlier Remita) and Kenya (the eCitizen portal)."
+  },
+  "korea-securities-intrusions-2026": {
+   "title": "Run of intrusions at Korean securities-market bodies",
+   "kind": "wave",
+   "summary": "In late November attackers hit several South Korean securities firms and market institutions within days, including the Korea Exchange, KOFIA, FnGuide, NH Investment & Securities and Samsung Securities. Korean reporting treats them as a run, but no common attacker or link between the attacks has been confirmed."
+  },
+  "hong-kong-breach-wave-nov-2026": {
+   "title": "Hong Kong's November breach wave",
+   "kind": "wave",
+   "summary": "Insurers, card and payment companies and a government booking system in Hong Kong reported breaches in November. By the South China Morning Post's count, about a dozen cases may have touched about 3 million people's data. No common attacker has been named."
+  },
+  "azure-apim-norway-2026": {
+   "title": "Azure API Management flaw used against Norwegian energy firms",
+   "kind": "flaw",
+   "summary": "Norway's NSM named Equinor and Skagerak Energi among victims of a campaign exploiting a flaw in Microsoft's Azure API Management Classic tiers that let attackers read stored secrets. Both companies say production wasn't affected."
+  },
+  "iran-war-2026": {
+   "title": "Iran war: cyber, drone and infrastructure fallout",
+   "kind": "conflict",
+   "summary": "Since US and Israeli strikes on Iran began on Feb 28, 2026, the war has spilled into networks and infrastructure: cyberattacks on Iranian systems, a record internet shutdown inside Iran, hacktivist DDoS waves abroad, strikes on Gulf data centers, drone attacks and GPS jamming around the Strait of Hormuz, and drone attacks on Bahrain."
+  },
+  "iran-linked-ics-2026": {
+   "title": "Iran-linked tampering with industrial controllers",
+   "kind": "campaign",
+   "summary": "Iran-affiliated actors have reached internet-exposed industrial controllers at US water, energy and municipal sites, first changing settings and displays and later rewriting control and safety logic. Researchers say the CyberAv3ngers activity extends the campaign US agencies warned about to UK energy companies."
+  },
+  "houthi-saudi-2026": {
+   "title": "Houthi attacks on Saudi airports, ports and energy sites",
+   "kind": "conflict",
+   "summary": "Yemen's Houthis are firing drones and missiles at Saudi Arabia almost daily. A claimed attack shut Riyadh's main airport for about two weeks in October, and strikes have reached a refinery, a port and a gas plant."
+  },
+  "russia-ukraine-energy-war-2026": {
+   "title": "Russia–Ukraine war on energy infrastructure",
+   "kind": "conflict",
+   "summary": "Both sides are striking the other's energy systems this winter. Russian drones and missiles keep hitting Ukraine's grid, forcing nationwide blackouts, while Ukrainian drones hit Russian refineries. The Zaporizhzhia nuclear plant has lost off-site power again, occupied Crimea has had repeated blackouts, and hackers defaced Kyiv's grid operator's website during emergency outages."
+  },
+  "sudan-power-war-2026": {
+   "title": "Drone strikes on Sudan's power stations",
+   "kind": "conflict",
+   "summary": "Since late October, drones have repeatedly hit power and transformer stations across army-held Sudan, causing widespread blackouts. Sudan's government and a rights group blame the RSF."
+  },
+  "pakistan-cable-faults-2026": {
+   "title": "Back-to-back subsea cable faults slow Pakistan's internet",
+   "kind": "wave",
+   "summary": "Two submarine cables serving Pakistan failed within two weeks: SEA-ME-WE 5 on Nov 18 and PEACE on Dec 1. Traffic was rerouted both times. No cause beyond equipment faults has been reported."
+  },
+  "colombia-grid-attacks-2026": {
+   "title": "Bombings of Colombia's power transmission towers",
+   "kind": "wave",
+   "summary": "Explosives brought down transmission towers in Huila on Nov 15 and in Nariño on Nov 24, blacking out several southern departments. Authorities blame illegal armed groups; no group has been named."
+  },
+  "north-europe-gnss-2026": {
+   "title": "GPS interference over the North Sea and Baltic",
+   "kind": "wave",
+   "summary": "Aircraft lost reliable GPS over the North Sea approaches to Schiphol on Nov 9, and a multi-day episode around Åland reached Stockholm Arlanda for the first time on Nov 21-22. No authority has attributed either episode."
+  }
+ }
 }
