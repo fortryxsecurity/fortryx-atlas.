@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Fortryx Threat Atlas</title><meta name="description" content="A live world map of cyberattacks, data breaches, technical outages and aviation disruptions, updated three times a day from official and established sources.">
+<title>Fortryx Threat Atlas</title>
+<meta name="description" content="A live world map of cyberattacks, data breaches, technical outages and aviation disruptions, updated three times a day from official and established sources.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fortryx">
 <meta property="og:title" content="Fortryx Threat Atlas">
@@ -488,7 +489,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
   <section class="panel sec" id="trends">
     <div class="ph"><span class="code">Trend</span><h2>Trends</h2><span class="pm">From incidents on this atlas</span></div>
     <div class="body"><div class="sechead"><p id="trNote"></p>
-      <div class="row"><div class="seg" id="trRange" role="group" aria-label="Trends time range"><button data-tr="90">90 days</button><button data-tr="365">12 months</button><button data-tr="0">All time</button></div><button class="chip" id="trTab" aria-pressed="false">Show as tables</button></div></div>
+      <div class="row"><div class="seg" id="trRange" role="group" aria-label="Trends time range"><button data-tr="7">7 days</button><button data-tr="14">14 days</button><button data-tr="90">90 days</button><button data-tr="365">12 months</button><button data-tr="0">All time</button></div><button class="chip" id="trTab" aria-pressed="false">Show as tables</button></div></div>
     <div class="trTiles" id="trTiles"></div><div class="trGrid" id="trGrid"></div></div>
   </section>
   <section class="panel sec" id="vendors">
@@ -1044,7 +1045,8 @@ function drawVendors(){const el=$("vChips");if(!el)return;const idx=vIndex(),q=S
   <div class="vcols">${Object.keys(ROLEH).filter(r=>by[r]).map(r=>col(ROLEH[r],by[r])).join("")}${men.length?col("Also mentioned (not linked)",men.slice(0,30)):""}</div>
   <p class="srcnote">Linked incidents follow what the sources say about the vendor's part. "Also mentioned" is a plain text match and may be incidental. Being listed doesn't mean the vendor was at fault.</p>`}
 /* trends */
-const TRR={"90":"90 days","365":"12 months","0":"All time"};
+const TRR={"7":"7 days","14":"14 days","90":"90 days","365":"12 months","0":"All time"};
+const trPer=()=>S.tr==="7"||S.tr==="14"?"day":S.tr==="90"?"week":S.tr==="365"?"month":"year";
 function trLim(){if(S.tr==="0")return "0000";const n=today();return localDay(new Date(n.getFullYear(),n.getMonth(),n.getDate()-(Number(S.tr)-1)))}
 const dOf=s=>new Date(s+"T12:00:00");
 const durS=h=>h<1?`${Math.round(h*60)} min`:h<48?`${+h.toFixed(1)} h`:`${Math.round(h/24)} days`;
@@ -1052,23 +1054,27 @@ const med=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[
 const ANON=/^(unnamed|unattributed|not |unconfirmed|unknown|suspected|russian-installed)/i;
 const actName=a=>String(a).split(/;|, | \(| - /)[0].replace(/\b(ransomware|extortion|data extortion)?\s*(group|gang|crew)\b/ig,"").replace(/^["'“]+|["'”]+$/g,"").trim();
 function trBuckets(R,lim){const n=today();let keys=[],kf,lab;
-  if(S.tr==="90"){const mon=d=>{const x=dOf(d),w=(x.getDay()+6)%7;return localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()-w))};kf=i=>mon(i.start);let k=mon(lim);const end=localDay(n);while(k<=end){keys.push(k);const x=dOf(k);k=localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()+7))}
+  if(S.tr==="7"||S.tr==="14"){kf=i=>i.start;let k=lim;const end=localDay(n);while(k<=end){keys.push(k);const x=dOf(k);k=localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()+1))}
+    lab=k=>dOf(k).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})}
+  else if(S.tr==="90"){const mon=d=>{const x=dOf(d),w=(x.getDay()+6)%7;return localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()-w))};kf=i=>mon(i.start);let k=mon(lim);const end=localDay(n);while(k<=end){keys.push(k);const x=dOf(k);k=localDay(new Date(x.getFullYear(),x.getMonth(),x.getDate()+7))}
     lab=k=>`Week of ${dOf(k).toLocaleDateString(undefined,{month:"short",day:"numeric"})}`}
   else if(S.tr==="365"){kf=i=>i.start.slice(0,7);let y=+lim.slice(0,4),m=+lim.slice(5,7);const ey=n.getFullYear(),em=n.getMonth()+1;while(y<ey||y===ey&&m<=em){keys.push(`${y}-${String(m).padStart(2,"0")}`);m++;if(m>12){m=1;y++}}
     lab=k=>dOf(k+"-15").toLocaleDateString(undefined,{month:"short",year:"numeric"})}
   else{kf=i=>i.start.slice(0,4);const y0=Math.min(...R.map(i=>+i.start.slice(0,4)),n.getFullYear());for(let y=y0;y<=n.getFullYear();y++)keys.push(String(y));lab=k=>k}
-  const cnt=new Map(keys.map(k=>[k,{}]));R.forEach(i=>{const o=cnt.get(kf(i));if(o)o[i.type]=(o[i.type]||0)+1});return {keys,cnt,lab}}
+  const cnt=new Map(keys.map(k=>[k,{}]));R.forEach(i=>{const o=cnt.get(kf(i));if(o)o[i.type]=(o[i.type]||0)+1});
+  const per=trPer(),note=k=>{const ix=keys.indexOf(k);let s="";if(ix===0&&S.tr!=="0"&&per!=="day"&&(per==="month"?k+"-01":k)<lim)s+=` (counted from ${fmt(lim)} only)`;if(ix===keys.length-1&&S.tr!=="0")s+=` (${per==="day"?"today, ":""}so far)`;return s};
+  return {keys,cnt,lab,note}}
 function drawTrends(){const el=$("trGrid");if(!el)return;if(!TRR[S.tr])S.tr="90";
   document.querySelectorAll("#trRange button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tr===S.tr));$("trTab").setAttribute("aria-pressed",S.trt);$("trTab").textContent=S.trt?"Show as charts":"Show as tables";
   const lim=trLim(),R=DATA.filter(i=>i.start>=lim),ws=META.window_start||"2026-10-09";
   const D=R.filter(i=>i.duration_h!=null&&i.duration_h>0),conf=R.filter(i=>i.confidence==="confirmed").length,known=R.filter(i=>i.affected!=null&&PEOPLE.has(i.affected_unit));
   $("trTiles").innerHTML=[[R.length,"Incidents first reported"],[R.length?Math.round(conf/R.length*100)+"%":"–","Confirmed by the organization or officials"],[D.length?durS(med(D.map(i=>i.duration_h))):"–",`Median time to restore (${D.length} with a known length)`],[known.length?fmtN(known.reduce((s,i)=>s+i.affected,0)):"–",`People, records and accounts exposed (known counts, ${known.length} incidents)`]].map(([n,l])=>`<div class="ciT"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
-  $("trNote").textContent=lim<ws?`Live tracking began ${fmt(ws)}. Earlier periods only include major incidents added to the archive, so they aren't comparable with recent weeks.`:`Counts cover incidents first reported in the last ${TRR[S.tr]}. They describe this atlas, not every incident worldwide.`;
+  $("trNote").textContent=lim<ws?`Live tracking began ${fmt(ws)}. Earlier periods only include major incidents added to the archive, so they aren't comparable with recent weeks.`:`Counts cover incidents first reported ${S.tr==="7"||S.tr==="14"?`today and the ${Number(S.tr)-1} days before it`:`in the last ${TRR[S.tr]}`} (${fmt(lim)} to ${fmt(localDay(today()))}, your time zone). They describe this atlas, not every incident worldwide.${D.length&&D.length<5?` Time to restore rests on only ${D.length} incident${D.length===1?"":"s"} here.`:""}`;
   /* 1. per period by type */
-  const {keys,cnt,lab}=trBuckets(R,lim),TK=Object.keys(TYPES),tot=k=>TK.reduce((s,t)=>s+(cnt.get(k)[t]||0),0),mx=Math.max(1,...keys.map(tot)),per=S.tr==="90"?"week":S.tr==="365"?"month":"year";
-  const c1=S.trt?`<table class="ttab"><thead><tr><th>${per}</th>${TK.map(t=>`<th>${esc(TYPES[t].l)}</th>`).join("")}<th>Total</th></tr></thead><tbody>${keys.map(k=>`<tr><td>${esc(lab(k))}</td>${TK.map(t=>`<td>${cnt.get(k)[t]||0}</td>`).join("")}<td>${tot(k)}</td></tr>`).join("")}</tbody></table>`
-    :`<div class="tbars" role="img" aria-label="Incidents per ${per} by type; tallest bar ${mx}">${keys.map(k=>{const o=cnt.get(k),n=tot(k);return `<div class="bar" tabindex="0" data-tt="${esc(`${lab(k)}: ${n} incident${n===1?"":"s"}\n${TK.filter(t=>o[t]).map(t=>`${TYPES[t].l}: ${o[t]}`).join("\n")}`)}">${TK.map(t=>o[t]?`<span style="height:${o[t]/mx*100}%;background:${TYPES[t].c}"></span>`:"").join("")}</div>`}).join("")}</div>
-    <div class="ticks">${keys.map((k,ix)=>{const step=Math.ceil(keys.length/7);return `<span>${ix%step===0?esc(S.tr==="90"?dOf(k).toLocaleDateString(undefined,{month:"short",day:"numeric"}):S.tr==="365"?dOf(k+"-15").toLocaleDateString(undefined,{month:"short"}):k):""}</span>`}).join("")}</div>
+  const {keys,cnt,lab,note}=trBuckets(R,lim),TK=Object.keys(TYPES),tot=k=>TK.reduce((s,t)=>s+(cnt.get(k)[t]||0),0),mx=Math.max(1,...keys.map(tot)),per=trPer();
+  const c1=S.trt?`<table class="ttab"><thead><tr><th>${per}</th>${TK.map(t=>`<th>${esc(TYPES[t].l)}</th>`).join("")}<th>Total</th></tr></thead><tbody>${keys.map(k=>`<tr><td>${esc(lab(k)+note(k))}</td>${TK.map(t=>`<td>${cnt.get(k)[t]||0}</td>`).join("")}<td>${tot(k)}</td></tr>`).join("")}</tbody></table>`
+    :`<div class="tbars" role="img" aria-label="Incidents per ${per} by type; tallest bar ${mx}">${keys.map(k=>{const o=cnt.get(k),n=tot(k);return `<div class="bar" tabindex="0" data-tt="${esc(`${lab(k)}${note(k)}: ${n} incident${n===1?"":"s"}\n${TK.filter(t=>o[t]).map(t=>`${TYPES[t].l}: ${o[t]}`).join("\n")}`)}">${TK.map(t=>o[t]?`<span style="height:${o[t]/mx*100}%;background:${TYPES[t].c}"></span>`:"").join("")}</div>`}).join("")}</div>
+    <div class="ticks">${keys.map((k,ix)=>{const step=Math.ceil(keys.length/7);return `<span>${ix%step===0?esc(per==="day"?dOf(k).toLocaleDateString(undefined,S.tr==="7"?{weekday:"short",day:"numeric"}:{month:"short",day:"numeric"}):S.tr==="90"?dOf(k).toLocaleDateString(undefined,{month:"short",day:"numeric"}):S.tr==="365"?dOf(k+"-15").toLocaleDateString(undefined,{month:"short"}):k):""}</span>`}).join("")}</div>
     <div class="tlg">${TK.map(t=>`<span><i style="background:${TYPES[t].c}"></i>${esc(TYPES[t].l)}</span>`).join("")}</div>`;
   /* 2. median restore by sector */
   const G=new Map();D.forEach(i=>{const k=i.ci||"Not critical infrastructure";if(!G.has(k))G.set(k,[]);G.get(k).push(i)});

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:16:06-05:00",
+ "updated": "2026-12-03T07:23:05-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -342,7 +342,7 @@
    "lat": 51.498,
    "lon": -0.135,
    "start": "2026-11-26",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -397,6 +397,10 @@
     {
      "d": "2026-12-02",
      "t": "Day six: DWP confirms the Universal Credit online service is back, with a phased recovery that may be intermittent at first; several other services stay offline. Around 8.4 million Universal Credit claimants had been unable to reach their online journals for more than five days. Work and Pensions Secretary Pat McFadden says remaining services will return only when it is safe and secure, and DWP maintains there is no evidence of customer data loss."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Day seven: the DWP's recovery drags on after the Universal Credit online service came back. New Universal Credit claimants still cannot verify identity documents online and must do so by phone or at a Jobcentre, and there is no confirmed timeline for the remaining benefits and pensions services. DWP says regular benefit and pension payments continue as usual, that claimants who cannot attend appointments or report changes because of the outage will not be sanctioned, and that there is still no evidence of customer data loss."
     }
    ],
    "sources": [
@@ -483,6 +487,18 @@
     {
      "n": "PA via Yahoo News (Universal Credit back online)",
      "u": "https://www.yahoo.com/news/us/articles/universal-credit-back-online-cyber-114935831.html"
+    },
+    {
+     "n": "The Register (recovery drags on)",
+     "u": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"
+    },
+    {
+     "n": "GOV.UK (temporary disruption to DWP online services)",
+     "u": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+    },
+    {
+     "n": "Civil Service World",
+     "u": "https://www.civilserviceworld.com/news/article/universal-credit-services-restored-following-dwp-cyberattack"
     }
    ],
    "ci": "Government",
@@ -1271,7 +1287,7 @@
    "lat": 37.805,
    "lon": -122.273,
    "start": "2026-10-01",
-   "last": "2026-11-30",
+   "last": "2026-12-03",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -1294,6 +1310,10 @@
     {
      "d": "2026-11-30",
      "t": "CEO Chris Caren letter sets the access window at Oct 1-Nov 23 and says the likely exposure is names and email addresses of a subset of integrity-product users. Turnitin says attackers exploited vulnerabilities in certain application functions, since contained, and that it has no indication student papers or submissions were accessed; ExamSoft, Gradescope, LiftUpp and ProctorExam are unaffected and institutions should receive formal notices by Dec 14."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Turnitin says affected institutions will get formal notices with institution-specific findings from Kroll, the firm running the forensic investigation, by Dec 14, 2026, and that institutions then have until Jan 8, 2027 to decide who notifies affected people. It says ExamSoft, Gradescope, LiftUpp and ProctorExam were not involved, and that it still has no indication student submissions were accessed. The total number of affected users and the attacker remain unknown, and no group has claimed the intrusion."
     }
    ],
    "sources": [
@@ -1308,6 +1328,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+    },
+    {
+     "n": "Cybersecurity Dive (College Board, Turnitin)",
+     "u": "https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/"
     }
    ],
    "ci": null,
@@ -1488,7 +1512,7 @@
    "lat": null,
    "lon": null,
    "start": "2026-11-24",
-   "last": "2026-11-30",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -1511,6 +1535,10 @@
     {
      "d": "2026-11-30",
      "t": "CISA adds CVE-2026-61500 (Rejetto HFS weak-PRNG flaw, CVSS v4 9.3) to its exploited-vulnerabilities list with a Dec 3 federal deadline. GreyNoise ties that flaw to this campaign: the actor forged an admin cookie on a Rejetto HFS server on Oct 2, added an SSH key to /root/.ssh/authorized_keys and used the host as a relay to store command output and exfiltrate data from the 24 Check Point management servers. GreyNoise counted 99 mostly disposable IP addresses and believes the campaign may still be running. Horizon3 researchers had found the HFS flaw using Anthropic's Mythos model, and Rejetto fixed it in 3.2.1."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The Hacker News sets out how the Rejetto HFS host was used: GT13 already had access to the victims' Check Point management servers before compromising the HFS box on Oct 2, then ran it as a relay from Oct 17 to Nov 2, storing commands and output and copying firewall databases and internal certificate-authority material off 24 management servers. CISA's Dec 3 deadline for federal agencies to patch CVE-2026-61500 passes."
     }
    ],
    "sources": [
@@ -6660,7 +6688,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in a public-facing process, then stolen admin credentials (per PLAID)",
+   "vector_detail": "A flaw in PLAID's public-facing servers for initial access, then credentials stolen from it to take over KARTE accounts and reach the admin console; PLAID has not published the flaw and no CVE has been assigned.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -7097,7 +7125,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in professional-account sign-up page found with AI tools",
+   "vector_detail": "Flaw in the sign-up page for professional accounts, found with AI tools, per College Board; it has not named the flaw and no CVE has been tied to the incident.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -13389,8 +13417,8 @@
    "last": "2026-11-25"
   },
   {
-   "affected": 1300000,
-   "affected_unit": "clients",
+   "affected": 480,
+   "affected_unit": "client accounts potentially affected (0.015% of about 3.2 million registered)",
    "affected_q": "approx",
    "actor": null,
    "actor_conf": "unknown",
@@ -13453,6 +13481,10 @@
     {
      "d": "2026-12-01",
      "t": "Purple Group says the trading core backend services were restored and confirmed operational by 12:50, and tells clients core platforms and services should be available again from 20:00 on Dec 1, with services returning at different times. The trading desk keeps taking instructions by phone and email until full access returns."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Purple Group tells the JSE in a SENS notice that core platforms are restored and revises the data impact down: an estimated 0.015% of its roughly 3.2 million registered client accounts were potentially affected, against the approximately 0.03% it gave on Nov 30. It says all client accounts have been reconciled, all client assets are accounted for and secure and no assets left the platform, that remaining services will be restored in stages only when that can be done securely, and that withdrawals will reopen per payment provider once each passes a test transaction. It has still not said whether personal information was taken."
     }
    ],
    "sources": [
@@ -13483,10 +13515,18 @@
     {
      "n": "Daily Investor (restoration timing)",
      "u": "https://dailyinvestor.com/investing/167753/easyequities-reveals-when-it-will-come-back-online/"
+    },
+    {
+     "n": "Moneyweb (Purple Group SENS, core platforms restored)",
+     "u": "https://www.moneyweb.co.za/mny_sens/purple-group-limited-cybersecurity-incident-at-easyequities-update-core-platforms-restored/"
+    },
+    {
+     "n": "ITWeb (back online after cyber scare)",
+     "u": "https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8"
     }
    ],
    "region": "Africa",
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   {
    "affected": null,
@@ -15556,6 +15596,10 @@
     {
      "d": "2026-11-30",
      "t": "President John Dramani Mahama orders a multi-agency task force chaired by the Cyber Security Authority, with the Bank of Ghana, GhIPSS, MTN MoMo, Telecel Cash and AT Money, to report preliminary findings within seven days. The Cybersecurity Experts Association calls the seven-day timeline too long and urges more disclosure."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "The Bank of Ghana says the attack on the banking industry is largely contained, and its head of banking supervision credits the Financial Industry Command Security Operations Centre with warning banks early enough to keep customer accounts from being compromised. The Cyber Security Authority says the online banking apps and digital payment channels taken offline will come back only after a full security assessment, and gives no date. Dark Reading reports banking services were largely operating normally again by Dec 1, which sits awkwardly with the CSA's statement."
     }
    ],
    "sources": [
@@ -15586,9 +15630,21 @@
     {
      "n": "MyJoyOnline (experts on seven-day timeline)",
      "u": "https://www.myjoyonline.com/seven-days-is-a-long-time-to-resolve-banking-outages-cybersecurity-experts-association/"
+    },
+    {
+     "n": "The Star (Reuters, attack largely contained)",
+     "u": "https://www.thestar.com.my/tech/tech-news/2026/12/02/ghana-says-cyber-attack-on-banking-industry-largely-contained"
+    },
+    {
+     "n": "3News Ghana (CSA, security assessment first)",
+     "u": "https://3news.com/business/banking/csa-banks-online-platforms-security-assessment"
+    },
+    {
+     "n": "Dark Reading (AI swarms)",
+     "u": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-12-02"
   },
   {
    "affected": null,
@@ -16672,6 +16728,10 @@
     {
      "d": "2026-12-01",
      "t": "The apps and website are still offline. heise reports indications of a cyberattack and that personal data may have been taken; a spokesperson for transit operator Mobiel says a cyberattack cannot be confirmed. Affected apps named include Dresden, Bielefeld, Mainz and ZVON."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The ticketing apps are into a second week offline. INIT Cloud Solutions, the former HanseCom, says a data leak cannot currently be ruled out and that its investigation continues; it still avoids calling the incident an attack and gives no reliable restoration date. Ticket purchases through the affected channels remain unavailable, while paper tickets, chip cards and tickets already in Apple or Google Wallet keep working."
     }
    ],
    "sources": [
@@ -16698,9 +16758,13 @@
     {
      "n": "t-online",
      "u": "https://www.t-online.de/digital/aktuelles/id_101555230/deutschlandticket-app-gestoert-dahinter-wird-ein-cyber-angriff-vermutet.html"
+    },
+    {
+     "n": "The Local Germany",
+     "u": "https://www.thelocal.de/20261203/security-incident-knocks-out-germanys-deutschlandticket-app"
     }
    ],
-   "last": "2026-12-01",
+   "last": "2026-12-03",
    "vendors": [
     {
      "v": "INIT",
@@ -17515,7 +17579,7 @@
     ]
    ],
    "start": "2026-10-01",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17559,6 +17623,10 @@
     {
      "d": "2026-12-02",
      "t": "Ukrenergo imposes emergency cuts in Kyiv city and parts of Kyiv region, including the Vyshhorod and Bucha districts, suspending the hourly outage timetables. The Kyiv City State Administration halts all ground-based electric transport in the capital, with buses replacing trams and trolleybuses and longer intervals on the metro because of voltage fluctuations; eleven hospitals switch to autonomous power. One Kyiv outlet puts the day's scheduled outage windows at 16 to 19.5 hours depending on the group. Ukraine's Air Force says Russia launched 105 drones from the evening of Dec 1, of which 76 were downed or suppressed, with hits recorded at 16 locations. Ukrenergo says it will return to scheduled restrictions once the system allows."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ukraine's Energy Ministry says three energy workers were killed and six more injured in Kyiv in the Dec 2 attack, with further injuries in Poltava, where three employees were hurt when a vehicle was struck, and in Chernihiv. Ukrenergo says consumers in the Dnipropetrovsk, Donetsk, Zhytomyr, Odesa, Kharkiv and Chernihiv regions are without electricity on the morning of Dec 3, with emergency cuts in Kyiv city and the Kyiv and Kharkiv regions and grid restrictions still in force in Kyiv and Dnipropetrovsk regions because of extensive damage. Repeated attacks and air-raid alerts are slowing repairs. AP reports the Dec 2 strikes on Kyiv and Kharkiv killed 14 people in total."
     }
    ],
    "sources": [
@@ -17613,6 +17681,22 @@
     {
      "n": "Yahoo News (deaths and power cuts, drone counts)",
      "u": "https://www.yahoo.com/news/world/articles/deaths-power-cuts-ukraine-fresh-153349724.html"
+    },
+    {
+     "n": "LB.ua (English)",
+     "u": "https://en.lb.ua/news/2026/12/03/52600_russians_killed_three_energy.html"
+    },
+    {
+     "n": "Ukrinform (Ukrenergo, six regions)",
+     "u": "https://www.ukrinform.net/rubric-economy/4191289-russian-strikes-leave-consumers-without-power-in-six-regions-ukrenergo.html"
+    },
+    {
+     "n": "UNN (emergency outages, Kyiv and two regions)",
+     "u": "https://unn.ua/en/news/emergency-power-outages-in-kyiv-and-two-regions-ukrenergo"
+    },
+    {
+     "n": "PBS NewsHour (AP)",
+     "u": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
     }
    ],
    "stories": [
@@ -18068,7 +18152,7 @@
    ],
    "region": "Middle East",
    "start": "2026-11-13",
-   "last": "2026-11-17",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -18092,6 +18176,10 @@
     {
      "d": "2026-11-17",
      "t": "Bahrain intercepts a third Iranian drone attack in five days. Iran says it's answering US drones flying into its airspace."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The New York Times reports that an Iranian drone strike on Nov 21 destroyed the radar of a Patriot air-defence battery in Bahrain, citing two officials - the first reported damage to US air defences there. Iran's earlier claim to have destroyed a US early-warning radar was rejected by the United States, which said the drones were intercepted without damage."
     }
    ],
    "sources": [
@@ -18114,6 +18202,10 @@
     {
      "n": "Khaleej Times (third attack)",
      "u": "https://www.khaleejtimes.com/world/mena/iran-drone-attacks-bahrain-middle-east-war-ramps-up"
+    },
+    {
+     "n": "Business Standard (NYT, Patriot radar destroyed Nov 21)",
+     "u": "https://www.business-standard.com/amp/world-news/iran-targets-ships-downs-us-drones-as-strait-of-hormuz-fighting-escalates-126120300294_1.html"
     }
    ],
    "stories": [
@@ -19388,7 +19480,7 @@
     ]
    ],
    "start": "2026-02-28",
-   "last": "2026-11-30",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19438,6 +19530,14 @@
     {
      "d": "2026-11-30",
      "t": "UKMTO issues three warnings about attacks off Oman and the UAE. No group has claimed the late-November strikes."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "UKMTO reports an unidentified projectile struck an LNG tanker sailing outbound through the Strait of Hormuz; the crew is unharmed. India's shipping minister identifies the vessel as the Liberia-flagged MT Glasgow and says its whole crew, including two Indian seafarers, is safe and accounted for. The IRGC claims two further tankers hit sea mines the same day; US Central Command says the main shipping lanes remain clear of mines and explosives, and the IRGC claim cannot be independently checked."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The New York Times reports the US military is intercepting around a dozen Iranian drones over the strait on an average day, and that since mid-November Iran has struck at least 15 merchant vessels trying to leave the strait under US protection."
     }
    ],
    "sources": [
@@ -19468,6 +19568,26 @@
     {
      "n": "Seatrade Maritime News",
      "u": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+    },
+    {
+     "n": "Arab News (UKMTO, LNG tanker struck)",
+     "u": "https://arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942"
+    },
+    {
+     "n": "Times of Israel (LNG tanker hit)",
+     "u": "https://www.timesofisrael.com/liveblog_entry/lng-tanker-said-hit-by-projectile-in-strait-of-hormuz/"
+    },
+    {
+     "n": "The New Arab (tankers attacked)",
+     "u": "https://www.newarab.com/news/tankers-attacked-gulf-us-iran-talks-uncertain"
+    },
+    {
+     "n": "Times of Israel (NYT, highest intensity since summer)",
+     "u": "https://www.timesofisrael.com/us-iran-fighting-around-hormuz-said-to-reach-highest-intensity-since-summer/"
+    },
+    {
+     "n": "Business Standard (NYT, daily drone interceptions)",
+     "u": "https://www.business-standard.com/amp/world-news/iran-targets-ships-downs-us-drones-as-strait-of-hormuz-fighting-escalates-126120300294_1.html"
     }
    ],
    "stories": [
@@ -20007,6 +20127,229 @@
     }
    ],
    "id": "banque-delubac-intrusion"
+  },
+  {
+   "id": "delta-it-disruption-dec2026",
+   "title": "Delta IT problem delays early-morning flights",
+   "org": "Delta Air Lines",
+   "type": "aviation",
+   "gov": false,
+   "sector": "Airline",
+   "place": "Atlanta, Georgia, US",
+   "lat": 33.6407,
+   "lon": -84.4277,
+   "start": "2026-12-03",
+   "last": "2026-12-03",
+   "status": "resolved",
+   "cause": "technical",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Delta Air Lines said an overnight IT problem delayed a small number of its early-morning flights on Dec 3 and that the systems had been restored, with operations returning to normal. The airline did not say how many flights were delayed, which airports were affected or how long the disruption lasted.",
+   "impact": "Delays rather than cancellations: Atlanta's airport showed 10 delayed Delta flights and no cancellations at 5:30 a.m. It was Delta's second technology-related disruption in under two weeks, after the Nov 22 weight-and-balance failure.",
+   "timeline": [
+    {
+     "d": "2026-12-03",
+     "t": "An overnight IT problem delays a small number of Delta's early-morning flights. Delta says its systems have been restored and operations are returning to normal, without giving a flight count, naming airports or saying how long the disruption lasted. Atlanta's airport shows 10 delayed Delta flights and no cancellations at 5:30 a.m. Reports that Delta grounded all flights nationwide come from passenger and pilot accounts only, conflict with the airline's statement and are not confirmed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "CBS News Atlanta",
+     "u": "https://www.cbsnews.com/atlanta/news/delta-air-lines-technology-disruption-causes-early-morning-flight-delays/"
+    },
+    {
+     "n": "FOX 5 Atlanta",
+     "u": "https://www.fox5atlanta.com/news/delta-says-brief-disruption-delayed-some-early-flights-thursday"
+    },
+    {
+     "n": "WSB-TV Channel 2",
+     "u": "https://www.wsbtv.com/news/local/delta-small-number-flights-delayed-brief-it-system-issue/4ARAJ5PXBNGN5M52UW5JWXYGRE/"
+    },
+    {
+     "n": "Atlanta News First",
+     "u": "https://www.atlantanewsfirst.com/2026/12/03/delta-flights-delayed-due-tech-outage-airline-says/"
+    }
+   ],
+   "ci": "Transportation",
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "technical",
+   "vector_detail": null,
+   "restored": "2026-12-03",
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "perplexity-cairn-agent-attack",
+   "title": "Autonomous AI agent hunts cloud credentials at Perplexity",
+   "org": "Perplexity AI, Inc.",
+   "type": "attack",
+   "gov": false,
+   "sector": "AI and technology",
+   "place": "San Francisco, California, US",
+   "lat": 37.7749,
+   "lon": -122.4194,
+   "start": "2026-10-26",
+   "last": "2026-12-03",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Perplexity says an autonomous AI agent built on the open-source Cairn offensive framework spent about two weeks trying to steal cloud credentials from its infrastructure, chiefly Amazon Bedrock access, and that its security controls held. Records on an exposed attacker server showed the same agent had reached credentials at two other organizations, which Perplexity notified; it has not named them.",
+   "impact": "No compromise of Perplexity, which says guessed routes returned 404s and that outbound checks and authorization blocked server-side request forgery, privilege-escalation and cross-user attempts. Activity peaked at about 48,000 requests in 13 minutes on Nov 2, run through more than 40 disposable accounts and roughly 290 residential and cloud proxies.",
+   "timeline": [
+    {
+     "d": "2026-10-26",
+     "t": "Perplexity later dates the start of the campaign to late October, when the agent begins probing its infrastructure for cloud and AI-service credentials.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-02",
+     "t": "Activity peaks at about 48,000 requests in 13 minutes, run through more than 40 disposable accounts and roughly 290 residential and cloud proxies."
+    },
+    {
+     "d": "2026-11-04",
+     "t": "Perplexity notifies two other organizations after finding temporary AWS credentials and Kubernetes secrets belonging to them in records on an exposed attacker server. It says it did not test the recovered credentials itself, so what the agent achieved at those two firms is its assessment of those records rather than a verified result."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Perplexity publishes its account of the campaign, tying it to the Cairn agent framework through files on the attacker server and saying its own controls held. Google's Threat Intelligence Group had already reported abuse of Cairn and similar tools."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Coverage sets out how much further the agent got at the two other organizations than at Perplexity: at one it used a still-valid customer OAuth token found in deleted git history, and at the other it logged into an exposed demo management API and set up a persistent command runner. Perplexity says the AWS credentials it recovered lacked permission to invoke the Bedrock models the agent was after."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Help Net Security",
+     "u": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/"
+    }
+   ],
+   "ci": "IT",
+   "region": "North America",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Unnamed operator running Cairn agents",
+   "actor_conf": "assessed",
+   "vector": "credentials",
+   "vector_detail": "Credential hunting rather than a named software flaw: the agent brute-forced routes and endpoints at Perplexity, and at the two other organizations got initial access through a still-valid customer OAuth token recovered from deleted git history and through an exposed demo management API. No CVE has been tied to the campaign.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Perplexity says the attacker was an autonomous LLM-driven agent running on the open-source Cairn offensive framework, planning and executing the credential hunt without a human in the loop.",
+   "ai_conf": "official",
+   "countries": [
+    "US"
+   ]
+  },
+  {
+   "id": "lifestance-redwire-breach",
+   "title": "LifeStance patient data taken through marketing vendor",
+   "org": "LifeStance Health Group",
+   "type": "breach",
+   "gov": false,
+   "sector": "Healthcare",
+   "place": "Scottsdale, Arizona, US",
+   "lat": 33.4942,
+   "lon": -111.9261,
+   "start": "2026-12-02",
+   "last": "2026-12-02",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "LifeStance Health, a national US outpatient mental-health provider, confirmed that a third party gained unauthorized access to some of its data through an unnamed third-party marketing vendor. The extortion group Redwire mass-emailed patients and claims the data covers 2.1 million people; LifeStance has not confirmed that figure or given a count of its own.",
+   "impact": "Reported fields include patient names, email addresses, phone numbers, referral sources, appointment dates and insurance-carrier details. LifeStance says it has no indication that patients' electronic health records were accessed. Redwire published part of the stolen files on a leak site after, it says, LifeStance declined to pay, and Have I Been Pwned's Troy Hunt said a sample a recipient shared with him was accurate.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "Redwire mass-emails LifeStance patients, claims a breach affecting 2.1 million people and says it holds insurance-carrier and appointment data. It says it approached LifeStance to negotiate payment, was refused, and publishes a portion of the files on its leak site."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "A LifeStance spokesperson confirms a data breach involving an unnamed third-party marketing vendor and says there is no indication patients' electronic health records were accessed. The company does not name the vendor, give a patient count, say when the intrusion happened, explain how the intruders got in or say whether they are still in the network, so the 2.1 million figure rests on the attackers' claim as relayed by reporting."
+    }
+   ],
+   "sources": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"
+    },
+    {
+     "n": "SC Media",
+     "u": "https://www.scworld.com/brief/lifestance-health-data-breach-impacts-2-1-million-patients"
+    },
+    {
+     "n": "Health-ISAC Daily Cyber Headlines",
+     "u": "https://health-isac.org/health-isac-daily-cyber-headlines-december-3-2026/"
+    }
+   ],
+   "ci": "Healthcare",
+   "region": "North America",
+   "affected": 2100000,
+   "affected_unit": "patients (figure claimed by the attackers, not confirmed by LifeStance)",
+   "affected_q": "approx",
+   "actor": "Redwire",
+   "actor_conf": "claimed",
+   "vector": "supply-chain",
+   "vector_detail": "LifeStance says the access came through a third-party marketing vendor, which it has not named. Neither the company nor reporting names a flaw, and no CVE has been tied to the incident.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": false,
+   "ransom_note": "Redwire says it sought a payment to withhold the files and that LifeStance did not pay; no amount has been reported.",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "countries": [
+    "US"
+   ]
   }
  ],
  "field_notes": {
