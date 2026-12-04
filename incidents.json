@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:16:52-05:00",
+ "updated": "2026-12-03T21:17:44-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -7440,6 +7440,10 @@
     {
      "d": "2026-12-02",
      "t": "Johannesburg Water says several supply systems are struggling with low reservoir storage, leaving parts of the south, Soweto, Randburg, Roodepoort, Midrand, Sandton and central Johannesburg with low pressure, intermittent supply or none. It cites bulk supply limits, throttling and repair delays, gives no restoration time, and Level 2 restriction tariffs took effect on Dec 1."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Johannesburg Water says municipal reservoir reserves have fallen to about eight hours of supply against the 24-hour buffer it needs, and gives no end date for the disruptions. It is cutting supply volumes by about 20% in deemed-consumption and prepaid-meter areas. The Daily Maverick reports the Level 2 restrictions are going unenforced while Johannesburg Water and the JMPD disagree over who is responsible for policing the by-laws."
     }
    ],
    "sources": [
@@ -7462,9 +7466,17 @@
     {
      "n": "TimesLIVE",
      "u": "https://www.timeslive.co.za/news/south-africa/2026-12-02-joburg-water-problems-persist-despite-restrictions/"
+    },
+    {
+     "n": "IOL / Sunday Independent",
+     "u": "https://iol.co.za/sundayindependent/news/2026-12-03-no-end-date-for-joburg-water-disruptions-as-reservoir-reserves-drop-to-eight-hours/"
+    },
+    {
+     "n": "Daily Maverick",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-03-joburgs-water-restrictions-arent-being-enforced-while-jmpd-joburg-water-at-odds/"
     }
    ],
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
@@ -8836,7 +8848,7 @@
    "lat": -1.286,
    "lon": 36.817,
    "start": "2026-11-22",
-   "last": "2026-11-28",
+   "last": "2026-12-03",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "reported",
@@ -8859,6 +8871,10 @@
     {
      "d": "2026-11-28",
      "t": "Daily Nation reports leaking has begun and files show 32.1 million people's records."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Electronic Citizen Solutions, the consortium that runs eCitizen, disputes the leak claims, saying its own records show no successful cyberattack that resulted in data loss. The platform's director questions the authenticity and provenance of the purported 740GB archive, arguing that screenshots and sale listings are not proof of a breach; reporting notes a transfer counter in the circulated screenshots showing 11.5GB, far below the claimed total. The ICT ministry, KE-CIRT/CC and the Office of the Data Protection Commissioner have still not corroborated the claim, and the portal stays online."
     }
    ],
    "sources": [
@@ -8877,6 +8893,10 @@
     {
      "n": "HapaKenya",
      "u": "https://hapakenya.com/2026/11/29/kenyan-government-remains-silent-on-alleged-32-million-ecitizen-id-leak/"
+    },
+    {
+     "n": "TechMoran",
+     "u": "https://techmoran.com/2026/12/03/kenyas-ecitizen-operator-disputes-data-leak-claims-as-fraud-concerns-mount/"
     }
    ],
    "region": "Africa",
@@ -17612,6 +17632,11 @@
      46.4825,
      30.7233,
      "Odesa"
+    ],
+    [
+     49.9935,
+     36.2304,
+     "Kharkiv region emergency cuts"
     ]
    ],
    "start": "2026-10-01",
@@ -17663,6 +17688,10 @@
     {
      "d": "2026-12-03",
      "t": "Ukraine's Energy Ministry says three energy workers were killed and six more injured in Kyiv in the Dec 2 attack, with further injuries in Poltava, where three employees were hurt when a vehicle was struck, and in Chernihiv. Ukrenergo says consumers in the Dnipropetrovsk, Donetsk, Zhytomyr, Odesa, Kharkiv and Chernihiv regions are without electricity on the morning of Dec 3, with emergency cuts in Kyiv city and the Kyiv and Kharkiv regions and grid restrictions still in force in Kyiv and Dnipropetrovsk regions because of extensive damage. Repeated attacks and air-raid alerts are slowing repairs. AP reports the Dec 2 strikes on Kyiv and Kharkiv killed 14 people in total."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ukrenergo imposes emergency outages in Kyiv city and the Kyiv and Kharkiv regions on the morning of Dec 3, suspending the hourly outage timetables until the system allows them back. It reports consumers in the Dnipropetrovsk, Donetsk, Zhytomyr, Odesa, Kharkiv and Chernihiv regions without power from the strikes, with grid restrictions still in force in Kyiv and Dnipropetrovsk. Electric ground transport is suspended in Kyiv because of the state of the grid."
     }
    ],
    "sources": [
@@ -17846,6 +17875,10 @@
     {
      "d": "2026-12-03",
      "t": "Drones hit the industrial zone of Nizhnekamsk in Tatarstan, more than 1,000 km from the front. Mayor Radmir Belyaev confirms a major drone attack damaged facilities in the zone, which houses the TANECO and TAIF-NK refineries and the Nizhnekamskneftekhim petrochemical plant; workers at three plants were told to evacuate. Ukraine's General Staff says its forces, with the Chornaya Iskra resistance group, struck TANECO's AVT-9 primary processing unit and an RVS-2000 storage tank — the refinery's fifth reported hit this year — but Tatarstan officials have not confirmed damage to the refinery itself. Residents report electricity and water supply disruptions in the city, which officials have not confirmed. Airports at Nizhnekamsk and Bugulma temporarily restricted arrivals and departures. Russia's Defence Ministry claims 918 Ukrainian drones were downed nationwide overnight, a figure that cannot be checked independently."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Ukraine's Defence Ministry names the target of the overnight Nizhnekamsk strike as the Taneco refinery, saying it was the seventh attack on the plant and the fifth this year and was carried out with the Russian resistance group Chornaya Iskra using FP-1 drones. Russia's Defence Ministry claims air defences downed 918 Ukrainian fixed-wing drones overnight; interception tallies from either side cannot be independently checked. Residents told Astra the attack disrupted local electricity and water supplies."
     }
    ],
    "sources": [
@@ -19399,6 +19432,11 @@
      24.957,
      46.699,
      "King Khalid International Airport, Riyadh (Oct closure, separate entry)"
+    ],
+    [
+     24.694,
+     46.686,
+     "Taawanyah Tower, Al-Olaya, Riyadh"
     ]
    ],
    "start": "2026-08-09",
@@ -19450,6 +19488,10 @@
     {
      "d": "2026-12-03",
      "t": "The Saudi-led coalition says it intercepted and destroyed a Houthi drone heading for the kingdom's southern region. Houthi officials separately claim attacks on Saudi military camps; those claims are not independently confirmed."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Debris from an intercepted Houthi cruise missile hits the Taawanyah Tower in Riyadh's Al-Olaya district, tearing a hole across upper floors in the first strike to reach the Saudi capital's centre in this war. Saudi civil defence says four people - two Saudis and two Egyptian residents - were hurt, with injuries described as minor to moderate. The coalition says air defences destroyed the missile over Riyadh."
     }
    ],
    "sources": [
@@ -19504,6 +19546,18 @@
     {
      "n": "Khaleej Times (live updates, Dec 3)",
      "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-3-2026"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    },
+    {
+     "n": "France 24 (AFP)",
+     "u": "https://www.france24.com/en/live-news/20261203-attack-hits-heart-of-saudi-capital-for-first-time-in-houthi-war"
+    },
+    {
+     "n": "Al-Monitor",
+     "u": "https://www.al-monitor.com/originals/2026/12/four-injured-houthi-missile-debris-hits-riyadh-tower"
     }
    ],
    "stories": [
@@ -19726,10 +19780,15 @@
      16.55,
      98.55,
      "South of Myawaddy, Karen State"
+    ],
+    [
+     16.689,
+     98.509,
+     "Myawaddy District Administration Department office, Karen State"
     ]
    ],
    "start": "2026-02-12",
-   "last": "2026-11-16",
+   "last": "2026-12-01",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19765,6 +19824,10 @@
     {
      "d": "2026-11-16",
      "t": "Two military suicide drones hit a Catholic church in western Demoso Township, Karenni State, damaging its roof and windows; no casualties are reported."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Federal Wings, a drone unit allied with the resistance group Cobra Column, tells The Irrawaddy it hit the Myawaddy District Administration Department office in Karen State with two drones, killing five regime officials and wounding 11 police officers. The Irrawaddy reports the same week that resistance groups have moved from improvised bombs on commercial drones to FPV kamikaze drones used against military helicopters and headquarters in Naypyitaw, while the regime presses Thailand to curb cross-border supply of drone parts."
     }
    ],
    "sources": [
@@ -19811,6 +19874,14 @@
     {
      "n": "BNI (Demoso church)",
      "u": "https://www.bnionline.net/en/news/myanmar-junta-drone-strikes-damage-catholic-church-eastern-myanmar"
+    },
+    {
+     "n": "The Irrawaddy",
+     "u": "https://www.irrawaddy.com/news/war-against-the-junta/myawaddy-drone-strike-kills-five-myanmar-regime-officials.html"
+    },
+    {
+     "n": "The Irrawaddy",
+     "u": "https://www.irrawaddy.com/news/burma/myanmar-regime-presses-thailand-on-smuggling-as-drone-war-escalates.html"
     }
    ]
   },
@@ -20502,6 +20573,140 @@
    "cost_usd": null,
    "cost_note": null,
    "legal": null
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Microsoft says the operators ran a self-hosted instance of CyberStrikeAI, an open-source offensive framework, and that AI assistance could explain how quickly they switched database accounts and rerouted traffic.",
+   "ai_conf": "assessed",
+   "id": "msft-cyberstrikeai-isp",
+   "title": "Microsoft ties AI-assisted theft of ISP subscriber records to CyberStrikeAI",
+   "org": "Unnamed internet service provider (reported by Microsoft Threat Intelligence)",
+   "type": "breach",
+   "gov": false,
+   "sector": "Telecommunications",
+   "place": "Not disclosed - Microsoft named neither the provider nor its country",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-01",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "ci": "Communications",
+   "countries": [],
+   "summary": "Microsoft Threat Intelligence reported an AI-assisted intrusion into an internet service provider's Linux servers in which the attackers were querying subscriber records about seven minutes after the first recovered command and had planted PHP web shells on three peer servers within 13 minutes. Microsoft tied the operation to a threat-actor-controlled CyberStrikeAI console, the framework ThreatBook acquired in September 2026 and pulled offline in late November after reports of malicious use.",
+   "impact": "The subscriber records queried included names, addresses, phone numbers, account identifiers and network identifiers tied to customer equipment. Microsoft did not name the provider, its country or how many subscribers were affected, and says its evidence does not establish full autonomy or show how work was divided between the human operator and the AI tooling. It flagged seven other Linux intrusions with similar patterns that it could not tie to a known AI console.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "Microsoft Threat Intelligence publishes the case: subscriber records queried about seven minutes in, PHP web shells on three peer servers within 13 minutes, and internal relay paths set up after attempts at direct outbound channels failed. It links the operation to a self-hosted CyberStrikeAI console but stops short of attributing it to a named threat actor."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/"
+    },
+    {
+     "n": "Hackread",
+     "u": "https://hackread.com/microsoft-linux-attack-internet-provider-cyberstrikeai/"
+    }
+   ],
+   "region": "Global / multi-region",
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "feira-de-santana-sefaz",
+   "title": "Cyber incident destabilises tax systems at Brazil's Feira de Santana city hall",
+   "org": "Prefeitura de Feira de Santana - Secretaria Municipal da Fazenda (Sefaz)",
+   "type": "attack",
+   "gov": true,
+   "sector": "Municipal government (tax and finance)",
+   "place": "Feira de Santana, Bahia, Brazil",
+   "lat": -12.2664,
+   "lon": -38.9663,
+   "start": "2026-12-02",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 1,
+   "ci": "Government",
+   "countries": [
+    "BR"
+   ],
+   "summary": "Feira de Santana's city hall said in a public notice that a cyber incident on the night of Dec 2 left the computer systems of its Municipal Finance Secretariat (Sefaz) unstable. Technical teams are assessing the scope and working to protect the integrity of the data, and police units specialising in cybercrime have been brought in.",
+   "impact": "Sefaz services may be interrupted while systems are safely restored, and the city says it is weighing measures so taxpayers are not penalised for missing tax obligations during the downtime. The city has not described the nature of the incident or said whether any data was accessed or leaked.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "The city publishes a public notice confirming a cybersecurity incident in the Sefaz systems on the night of Dec 2, warns of temporary service interruptions, says specialised cybercrime police have been called in, and says it will consider steps to protect taxpayers facing deadlines. It gives no detail on the cause or on whether data was taken."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Prefeitura de Feira de Santana (nota publica)",
+     "u": "https://www.feiradesantana.ba.gov.br/servico.asp?titulo=NOTA+P%C3%9ABLICA+&id=5&link=secom%2Fnoticias.asp&idn=45285"
+    },
+    {
+     "n": "Acorda Cidade",
+     "u": "https://www.acordacidade.com.br/feira-de-santana/ataque-cibernetico-gera-instabilidade-nos-sistemas-da-secretaria-municipal-da-fazenda/"
+    },
+    {
+     "n": "Folha do Estado da Bahia",
+     "u": "https://www.jornalfolhadoestado.com/feira-de-santana/prefeitura-de-feira-identifica-incidente-cibernetico-nos-sistemas-da-secretaria-da-fazenda/"
+    }
+   ],
+   "region": "Latin America & Caribbean",
+   "last": "2026-12-02"
   }
  ],
  "field_notes": {
