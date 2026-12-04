@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:18:09-05:00",
+ "updated": "2026-12-04T14:18:31-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -342,7 +342,7 @@
    "lat": 51.498,
    "lon": -0.135,
    "start": "2026-11-26",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -401,6 +401,10 @@
     {
      "d": "2026-12-03",
      "t": "Day seven: the DWP's recovery drags on after the Universal Credit online service came back. New Universal Credit claimants still cannot verify identity documents online and must do so by phone or at a Jobcentre, and there is no confirmed timeline for the remaining benefits and pensions services. DWP says regular benefit and pension payments continue as usual, that claimants who cannot attend appointments or report changes because of the outage will not be sanctioned, and that there is still no evidence of customer data loss."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The joint DWP, NCSC and Government Cyber Coordination Centre investigation reports that the attackers accessed some of the system's back-end digital credentials, while finding no evidence that customer data or passwords were accessed. The department repeats that the attack, which began on Nov 26, was deliberate and AI-enabled, that not all services will come back at once and access may be intermittent, and that claimants directly affected by the outage will not be sanctioned. It warns that scammers may try to exploit the attack. The investigation into whether any information was accessed or removed continues; what the credentials gave access to, and whether they have been revoked or rotated, has not been stated."
     }
    ],
    "sources": [
@@ -11705,7 +11709,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Initial access and command execution through five unauthenticated MiCollab zero-days (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324), then root and lateral movement to backup and database servers.",
+   "vector_detail": "Initial access and command execution through five unauthenticated MiCollab AWV zero-days (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324), then root and lateral movement to backup and database servers. Mitel's Dec 2 advisory MISA-2026-0015 reports a further, still-unpatched round of exploited flaws in MiCollab and MiVB SVI without naming CVE IDs, so those are not recorded.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -11766,6 +11770,10 @@
     {
      "d": "2026-11-26",
      "t": "Accenture details the attacks, saying they may be part of an extortion campaign and that the attackers' infrastructure contacted commercial AI services."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "Mitel publishes advisory MISA-2026-0015 warning that further vulnerabilities in MiCollab and in MiVoice Business Solution Virtual Instance (MiVB SVI) are being actively exploited, with no patch available. Security updates are still in development; the only interim defence is configuration guidance and a hardening script in Mitel knowledge base article KB000129466, which Mitel warns is service-impacting. Affected releases include MiCollab 10.3 (10.3.0.18) -- the build that fixed the five November flaws -- and earlier, and MiVB SVI R2.1.0.9-2 and earlier. Mitel has not assigned CVE IDs to this round in the advisory, so none are recorded here."
     }
    ],
    "sources": [
@@ -11776,10 +11784,22 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+    },
+    {
+     "n": "Mitel Product Security Advisory MISA-2026-0015",
+     "u": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015"
+    },
+    {
+     "n": "Beazley Security Labs (CVE-2026-133303 under active exploitation)",
+     "u": "https://labs.beazley.security/advisories/BSL-A1254"
+    },
+    {
+     "n": "Field Effect (active exploitation of MiCollab AWV flaws)",
+     "u": "https://fieldeffect.com/blog/active-exploitation-micollab"
     }
    ],
    "region": "Global / multi-region",
-   "last": "2026-11-26"
+   "last": "2026-12-02"
   },
   {
    "affected": 25,
@@ -15834,6 +15854,10 @@
     {
      "d": "2026-12-02",
      "t": "Foreign Affairs Minister Anita Anand says the NEXCOL breach affected about 4,600 people and organizations and some 125,000 documents, putting an official number on the earlier reporting. CBC says a source puts the haul at at least 125,000 files containing military and commercial information. Government procurement documents describe NEXCOL as the platform used to process export permits for primarily military strategic goods and technologies. Ottawa still has not said who was responsible or whether personal data was in the files."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The Canadian Centre for Cyber Security says the Global Affairs Canada NEXCOL export-permit system remains the only confirmed data loss and that it has found no other breaches from the activity in federal networks. It confirms the Canadian Armed Forces recruitment portal was taken offline as a precaution after the Communications Security Establishment detected suspicious online activity, and that no data was lost from it; the Cyber Centre does not say whether that activity is connected to the NEXCOL breach, when the portal went offline or whether it is back. Defence Minister David McGuinty says the recruitment platform was one of several federal websites and online services taken offline as a precaution while systems were patched."
     }
    ],
    "sources": [
@@ -15880,9 +15904,21 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+    },
+    {
+     "n": "Canada's National Observer (Cyber Centre: no new breaches)",
+     "u": "https://nationalobserver.com/2026/12/04/news/cybersecurity-centre-reports-no-new-breaches-apparent-attack-federal-networks"
+    },
+    {
+     "n": "BNN Bloomberg",
+     "u": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/03/cybersecurity-centre-reports-no-new-breaches-from-apparent-attack-on-federal-networks/"
+    },
+    {
+     "n": "NetNewsLedger (breach contained to one department)",
+     "u": "https://netnewsledger.com/2026/12/04/federal-cyber-agency-says-export-system-breach-contained-to-one-department"
     }
    ],
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   {
    "affected": 288,
@@ -17640,7 +17676,7 @@
     ]
    ],
    "start": "2026-10-01",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17692,6 +17728,10 @@
     {
      "d": "2026-12-03",
      "t": "Ukrenergo imposes emergency outages in Kyiv city and the Kyiv and Kharkiv regions on the morning of Dec 3, suspending the hourly outage timetables until the system allows them back. It reports consumers in the Dnipropetrovsk, Donetsk, Zhytomyr, Odesa, Kharkiv and Chernihiv regions without power from the strikes, with grid restrictions still in force in Kyiv and Dnipropetrovsk. Electric ground transport is suspended in Kyiv because of the state of the grid."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Ukrenergo reports significant outages on the morning of Dec 4 after overnight strikes, with consumers in Dnipropetrovsk, Zaporizhzhia, Sumy and Kharkiv regions still without power. Emergency cuts replace the hourly outage timetables in Kharkiv, Poltava and Dnipropetrovsk regions, and are in force in the city of Dnipro as of 10:45; repair crews are to start work once the security situation allows. Local reporting says power is gradually returning in Dnipro and the surrounding districts through the day, and that most regions are expected back on scheduled outages of up to three queues on Dec 5."
     }
    ],
    "sources": [
@@ -17762,6 +17802,18 @@
     {
      "n": "PBS NewsHour (AP)",
      "u": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
+    },
+    {
+     "n": "Ukrinform (significant outages in four regions)",
+     "u": "https://www.ukrinform.net/rubric-economy/4191655-significant-outages-reported-in-four-regions-following-russian-attacks-ukrenergo.html"
+    },
+    {
+     "n": "LB.ua (emergency cuts in Kharkiv and Poltava)",
+     "u": "https://en.lb.ua/news/2026/12/04/52824_emergency_power_cuts_introduced.html"
+    },
+    {
+     "n": "UNN (Dnipro blackout Dec 4)",
+     "u": "https://unn.ua/en/news/blackout-in-dnipro-and-the-region-on-december-4-despite-the-difficult-situation-power-is-returning-to-homes"
     }
    ],
    "stories": [
@@ -21034,6 +21086,330 @@
     }
    ],
    "last": "2026-12-03"
+  },
+  {
+   "id": "woolworths-everyday-rewards-breach",
+   "title": "Woolworths says attackers reached a database of 14 million customer records",
+   "org": "Woolworths Group",
+   "type": "breach",
+   "gov": false,
+   "sector": "Retail",
+   "ci": "Food & agriculture",
+   "region": "Asia-Pacific",
+   "countries": [
+    "AU"
+   ],
+   "place": "Bella Vista, New South Wales, Australia",
+   "lat": -33.7368,
+   "lon": 150.95,
+   "start": "2026-12-04",
+   "last": "2026-12-04",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Woolworths Group disclosed on Dec 4 that an unauthorised party reached a customer database holding about 14 million Australian member and customer records. The company says names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers were in the database, and that passwords, bank account details and payment card data were not affected.",
+   "impact": "Access to the Everyday Rewards app and website was restricted and the database taken offline while the investigation continues; supermarket stores and online shopping kept trading. Woolworths has not said how many people were affected or how the attackers got in.",
+   "timeline": [
+    {
+     "d": "2026-12-04",
+     "t": "Woolworths Group issues a media release saying it is investigating a cyber security incident in which an unauthorised third party accessed a customer database of about 14 million Australian member and customer records. Exposed fields are given as first name and surname, date of birth, address, email address, phone number and Everyday Rewards card number; the company says passwords, bank account details and payment card data were not affected. Access to the Everyday Rewards app and website is restricted and the database contained and taken offline as a precaution. CEO Amanda Bardwell apologises. Woolworths says the number of affected members and customers is still being assessed, has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner, and has not said how the attackers got in."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Woolworths Group (media release)",
+     "u": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
+    },
+    {
+     "n": "ABC News (Australia)",
+     "u": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+    },
+    {
+     "n": "ABC News live blog (CEO apology, rewards access limited)",
+     "u": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": 14000000,
+   "affected_unit": "customer and member records in the accessed database",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; Woolworths has not said how the attackers reached the database and no flaw or CVE has been named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Notified to the Australian Cyber Security Centre and the Office of the Australian Information Commissioner."
+  },
+  {
+   "id": "monash-ivf-breach-dec2026",
+   "title": "Monash IVF says hackers copied patient health, Medicare and bank details",
+   "org": "Monash IVF Group",
+   "type": "breach",
+   "gov": false,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "region": "Asia-Pacific",
+   "countries": [
+    "AU"
+   ],
+   "place": "Melbourne, Victoria, Australia",
+   "lat": -37.8303,
+   "lon": 144.9935,
+   "start": "2026-12-01",
+   "last": "2026-12-04",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Australian fertility provider Monash IVF Group said a third party broke into its IT environment on Dec 1-2 and copied patient data, including health and treatment information, dates of birth, Medicare numbers and some bank account details. The company says it combined social engineering with a separate website vulnerability.",
+   "impact": "Patient health and treatment records plus some financial identifiers were copied; Monash IVF says it has found no evidence the data has been published and that stored embryos, eggs and sperm were unaffected. Patients are being warned about unexpected contact claiming to come from the company.",
+   "timeline": [
+    {
+     "d": "2026-12-01",
+     "t": "Attackers reach Monash IVF's IT environment over Dec 1-2, according to the company, using social engineering together with a separate website vulnerability, and copy patient data."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Monash IVF discloses the breach, saying patients' health and treatment information was copied and that dates of birth, Medicare numbers and some bank account details may also be affected. It says stored embryos, eggs and sperm were not affected and that it has no evidence the copied data has been published. The Office of the Australian Information Commissioner confirms it has been notified. The company has not said how many patients are affected or who was responsible, and iTnews notes this is the second major Australian IVF provider to lose patient data in under two years after Genea in February 2025."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ABC News (Australia)",
+     "u": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716"
+    },
+    {
+     "n": "iTnews",
+     "u": "https://www.itnews.com.au/news/monash-ivf-says-social-engineering-helped-hackers-copy-patient-data-630868"
+    },
+    {
+     "n": "Investing.com",
+     "u": "https://www.investing.com/news/stock-market-news/monash-ivf-reports-data-breach-exposing-patient-health-data-93CH-5065975"
+    },
+    {
+     "n": "Health-ISAC Daily Cyber Headlines (Dec 4)",
+     "u": "https://health-isac.org/health-isac-daily-cyber-headlines-december-4-2026/"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Monash IVF says the intruders combined social engineering with a separate vulnerability in one of its websites to reach its IT environment for initial access. Neither the social-engineering method nor the website flaw has been named by the company or in reporting, so no CVE is recorded.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Notified to the Office of the Australian Information Commissioner."
+  },
+  {
+   "id": "texas-tceq-cyber-outage",
+   "title": "Texas environmental regulator's website and permit portals down for days after cyber incident",
+   "org": "Texas Commission on Environmental Quality",
+   "type": "outage",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Austin, Texas, US",
+   "lat": 30.2672,
+   "lon": -97.7431,
+   "start": "2026-12-02",
+   "last": "2026-12-04",
+   "status": "ongoing",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "An IT outage the Texas Commission on Environmental Quality attributes to a \"cyber incident\" took down the state regulator's website, public permit portals and some phone lines from the morning of Dec 2 and was still running on Dec 4. Texas Cyber Command is investigating and has not said what caused it, whether ransomware was involved or whether any data was taken.",
+   "impact": "Permit application documents, the permit search portal and air-emissions reporting have been unavailable, blocking online public comment and licence applications and leaving dozens of pending data centre permits in limbo. TCEQ says permit review and investigations continue offline, and Public Citizen has asked the commission to extend public comment and procedural deadlines.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "TCEQ's website, public-facing portals and some phone lines go down on Wednesday morning in what the agency calls an IT outage caused by a \"cyber incident.\" The agency gives few details; spokesperson Vise says core functions including permit review and investigations will continue. Officials do not confirm ransomware or whether any resident or customer data was taken."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "The outage runs into a second day with the website and permit portals still offline. Texas Cyber Command says the investigation is ongoing and that it cannot share additional details."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "A third day offline. Bloomberg reports the outage is threatening to stall dozens of data centre permits under consideration, and that the agency has not said how it will affect them. Public Citizen writes to the commission asking for a blanket extension of public participation and procedural deadlines, saying the website has been completely offline and all permit application documents unavailable. No restoration timeline has been given."
+    }
+   ],
+   "sources": [
+    {
+     "n": "KSAT (few details on IT outage)",
+     "u": "https://www.ksat.com/news/texas/2026/12/02/texas-environmental-agency-provides-few-details-on-it-outage/"
+    },
+    {
+     "n": "Bloomberg (second day)",
+     "u": "https://bloomberg.com/news/articles/2026-12-03/cyber-outage-plagues-texas-pollution-watchdog-for-second-day"
+    },
+    {
+     "n": "Bloomberg (data centre permits)",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-04/texas-watchdog-s-cyber-outage-is-threatening-to-stall-data-center-permits"
+    },
+    {
+     "n": "Public Citizen (letter to TCEQ)",
+     "u": "https://www.citizen.org/article/public-citizen-letter-to-the-texas-commission-on-environmental-quality-requesting-extensions-public-participation-and-comment-deadlines/"
+    }
+   ],
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; officials describe only a \"cyber incident\" and have named no flaw or CVE.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null
+  },
+  {
+   "id": "sonnen-gesundheitszentrum-ransomware",
+   "title": "Bavarian investigators put Munich medical network ransomware breach at 225,000 people",
+   "org": "Sonnen-Gesundheitszentrum",
+   "type": "attack",
+   "gov": false,
+   "sector": "Healthcare",
+   "ci": "Healthcare",
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
+   "place": "Munich, Bavaria, Germany",
+   "lat": 48.1372,
+   "lon": 11.5756,
+   "start": "2026-11-15",
+   "last": "2026-12-04",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Ransomware hit Sonnen-Gesundheitszentrum, a Bavarian network of 41 medical practices and outpatient care centres, 22 of them in Munich, in mid-November. The Central Office for Cybercrime Bavaria estimates data on about 225,000 people was taken, including diagnoses, findings and treatment plans; the operator's own update says only part of its IT and a small share of patient records were reached.",
+   "impact": "Email and phone contact with the centre was impaired and staff were still working around the aftermath weeks later. The attackers are extorting the operator with a threat to publish the records; investigators say it is not known whether any have been released, and patients have been warned by email about identity theft and phishing.",
+   "timeline": [
+    {
+     "d": "2026-11-15",
+     "t": "Ransomware is deployed in the Sonnen-Gesundheitszentrum network, according to later reporting that places the attack in mid-November.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-18",
+     "t": "A notice about the incident goes up on the centre's website."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "The centre publishes an update saying unknown attackers reached part of its IT and only a small share of patient data. It does not answer a reporter's question about how many patients are affected."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Reporting on the Süddeutsche Zeitung's account of the Central Office for Cybercrime Bavaria (ZCB) investigation puts the volume of leaked data at about 225,000 people, including extensive medical records -- diagnoses, examination findings and treatment plans alongside names, addresses and contact details. The network is described as 41 practices and outpatient care centres, 22 of them in Munich plus sites in Rosenheim, Augsburg and Nördlingen. Prosecutors classify it as ransomware with attempted extortion over publication of the data; the perpetrators have not been identified and it is unclear whether any records have been published. The investigators' figure and the operator's \"small share\" account have not been reconciled."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Golem.de (citing Süddeutsche Zeitung / ZCB)",
+     "u": "https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html"
+    },
+    {
+     "n": "nordbayern.de",
+     "u": "https://www.nordbayern.de/bayern/cyber-angriff-auf-arztpraxen-in-bayern-sind-jetzt-tausende-patientendaten-in-gefahr-1.15381400"
+    },
+    {
+     "n": "Mimikama",
+     "u": "https://www.mimikama.org/cyberangriff-sonnen-gesundheitszentrum-muenchen-patientendaten/"
+    }
+   ],
+   "topics": [
+    "ransomware"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "affected": 225000,
+   "affected_unit": "people whose data investigators believe was taken",
+   "affected_q": "approx",
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Not disclosed; neither the operator nor the Bavarian cybercrime prosecutors have named an entry point or a flaw.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Investigated by the Central Office for Cybercrime Bavaria (ZCB); patients notified by email.",
+   "extra": [
+    [
+     47.8561,
+     12.1289,
+     "Rosenheim practices"
+    ],
+    [
+     48.3705,
+     10.8978,
+     "Augsburg practices"
+    ],
+    [
+     48.8515,
+     10.4875,
+     "Nördlingen practices"
+    ]
+   ]
   }
  ],
  "field_notes": {
