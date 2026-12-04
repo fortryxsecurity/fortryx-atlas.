@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:17:44-05:00",
+ "updated": "2026-12-04T07:18:09-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -20707,6 +20707,333 @@
    ],
    "region": "Latin America & Caribbean",
    "last": "2026-12-02"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "DoorDash says the attackers used automated AI tools to exploit a vulnerability that gave them access to its systems, for initial access. Neither DoorDash nor the reporting names the flaw, so no CVE is recorded.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "DoorDash says the intruders used automated AI tooling to find and exploit a vulnerability and to probe its systems over about five weeks.",
+   "ai_conf": "official",
+   "id": "doordash-ai-assisted-breach",
+   "title": "DoorDash says AI-assisted attackers took customer and Dasher contact data",
+   "org": "DoorDash",
+   "type": "breach",
+   "gov": false,
+   "sector": "Food delivery platform",
+   "ci": null,
+   "region": "North America",
+   "countries": [
+    "US",
+    "CA",
+    "AU",
+    "NZ"
+   ],
+   "place": "San Francisco, California, US",
+   "lat": 37.7868,
+   "lon": -122.393,
+   "start": "2026-10-22",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "DoorDash disclosed on Dec 3 that attackers used automated AI tools to exploit a vulnerability in its systems and take user contact details. The company says it discovered the activity in November, cut off the access and patched the affected systems. It has not said how many people were affected or who was behind the attack.",
+   "impact": "Names, email addresses, phone numbers and delivery addresses of users in the US, Canada, Australia and New Zealand; a smaller group of Dashers also had delivery histories, first-delivery dates and some referral bonus amounts exposed. DoorDash says passwords, full bank account details and payment card numbers were not reached. Its Deliveroo and Wolt businesses were not affected.",
+   "timeline": [
+    {
+     "d": "2026-10-22",
+     "t": "Probing of DoorDash systems begins, according to the company's later investigation.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Last recorded attacker activity; DoorDash says it found the unauthorized access in November, shut it down and patched the affected systems."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "DoorDash discloses the breach and publishes a security incident FAQ saying the attackers used automated AI tools to exploit a vulnerability to reach its systems. It does not name the flaw, give a victim count or identify the attackers, and says it has notified law enforcement and hired an outside cybersecurity firm."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    },
+    {
+     "n": "WLWT",
+     "u": "https://www.wlwt.com/article/doordash-ai-tools-breach-customer-data/74610761"
+    }
+   ],
+   "last": "2026-12-03"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "Inception",
+   "actor_conf": "claimed",
+   "vector": "unknown",
+   "vector_detail": "No entry point has been reported; Roche has not described how the claimed access was obtained.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": "Inception threatened to publish the claimed 169 GB on Dec 4; no ransom figure has been reported.",
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "roche-inception-extortion",
+   "title": "Roche activates incident response as Inception claims 169GB of patient and staff data",
+   "org": "Roche",
+   "type": "breach",
+   "gov": false,
+   "sector": "Pharmaceuticals",
+   "ci": "Healthcare",
+   "region": "Europe",
+   "countries": [
+    "CH"
+   ],
+   "place": "Basel, Switzerland",
+   "lat": 47.561,
+   "lon": 7.602,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "An extortion group calling itself Inception listed Roche on its dark-web site, claiming 169 GB of data including information on patients, employees and medical staff, and threatening to publish it on Dec 4. Roche says it is aware of reports of a possible cyber security incident and has activated its incident response procedures with internal and external experts. It has not confirmed that any data was taken.",
+   "impact": "No confirmed impact on Roche operations or products has been reported. The figure of about three million patients comes only from the attackers and has not been independently verified, and Roche has not said whether patient data was involved. Switzerland's federal cyber security office BACS said last week that five companies and critical-infrastructure operators were targeted in late November; no link to this case has been established.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "A group calling itself Inception posts a claim on its dark-web leak site that it holds 169 GB of Roche data covering patients, employees and medical staff, and sets a Dec 4 publication deadline."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Roche says it is aware of reports concerning a possible cyber security incident and has activated its incident response procedures, bringing in internal and external experts. It does not confirm a breach or any data theft; the claimed figure of about three million patients remains the attackers' claim alone."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Reuters via Investing.com",
+     "u": "https://www.investing.com/news/stock-market-news/roche-activates-cyber-incident-response-after-hack-claims-5066279"
+    },
+    {
+     "n": "Reuters via Yahoo News",
+     "u": "https://www.yahoo.com/news/world/articles/roche-activates-security-measures-possible-063821823.html"
+    },
+    {
+     "n": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/healthcare/articles/roche-activates-cyber-incident-response-072331362.html"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "credentials",
+   "vector_detail": "Officials say initial access came through a staff computer at the Prime Minister's Office that had a password saved in it; no specific software flaw has been named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "thailand-pmo-consular-breach",
+   "title": "Thailand confirms intrusion into Prime Minister's Office document system and consular data",
+   "org": "Office of the Prime Minister of Thailand / Department of Consular Affairs",
+   "type": "breach",
+   "gov": true,
+   "sector": "National government",
+   "ci": "Government",
+   "region": "Asia-Pacific",
+   "countries": [
+    "TH"
+   ],
+   "place": "Bangkok, Thailand",
+   "lat": 13.773,
+   "lon": 100.513,
+   "start": "2026-12-03",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 3,
+   "summary": "Thailand's government confirmed that an intruder reached a document system at the Office of the Prime Minister through a staff computer that had a password saved, and that Department of Consular Affairs data was also affected. A forum user posted about 9.5 GB of files said to come from the office. Officials say the affected system has been inspected and sealed while they work out which documents were taken.",
+   "impact": "Scope is unsettled. The National Security Council says the National Cyber Security Agency has inspected and sealed the affected system and that assessment of the documents taken continues. A Prime Minister's Office spokesperson publicly disputed claims that the agency's database was hacked or that passwords and classified documents were compromised, and the responsible minister said checks found no usernames or passwords taken from the office's servers. The timing of the intrusion and the extent of the consular data reached have not been disclosed, and no attacker has been identified.",
+   "timeline": [
+    {
+     "d": "2026-12-03",
+     "t": "Thai officials confirm an intruder reached a Prime Minister's Office document system through a staff computer with a saved password, and that Department of Consular Affairs data was also affected; about 9.5 GB of files said to come from the office are posted on a forum."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Minister Paradon Prissananantakul orders an investigation by the National Cyber Security Agency. NSC Secretary-General Gen. Chaiyapruek Duangprapat says the agency has inspected and sealed the affected system and that officials are still assessing which documents were taken. A Prime Minister's Office spokesperson denies the office's database was hacked or that passwords and classified documents were compromised."
+    }
+   ],
+   "sources": [
+    {
+     "n": "DataBreaches.net",
+     "u": "https://databreaches.net/2026/12/03/thailand-confirms-cyberattack-on-prime-ministers-office-and-consular-data/"
+    },
+    {
+     "n": "Thai Enquirer",
+     "u": "https://www.thaienquirer.com/76743/thai-enquirer-news-summary-december-4-2026/"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": "Shadow describes a coordinated attack by AI agents aimed at its GPU servers but has not said how the attackers got in or named any flaw.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "Shadow's chief technology officer says the attack was coordinated and carried out by AI agents, targeting the company's GPU servers.",
+   "ai_conf": "official",
+   "extra": [
+    [
+     51.0344,
+     2.3768,
+     "Dunkerque datacenter, France"
+    ],
+    [
+     48.5734,
+     7.7521,
+     "Strasbourg datacenter, France"
+    ],
+    [
+     50.1109,
+     8.6821,
+     "Frankfurt datacenter, Germany"
+    ],
+    [
+     45.5019,
+     -73.5674,
+     "Montréal datacenter, Canada"
+    ],
+    [
+     38.9072,
+     -77.0369,
+     "Washington DC datacenter, US"
+    ]
+   ],
+   "id": "shadow-pc-ai-agent-attack",
+   "title": "Cloud PC provider Shadow suspends service for days after what it calls an AI-agent attack on its GPUs",
+   "org": "Shadow",
+   "type": "attack",
+   "gov": false,
+   "sector": "Cloud computing / cloud gaming",
+   "ci": "IT",
+   "region": "Europe",
+   "countries": [
+    "FR",
+    "DE",
+    "CA",
+    "US"
+   ],
+   "place": "Paris, France (company HQ)",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "start": "2026-11-29",
+   "status": "recovering",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "French cloud PC provider Shadow suspended its Shadow PC service on Nov 29 after what its chief technology officer described as a coordinated attack carried out by AI agents and aimed at its GPU servers. The company hardened security on thousands of servers and brought datacenters back one at a time; it reported a return to normal on Dec 3, while continuing to see intermittent attack attempts.",
+   "impact": "Shadow PC was unavailable for about four to five days across six sites in Europe and North America: Dunkerque, Strasbourg, Frankfurt, Montréal and Washington DC among them. Storage was restored before the GPU servers. Shadow has not said who was behind the attacks or whether any customer data was accessed.",
+   "timeline": [
+    {
+     "d": "2026-11-29",
+     "t": "Shadow suspends the Shadow PC service after detecting attacks; its status page lists the disruption across six locations in Europe and North America."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Shadow says it has checked and upgraded its whole infrastructure and hardened security on thousands of servers, with testing under way in five datacenters; storage is ready but the GPU servers are still waiting to come back.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-02",
+     "t": "The first internal Shadow PCs are back in service. Chief technology officer Yohann Prigent describes what happened as a coordinated attack carried out by AI agents, of a scale the company had not seen before."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Servers are restarted in stages and the service is partly available at Dunkerque, Frankfurt and Washington DC; Shadow announces a return to normal at 3 p.m. Intermittent attack attempts are still being seen. The company has not named an attacker or said whether customer data was reached."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Next",
+     "u": "https://next.ink/brief-article/shadow-toujours-a-larret-apres-des-attaques/"
+    },
+    {
+     "n": "IT-Connect",
+     "u": "https://www.it-connect.tech/shadow-outage-ai-agents-behind-an-attack-aimed-at-its-gpus/"
+    },
+    {
+     "n": "Programmez!",
+     "u": "https://www.programmez.com/node/82665"
+    },
+    {
+     "n": "Shadow status page",
+     "u": "https://status.shadow.tech/"
+    }
+   ],
+   "last": "2026-12-03"
   }
  ],
  "field_notes": {
