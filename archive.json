@@ -6082,6 +6082,158 @@
    ],
    "archived": "2026-12-01",
    "archive_note": "No further public reports after 2026-09-25; moved from the live map on 2026-12-01."
+  },
+  {
+   "affected": null,
+   "affected_q": null,
+   "affected_unit": null,
+   "ai": null,
+   "ai_conf": null,
+   "ai_detail": null,
+   "cost_note": null,
+   "cost_usd": null,
+   "cves": [],
+   "duration_h": null,
+   "duration_q": null,
+   "hospital": false,
+   "legal": null,
+   "ransom_demanded": null,
+   "ransom_note": null,
+   "ransom_paid": null,
+   "restored": null,
+   "vector": null,
+   "vector_detail": null,
+   "id": "sudan-aroma-station-drone-strike-nov2026",
+   "type": "drone",
+   "drone": "strike",
+   "topics": [
+    "drones"
+   ],
+   "title": "Drone strike wrecks Aroma power station in eastern Sudan",
+   "org": "Aroma transformer station (Kassala State)",
+   "place": "Aroma, Kassala State, Sudan (pinned to Khartoum, the national capital, because the Kassala site falls inside the Middle East region box)",
+   "lat": 15.5007,
+   "lon": 32.5599,
+   "countries": [
+    "SD"
+   ],
+   "region": "Africa",
+   "start": "2026-11-02",
+   "last": "2026-11-02",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "ci": "Energy",
+   "sector": "Electricity grid",
+   "gov": true,
+   "actor": "Rapid Support Forces (RSF), per Sudanese reporting",
+   "actor_conf": "official",
+   "summary": "An early-morning drone strike on Nov 2 left the Aroma station in ruins. It's the main transformer for eastern Sudan's grid, taking high-voltage power and passing it on to Aroma and the surrounding area.",
+   "impact": "Widespread outages in Kassala State; the region relies on the station to power critical services. No repair date has been reported.",
+   "timeline": [
+    {
+     "d": "2026-11-02",
+     "t": "Drone strike destroys the Aroma transformer station, one of three distribution stations hit in Kassala and Northern states that day. Restoration not reported."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Sudan Tribune",
+     "u": "https://sudantribune.com/?p=320792"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/11/2/drone-attacks-extend-campaign-targeting-sudans-power-system"
+    }
+   ],
+   "extra": [
+    [
+     15.82,
+     36.14,
+     "Aroma power station, Kassala State"
+    ]
+   ],
+   "stories": [
+    "sudan-power-war-2026"
+   ],
+   "archived": "2026-12-04",
+   "archive_note": "No further public reports after 2026-11-02; moved from the live map on 2026-12-04."
+  },
+  {
+   "id": "crafty-falcon-india",
+   "title": "CERT-In warns AI-assisted 'Crafty Falcon' is draining Indian fintechs",
+   "org": "Indian lenders, fintechs, payment firms and crypto exchanges",
+   "type": "attack",
+   "gov": false,
+   "sector": "Financial services",
+   "ci": "Financial services",
+   "place": "India (pin: Mumbai)",
+   "lat": 19.076,
+   "lon": 72.878,
+   "start": "2026-10-09",
+   "last": "2026-11-04",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "India's national CERT says an actor it calls Crafty Falcon breaks in through exposed test and staging environments, then calls victims' own payment and disbursement APIs to move money, testing with tiny transfers first. Crypto exchanges have lost wallet keys and funds. CERT-In rated its Nov 4 advisory Critical.",
+   "impact": "Non-bank lenders, fintechs, payment providers, wallet operators and crypto exchanges hit, some more than once after incomplete fixes. No victims named and no loss total published.",
+   "timeline": [
+    {
+     "d": "2026-10-09",
+     "t": "CERT-In advisory CIAD-2026-0046 warns of unauthorized fund transfers through payment APIs."
+    },
+    {
+     "d": "2026-11-04",
+     "t": "Critical advisory CIAD-2026-0058 names the actor Crafty Falcon and says attacks are continuing."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/a/5308000"
+    },
+    {
+     "n": "YourStory",
+     "u": "https://yourstory.com/2026/11/cert-in-warns-nbfcs-and-fintech-firms-of-ai-driven-attacks"
+    }
+   ],
+   "extra": [],
+   "region": "Asia-Pacific",
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": "CRAFTY FALCON (named by CERT-In; origin not stated)",
+   "actor_conf": "official",
+   "vector": "credentials",
+   "vector_detail": "Shared credentials and tokens found in exposed test/staging systems; newly published flaws",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "payments"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "CERT-In describes the Crafty Falcon operation as AI-assisted.",
+   "ai_conf": "official",
+   "countries": [
+    "IN"
+   ],
+   "archived": "2026-12-04",
+   "archive_note": "No further public reports after 2026-11-04; moved from the live map on 2026-12-04."
   }
  ]
 }

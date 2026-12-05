@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:19:22-05:00",
+ "updated": "2026-12-05T07:20:06-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -256,12 +256,12 @@
    "lat": 38.871,
    "lon": -77.056,
    "start": "2026-11-27",
-   "last": "2026-11-28",
+   "last": "2026-11-30",
    "status": "ongoing",
    "cause": "malicious",
-   "confidence": "reported",
+   "confidence": "confirmed",
    "severity": 3,
-   "summary": "Reuters, citing unnamed sources, reported that personnel access to Cloud One, the Air Force's main cloud computing platform, was disrupted after the service found within roughly the past month that hackers had broken in.",
+   "summary": "Hackers broke into Cloud One, the Air Force's main cloud computing platform, disrupting personnel access, Reuters first reported on Nov 27; NBC News, Federal News Network and AP confirmed the breach through their own sources. Accounts of timing differ: Reuters says it was found in roughly the past month during upgrades, while FNN and AP place the discovery or intrusion earlier in 2026.",
    "impact": "Disrupted access for Air Force personnel; back-office migrations paused, updates to existing apps blocked and some admin rights revoked, per Reuters. Cloud One hosts personnel, payroll, maintenance logistics and combat-support apps; an AP source says no mission-critical or classified systems were affected. Scope of any data exposure not public.",
    "timeline": [
     {
@@ -275,6 +275,10 @@
     {
      "d": "2026-11-28",
      "t": "AP, citing a person familiar with the incident, reports no mission-critical or classified systems were affected and says the Pentagon's Cyber Defense Command has mitigated the threat; it dates the intrusion to early 2026. The incident is being investigated with the National Security Council and Homeland Security Council. The Air Force still won't comment on specific networks; no actor or flaw named."
+    },
+    {
+     "d": "2026-11-30",
+     "t": "Nicolas Chaillan, the Air Force's former chief software officer, alleges, citing unnamed officials, that attackers exploited an unpatched JFrog Artifactory flaw a contractor had not fixed and used a compromised software build to keep access for months; a second former defense official backs the outline, while the Air Force again declines to discuss specifics."
     }
    ],
    "sources": [
@@ -301,6 +305,14 @@
     {
      "n": "AP via SecurityWeek",
      "u": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+    },
+    {
+     "n": "Federal News Network",
+     "u": "https://federalnewsnetwork.com/air-force/2026/11/hackers-breach-air-forces-cloud-one-computing-environment/"
+    },
+    {
+     "n": "BankInfoSecurity",
+     "u": "https://www.bankinfosecurity.com/former-official-air-force-cloud-hack-exploited-known-flaw-a-33553"
     }
    ],
    "ci": "Defense",
@@ -311,7 +323,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Reuters, citing people familiar with the incident, says an unidentified software vulnerability gave intruders access to the platform control plane. No CVE or software component has been named publicly as of Dec 1, so no CVE is recorded here.",
+   "vector_detail": "Reuters, citing people familiar with the incident, says an unidentified software vulnerability gave intruders access to the platform control plane. Former Air Force chief software officer Nicolas Chaillan, citing unnamed officials, alleges it was an unpatched JFrog Artifactory flaw left by a contractor; this is unconfirmed and no CVE has been named, so none is recorded.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -329,7 +341,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "uk-dwp",
@@ -1935,14 +1948,14 @@
      "Lake County, IL (19th Judicial Circuit)"
     ]
    ],
-   "start": "2026-11-17",
-   "last": "2026-11-17",
-   "status": "ongoing",
+   "start": "2026-11-13",
+   "last": "2026-12-04",
+   "status": "resolved",
    "cause": "unknown",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Court portals that rely on vendor Journal Technologies went offline after the company detected suspicious automated activity targeting its public-facing portal technology and advised customers to suspend public access while it applied security updates. Affected courts include Alameda and Marin in California and Lake County, Illinois.",
-   "impact": "Public case-search portals and e-filing unavailable at multiple courts; Lake County had no restoration timeline as of Nov 17. Journal says it has found no evidence to date that criminal justice information was exposed.",
+   "summary": "Court portals that rely on vendor Journal Technologies went offline after the company detected suspicious automated activity targeting its public-facing portal technology and told customers to suspend public access while it shipped security updates. About 20 California court sites, including Alameda, Marin and Kern, plus Lake County, Illinois were affected; Journal later said the tactics matched the FBI's ARTEX advisory but it could not say who was behind it.",
+   "impact": "Public case-search portals and e-filing were unavailable at multiple courts for about a week and a half; Alameda and Kern brought their portals back on Nov 24, and Marin restored its ePortal with mandatory password resets while its eDelivery service stayed offline. Journal says it found no evidence that criminal justice information was exposed.",
    "timeline": [
     {
      "d": "2026-11-13",
@@ -1955,6 +1968,23 @@
     {
      "d": "2026-11-17",
      "t": "Lake County's 19th Judicial Circuit says its eCourt Portal stays offline until Journal applies security updates, with no restoration timeline; Journal reports no evidence of a data compromise so far."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Journal Technologies releases an updated version of its most widely used public portal, followed by a further protective update that week.",
+     "approx": true
+    },
+    {
+     "d": "2026-11-24",
+     "t": "Alameda Superior Court says Journal has resolved the security issues and its eCourt public portal is working again; Kern County's portal also returns, with users required to reset passwords."
+    },
+    {
+     "d": "2026-11-25",
+     "t": "Journal says the activity matched tactics in the FBI's ARTEX advisory, that about 20 California court sites had been taken offline as a precaution, and that it still found no sign criminal justice data was exposed."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: start date changed from Nov 17 to Nov 13, when Journal first took the portals offline."
     }
    ],
    "sources": [
@@ -1973,6 +2003,14 @@
     {
      "n": "ABC7 Chicago",
      "u": "https://abc7chicago.com/post/chicago-news-today-clerk-circuit-court-cook-county-online-portal-is-down-following-cybersecurity-incident/20093079/"
+    },
+    {
+     "n": "Government Technology",
+     "u": "https://www.govtech.com/security/kern-county-calif-superior-court-portal-comes-back-online"
+    },
+    {
+     "n": "Marin County Superior Court eCourt portal notice",
+     "u": "https://www.marin.courts.ca.gov/ecourt-online-portal"
     }
    ],
    "ci": "Government",
@@ -1983,10 +2021,10 @@
    "actor": null,
    "actor_conf": null,
    "vector": "supply-chain",
-   "vector_detail": "Vendor Journal Technologies applying security updates",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "vector_detail": "Suspicious automated activity against Journal Technologies' public portal software; vendor patched the identified vulnerabilities and added monitoring",
+   "restored": "2026-11-24",
+   "duration_h": 264,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -2007,7 +2045,8 @@
      "v": "Journal Technologies",
      "r": "via"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "fugaku",
@@ -2020,13 +2059,13 @@
    "lat": 34.653,
    "lon": 135.22,
    "start": "2026-11-12",
-   "last": "2026-11-18",
+   "last": "2026-11-20",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
    "summary": "An intruder used a public status dashboard to get into Fugaku's operations network and took user files, including SSH keys for other systems. RIKEN shut the machine down with no restart date.",
-   "impact": "Data of up to 4,597 Fugaku and RIKYU users may be exposed. Users told to revoke keys stored on the system.",
+   "impact": "Data of up to 4,597 Fugaku and RIKYU users may be exposed. RIKEN says 430 authentication credentials, including SSH private keys for outside systems, were taken (233 had no passphrase). Users told to revoke keys stored on the system.",
    "timeline": [
     {
      "d": "2026-11-12",
@@ -2047,6 +2086,10 @@
     {
      "d": "2026-11-18",
      "t": "Still offline; investigators see attempts to reuse stolen credentials elsewhere."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "RIKEN says 430 credentials including SSH private keys were stolen and it is notifying 4,222 Fugaku users individually; the restart date will be set only after public services are separated from the admin network and servers are rebuilt. Saitama and Hyogo prefectural police have been informed."
     }
    ],
    "sources": [
@@ -2057,6 +2100,10 @@
     {
      "n": "eSecurity Planet",
      "u": "https://www.esecurityplanet.com/threats/news-japan-fugaku-supercomputer-cyberattack-apac/"
+    },
+    {
+     "n": "HPCwire (RIKEN update)",
+     "u": "https://hpcwire.com/off-the-wire/riken-confirms-theft-of-430-private-keys-in-fugaku-and-rikyu-intrusion"
     }
    ],
    "ci": "Government",
@@ -2085,7 +2132,8 @@
    "ai_conf": null,
    "countries": [
     "JP"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "jpmorgan-chase",
@@ -2518,7 +2566,8 @@
    "ai_conf": null,
    "countries": [
     "AU"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "infoblox",
@@ -2734,7 +2783,8 @@
    "ai_conf": null,
    "countries": [
     "FR"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "greiz-hospital",
@@ -3295,23 +3345,31 @@
    "lat": 24.774,
    "lon": 121.01,
    "start": "2026-11-12",
-   "last": "2026-11-12",
+   "last": "2026-11-15",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Employee information matching records held by a cloud provider was published without authorization. TSMC says there's no evidence its own systems were compromised.",
-   "impact": "Employee data exposed; no production disruption reported.",
+   "summary": "Employee information matching records held by a cloud provider was published without authorization. TSMC says there's no evidence its own systems were compromised. A forum seller calling itself SmithBianl claims to hold about 46,000 current and former employee records and put them up for auction.",
+   "impact": "Personal data of some current and former employees exposed; the seller claims it includes ID numbers, addresses, contact and banking details (unverified). No production or customer impact reported.",
    "timeline": [
     {
      "d": "2026-11-12",
      "t": "TSMC discloses the incident in a 6-K filing."
+    },
+    {
+     "d": "2026-11-15",
+     "t": "BleepingComputer reports a seller using the alias SmithBianl had offered a 6.9GB dataset said to cover about 46,000 employees for 3 BTC since November 8, with a 499-row sample, and threatened to leak it free if unsold; TSMC declined to say whether it had contacted the seller."
     }
    ],
    "sources": [
     {
      "n": "SEC 6-K (via StockTitan)",
      "u": "https://www.stocktitan.net/sec-filings/TSMWF/6-k-taiwan-semiconductor-manufacturing-co-ltd-current-report-foreign--3c4ea2b8bdc8.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/"
     }
    ],
    "ci": "Critical manufacturing",
@@ -3319,8 +3377,8 @@
    "affected": null,
    "affected_unit": null,
    "affected_q": null,
-   "actor": null,
-   "actor_conf": "unknown",
+   "actor": "SmithBianl",
+   "actor_conf": "claimed",
    "vector": "supply-chain",
    "vector_detail": "Cloud provider holding employee records",
    "restored": null,
@@ -3340,7 +3398,8 @@
    "ai_conf": null,
    "countries": [
     "TW"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "sega-newsletter",
@@ -3415,7 +3474,8 @@
      "v": "Arara",
      "r": "via"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "vanderbilt",
@@ -3428,13 +3488,13 @@
    "lat": 36.145,
    "lon": -86.803,
    "start": "2026-11-09",
-   "last": "2026-11-17",
+   "last": "2026-11-19",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
    "summary": "Vanderbilt told everyone to shut down university devices and get off campus Wi-Fi during an active cyber incident. The BYOD ransomware group claimed it and says it stole data; the university hasn't confirmed that.",
-   "impact": "Most systems restricted for days; cloud file services still off a week later. Vanderbilt Health is a separate entity.",
+   "impact": "Most systems restricted for days; Box came back in web-only form on Nov 19, but OneDrive, SharePoint and Teams were still disabled in the university's latest update, with a phased OneDrive return tentatively targeted for early December. Vanderbilt Health is a separate entity.",
    "timeline": [
     {
      "d": "2026-11-09",
@@ -3455,6 +3515,14 @@
     {
      "d": "2026-11-17",
      "t": "OneDrive, SharePoint and Teams still off; Vanderbilt says the Microsoft outage was unrelated."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Vanderbilt says it does not yet know what data, if any, was accessed and is working with federal law enforcement; owners of compromised laptops start receiving remediation instructions."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "Box access restored through the web only, with files rolled back to their last versions before Nov 9; OneDrive, SharePoint, Teams and Copilot remain off."
     }
    ],
    "sources": [
@@ -3502,7 +3570,8 @@
    ],
    "stories": [
     "byod-ransomware-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "maersk-legacy",
@@ -3532,6 +3601,10 @@
      "t": "Maersk confirms a threat actor breached a local system inherited from an acquisition, says findings so far suggest no sensitive data was disclosed and expects no disruption for customers. The attackers' data claims are unverified."
     },
     {
+     "d": "2026-11-13",
+     "t": "Ingeniøren reports WhiteArmor posted the stolen data on the evening of November 12, ahead of its December 7 deadline, and accused Maersk of downplaying its sensitivity; Maersk said it had contacted Singapore's data protection authority."
+    },
+    {
      "d": "2026-11-16",
      "t": "Reported in Check Point's weekly threat intelligence covering Nov 9-15."
     }
@@ -3552,6 +3625,14 @@
     {
      "n": "GovInfoSecurity",
      "u": "https://www.govinfosecurity.com/maersk-probes-ransomware-claim-tied-to-legacy-system-a-33362"
+    },
+    {
+     "n": "Ingeniøren",
+     "u": "https://ing.dk/artikel/hackere-laekker-data-og-beskylder-maersk-lyve-ekspert-gennemhuller-rederiets-forklaringer"
+    },
+    {
+     "n": "Computing",
+     "u": "https://www.computing.co.uk/news/2026/security/maersk-confirms-data-theft-from-legacy-system"
     }
    ],
    "ci": "Transportation",
@@ -3568,7 +3649,7 @@
    "duration_q": null,
    "ransom_demanded": 5000000,
    "ransom_paid": null,
-   "ransom_note": "WhiteArmor demanded USD 5 million in bitcoin within 30 days (attacker claim).",
+   "ransom_note": "WhiteArmor demanded USD 5 million in bitcoin by 7 December (attacker claim); Danish outlet Ingeniøren reported the group published the data on 12 November, ahead of its own deadline.",
    "cost_usd": null,
    "cost_note": null,
    "legal": null,
@@ -3583,7 +3664,8 @@
    ],
    "stories": [
     "whitearmor-extortion-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "uchicago-cs",
@@ -4364,7 +4446,8 @@
    "ai_conf": null,
    "countries": [
     "JP"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "ahold-delhaize",
@@ -4502,6 +4585,10 @@
      "t": "Court officials say the BNC will start processing the backlog dating to Oct 7."
     },
     {
+     "d": "2026-10-27",
+     "t": "The judiciary says BAE Systems reported the cyber issues resolved and the Bankruptcy Noticing Center is back online."
+    },
+    {
      "d": "2026-10-29",
      "t": "The Record reports systems back online; contractor says no data stolen."
     }
@@ -4518,6 +4605,10 @@
     {
      "n": "The Record",
      "u": "https://therecord.media/us-bankruptcy-courts-it-contractor-says-no-data-stolen-cyberattack"
+    },
+    {
+     "n": "US Courts (Administrative Office) notice",
+     "u": "https://www.uscourts.gov/data-news/judiciary-news/2026/10/15/update-bankruptcy-noticing-center-access-restored"
     }
    ],
    "ci": "Government",
@@ -4529,9 +4620,9 @@
    "actor_conf": "unknown",
    "vector": "supply-chain",
    "vector_detail": "Contractor BAE Systems",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-10-27",
+   "duration_h": 432,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
    "ransom_note": null,
@@ -4552,7 +4643,8 @@
      "v": "BAE Systems",
      "r": "via"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "visa-mastercard-n0n",
@@ -4578,7 +4670,7 @@
     ]
    ],
    "start": "2026-11-16",
-   "last": "2026-11-19",
+   "last": "2026-11-20",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -4597,6 +4689,10 @@
     {
      "d": "2026-11-19",
      "t": "Data is leaked. JPMorgan, Visa and Mastercard confirm vendors were targeted; shares fall. JPMorgan says there's no link to its outage earlier in the week."
+    },
+    {
+     "d": "2026-11-20",
+     "t": "BleepingComputer reports the suspected vendor is cloud data analytics firm Qubole, which n0n claimed on Nov 11 to have breached, allegedly using its credentials to reach customers' AWS environments in October; Qubole did not comment."
     }
    ],
    "sources": [
@@ -4611,6 +4707,10 @@
     {
      "n": "Decrypt",
      "u": "https://decrypt.co/383663/hackers-leak-visa-mastercard-jpmorgan-data"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/"
     }
    ],
    "region": "North America",
@@ -4620,7 +4720,7 @@
    "actor": "n0n",
    "actor_conf": "claimed",
    "vector": "supply-chain",
-   "vector_detail": "Third-party marketing and service vendors (not named)",
+   "vector_detail": "Third-party marketing and service vendors; BleepingComputer reports the suspected provider is Qubole, an Idera-owned cloud data analytics firm that n0n claimed to have breached (not confirmed by the companies).",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -4643,7 +4743,8 @@
    ],
    "stories": [
     "n0n-vendor-extortion-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "brazil-tesouro",
@@ -4836,21 +4937,33 @@
    "lat": -15.8,
    "lon": -47.89,
    "start": "2026-11-06",
-   "last": "2026-11-17",
+   "last": "2026-12-04",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
-   "summary": "Unauthorized access exposed names and CPF tax numbers of current and former clients of the Caixa group's insurance and pension arm.",
-   "impact": "The client base holds about 7.6 million active customers; how many were affected hasn't been said. The company says bank data and passwords show no sign of compromise.",
+   "summary": "Attackers accessed Caixa Vida e Previdência's systems and copied registration data on current and former clients of the Caixa group's insurance and pension arm, parent Caixa Seguridade told the market. Names and CPF tax numbers were taken, plus addresses, phones, emails and birth dates for some records.",
+   "impact": "The copied registration base covers all of the company's roughly 7.6 million active clients plus an undisclosed number of former clients. The company says no sign that bank data, balances or passwords were affected, and operations were not interrupted; the ANPD was notified Nov 11.",
    "timeline": [
     {
      "d": "2026-11-06",
      "t": "Unauthorized access to the registration database."
     },
     {
+     "d": "2026-11-11",
+     "t": "Caixa Vida e Previdência notifies the ANPD data protection authority."
+    },
+    {
+     "d": "2026-11-12",
+     "t": "Caixa Seguridade discloses the incident to the market, saying the exposed base covers its 7.6 million active clients and former clients."
+    },
+    {
      "d": "2026-11-17",
      "t": "Reported among at least five attacks on large Brazilian entities this month."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: impact and affected count updated; the company said the copied data covers all 7.6 million active clients, not an unknown subset, and some records included contact details and birth dates."
     }
    ],
    "sources": [
@@ -4861,13 +4974,21 @@
     {
      "n": "Diário de Pernambuco",
      "u": "https://www.diariodepernambuco.com.br/brasil/2026/11/11729016-onda-de-ataques-hackers-acende-alerta-em-grandes-servicos-no-brasil.html"
+    },
+    {
+     "n": "Folha de Pernambuco (Estadão Conteúdo)",
+     "u": "https://www.folhape.com.br/economia/caixa-seguridade-informa-incidente-cibernetico-na-caixa-vida-e/523832/"
+    },
+    {
+     "n": "IstoÉ",
+     "u": "https://istoe.com.br/ataque-hacker-caixa-vida-previdencia-vazamento-dados"
     }
    ],
    "extra": [],
    "region": "Latin America & Caribbean",
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
+   "affected": 7600000,
+   "affected_unit": "people",
+   "affected_q": "min",
    "actor": null,
    "actor_conf": "unknown",
    "vector": "unknown",
@@ -4889,7 +5010,8 @@
    "ai_conf": null,
    "countries": [
     "BR"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "id": "petrobras-site",
@@ -5021,79 +5143,6 @@
     "BR"
    ],
    "checked": "2026-12-01"
-  },
-  {
-   "id": "crafty-falcon-india",
-   "title": "CERT-In warns AI-assisted 'Crafty Falcon' is draining Indian fintechs",
-   "org": "Indian lenders, fintechs, payment firms and crypto exchanges",
-   "type": "attack",
-   "gov": false,
-   "sector": "Financial services",
-   "ci": "Financial services",
-   "place": "India (pin: Mumbai)",
-   "lat": 19.076,
-   "lon": 72.878,
-   "start": "2026-10-09",
-   "last": "2026-11-04",
-   "status": "ongoing",
-   "cause": "malicious",
-   "confidence": "confirmed",
-   "severity": 2,
-   "summary": "India's national CERT says an actor it calls Crafty Falcon breaks in through exposed test and staging environments, then calls victims' own payment and disbursement APIs to move money, testing with tiny transfers first. Crypto exchanges have lost wallet keys and funds. CERT-In rated its Nov 4 advisory Critical.",
-   "impact": "Non-bank lenders, fintechs, payment providers, wallet operators and crypto exchanges hit, some more than once after incomplete fixes. No victims named and no loss total published.",
-   "timeline": [
-    {
-     "d": "2026-10-09",
-     "t": "CERT-In advisory CIAD-2026-0046 warns of unauthorized fund transfers through payment APIs."
-    },
-    {
-     "d": "2026-11-04",
-     "t": "Critical advisory CIAD-2026-0058 names the actor Crafty Falcon and says attacks are continuing."
-    }
-   ],
-   "sources": [
-    {
-     "n": "Infosecurity Magazine",
-     "u": "https://www.infosecurity-magazine.com/news/india-warns-ai-cyberattacks/"
-    },
-    {
-     "n": "The Register",
-     "u": "https://www.theregister.com/a/5308000"
-    },
-    {
-     "n": "YourStory",
-     "u": "https://yourstory.com/2026/11/cert-in-warns-nbfcs-and-fintech-firms-of-ai-driven-attacks"
-    }
-   ],
-   "extra": [],
-   "region": "Asia-Pacific",
-   "affected": null,
-   "affected_unit": null,
-   "affected_q": null,
-   "actor": "CRAFTY FALCON (named by CERT-In; origin not stated)",
-   "actor_conf": "official",
-   "vector": "credentials",
-   "vector_detail": "Shared credentials and tokens found in exposed test/staging systems; newly published flaws",
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
-   "ransom_demanded": null,
-   "ransom_paid": null,
-   "ransom_note": null,
-   "cost_usd": null,
-   "cost_note": null,
-   "legal": null,
-   "topics": [
-    "payments"
-   ],
-   "cves": [],
-   "hospital": false,
-   "ai": "attacker",
-   "ai_detail": "CERT-In describes the Crafty Falcon operation as AI-assisted.",
-   "ai_conf": "official",
-   "countries": [
-    "IN"
-   ]
   },
   {
    "id": "oakland-911",
@@ -5252,7 +5301,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft tracks it as Azure Service Health advisory MZK9-GH0 and no CVE has been assigned; Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft first tracked it as Azure Service Health advisory MZK9-GH0 with no CVE; CISA listed it as CVE-2026-139934, “Microsoft Azure API Management Incorrect Authorization Vulnerability”, on Dec 4, 2026. Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -5263,7 +5312,9 @@
    "cost_note": null,
    "legal": null,
    "topics": [],
-   "cves": [],
+   "cves": [
+    "CVE-2026-139934"
+   ],
    "extra": [],
    "id": "equinor",
    "title": "Cyberattack hits Equinor's IT systems",
@@ -5276,7 +5327,7 @@
    "lat": 58.97,
    "lon": 5.733,
    "start": "2026-11-17",
-   "last": "2026-11-24",
+   "last": "2026-12-04",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -5303,6 +5354,10 @@
     {
      "d": "2026-11-24",
      "t": "Norway's National Security Authority (NSM) says Equinor and Skagerak Energi were among the victims of attackers exploiting a flaw in Microsoft's Azure API Management (Classic tiers) to steal secrets stored in customer instances. Microsoft says it identified the issue on Nov 18 and fixed it the next day; customers must rotate secrets. No CVE has been published."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "CISA adds the Azure API Management flaw used in this campaign to its Known Exploited Vulnerabilities catalog as CVE-2026-139934, an incorrect-authorization bug in APIM Classic, with a Dec 7 remediation deadline for US federal agencies. It is the first CVE identifier for the flaw Microsoft had tracked only as advisory MZK9-GH0."
     }
    ],
    "sources": [
@@ -5337,6 +5392,10 @@
     {
      "n": "SC Media (Microsoft advisory MZK9-GH0, no CVE)",
      "u": "https://www.scworld.com/brief/microsoft-addresses-azure-api-management-vulnerability-linked-to-energy-sector-attacks"
+    },
+    {
+     "n": "CISA (KEV additions, Dec 4)",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
    ],
    "region": "Europe",
@@ -5364,7 +5423,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft tracks it as Azure Service Health advisory MZK9-GH0 and no CVE has been assigned; Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
+   "vector_detail": "Flaw in Microsoft Azure API Management Classic tiers (Developer, Basic, Standard and Premium) that let attackers read secrets stored in APIM - named values, identity and OpenID Connect client secrets, subscription keys and direct-management tokens - used for credential theft. Microsoft first tracked it as Azure Service Health advisory MZK9-GH0 with no CVE; CISA listed it as CVE-2026-139934, “Microsoft Azure API Management Incorrect Authorization Vulnerability”, on Dec 4, 2026. Consumption tier and APIM v2 are unaffected, and Microsoft's fix does not revoke already-stolen secrets.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -5375,7 +5434,9 @@
    "cost_note": null,
    "legal": null,
    "topics": [],
-   "cves": [],
+   "cves": [
+    "CVE-2026-139934"
+   ],
    "extra": [],
    "id": "skagerak-energi",
    "title": "Norwegian power company Skagerak Energi reports IT attack",
@@ -5388,7 +5449,7 @@
    "lat": 59.14,
    "lon": 9.656,
    "start": "2026-11-18",
-   "last": "2026-11-24",
+   "last": "2026-12-04",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -5407,6 +5468,10 @@
     {
      "d": "2026-11-24",
      "t": "Norway's National Security Authority (NSM) says Equinor and Skagerak Energi were among the victims of attackers exploiting a flaw in Microsoft's Azure API Management (Classic tiers) to steal secrets stored in customer instances. Microsoft says it identified the issue on Nov 18 and fixed it the next day; customers must rotate secrets. No CVE has been published."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "CISA adds the Azure API Management flaw used in this campaign to its Known Exploited Vulnerabilities catalog as CVE-2026-139934, an incorrect-authorization bug in APIM Classic, with a Dec 7 remediation deadline for US federal agencies. It is the first CVE identifier for the flaw Microsoft had tracked only as advisory MZK9-GH0."
     }
    ],
    "sources": [
@@ -5433,6 +5498,10 @@
     {
      "n": "SC Media (Microsoft advisory MZK9-GH0, no CVE)",
      "u": "https://www.scworld.com/brief/microsoft-addresses-azure-api-management-vulnerability-linked-to-energy-sector-attacks"
+    },
+    {
+     "n": "CISA (KEV additions, Dec 4)",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
     }
    ],
    "region": "Europe",
@@ -5542,7 +5611,8 @@
      "v": "ConnectWise",
      "r": "product"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 7700000,
@@ -5704,7 +5774,8 @@
      "v": "Frontline Education",
      "r": "self"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 1332826,
@@ -5775,7 +5846,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 1515073,
@@ -5852,7 +5924,8 @@
    "ai_conf": null,
    "countries": [
     "US"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -6009,7 +6082,8 @@
    "ai_conf": null,
    "countries": [
     "BR"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 40,
@@ -6019,7 +6093,7 @@
    "actor_conf": "unknown",
    "vector": "ddos",
    "vector_detail": null,
-   "restored": null,
+   "restored": "2026-10-21",
    "duration_h": 32,
    "duration_q": "approx",
    "ransom_demanded": null,
@@ -6044,12 +6118,12 @@
    "lat": 39.039,
    "lon": 125.762,
    "start": "2026-10-20",
-   "last": "2026-10-21",
+   "last": "2026-10-23",
    "status": "resolved",
    "cause": "malicious",
-   "confidence": "reported",
+   "confidence": "confirmed",
    "severity": 1,
-   "summary": "Synchronized traffic surges starting around 02:01 UTC on Oct 20 knocked more than 40 official North Korean websites offline on and off. Kentik's analysis pointed to a DDoS attack with traffic coming from Vietnam and Venezuela but didn't identify who was behind it.",
+   "summary": "Synchronized traffic surges starting around 02:01 UTC on Oct 20 knocked more than 40 official North Korean websites offline on and off. Kentik's analysis, reported by Reuters, pointed to a DDoS attack with traffic from countries including Vietnam, the Philippines and Venezuela, but didn't identify who was behind it.",
    "impact": "More than 40 sites intermittently unreachable for about 32 hours.",
    "timeline": [
     {
@@ -6060,12 +6134,28 @@
      "d": "2026-10-21",
      "t": "Disruption ends after about 32 hours.",
      "approx": true
+    },
+    {
+     "d": "2026-10-22",
+     "t": "SBS reports 42 .kp sites were unstable from 11 a.m. Oct 20 until about 7 p.m. Oct 21 local time; the Unification Ministry says it cannot confirm the cause."
+    },
+    {
+     "d": "2026-10-23",
+     "t": "Reuters reports Kentik's view that the traffic waves were a DDoS attack, with no perpetrator identified."
     }
    ],
    "sources": [
     {
      "n": "GBHackers (citing Reuters, Kentik)",
      "u": "https://gbhackers.com/north-korea-hit-by-multiple-waves-of-ddos-attacks/amp/"
+    },
+    {
+     "n": "Reuters (via ThePrint)",
+     "u": "https://theprint.in/world/north-korean-internet-was-hit-by-ddos-cyberattack-network-monitoring-firm-says/3079311/"
+    },
+    {
+     "n": "SBS News",
+     "u": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008810920"
     }
    ],
    "region": "Asia-Pacific",
@@ -6075,7 +6165,8 @@
    "ai_conf": null,
    "countries": [
     "KP"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -6153,7 +6244,8 @@
    "ai_conf": null,
    "countries": [
     "NO"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -6560,7 +6652,7 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null,
+   "legal": "Two proposed class actions filed Nov 16-17, 2026 in the US District Court for the Northern District of California (3:26-cv-13849, 3:26-cv-13917) against Uber and Fireworks AI, alleging negligence and delayed notice.",
    "topics": [],
    "cves": [],
    "extra": [],
@@ -6598,6 +6690,10 @@
     {
      "d": "2026-11-17",
      "t": "BleepingComputer and The Record report the breach."
+    },
+    {
+     "d": "2026-11-17",
+     "t": "Drivers file two proposed class actions in federal court in San Francisco against Uber and Fireworks AI, claiming weak security, unencrypted license images and slow notification."
     }
    ],
    "sources": [
@@ -6612,6 +6708,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people"
+    },
+    {
+     "n": "Top Class Actions",
+     "u": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/uber-faces-class-action-lawsuits-over-data-breach-exposing-drivers-license-information/"
     }
    ],
    "region": "North America",
@@ -6630,7 +6730,8 @@
      "v": "Fireworks AI",
      "r": "via"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 7500,
@@ -7016,17 +7117,25 @@
    "place": "Izumisano, Osaka, Japan (Kansai Airport)",
    "lat": 34.434,
    "lon": 135.232,
-   "start": "2026-10-22",
+   "start": "2026-10-18",
    "status": "investigating",
    "cause": "malicious",
-   "confidence": "reported",
+   "confidence": "confirmed",
    "severity": 3,
    "summary": "Low-cost carrier Peach said 8,997,106 customer records were leaked after hackers broke into Cuenote FC, the email-delivery service run by contractor Yumirulink that Peach used for itinerary emails. Yumirulink had disclosed the intrusion into its servers in October.",
    "impact": "Leaked details include names, birth dates, addresses, phone numbers, email addresses and itineraries; card data was not reported as involved. Peach suspended some airport refund forms.",
    "timeline": [
     {
+     "d": "2026-10-18",
+     "t": "Unauthorized access to the vendor's Cuenote FC servers takes place, according to Peach; the vendor halts the service and says it was not ransomware."
+    },
+    {
      "d": "2026-10-22",
      "t": "Yumirulink discloses unauthorized access to part of its Cuenote mail-delivery servers, with about 9 million records estimated taken."
+    },
+    {
+     "d": "2026-11-06",
+     "t": "Scope of affected Peach data is confirmed, per Peach's later notice."
     },
     {
      "d": "2026-11-20",
@@ -7045,6 +7154,10 @@
     {
      "n": "CNET Japan via Yahoo! News Japan",
      "u": "https://news.yahoo.co.jp/articles/b0edc7d728d9f093c9f11c05fe93dd4e028eb7d1"
+    },
+    {
+     "n": "Peach Aviation statement (Nov 20, Japanese)",
+     "u": "https://www.flypeach.com/application/files/3617/9515/4415/20261120_INFO_JP.pdf"
     }
    ],
    "last": "2026-11-20",
@@ -7060,7 +7173,8 @@
      "v": "Yumirulink (Cuenote FC)",
      "r": "via"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 516564,
@@ -7393,7 +7507,7 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null,
+   "legal": "AfriForum has questioned the legal basis for the Level 2 restriction tariffs and says it is considering a high court review.",
    "topics": [],
    "cves": [],
    "hospital": false,
@@ -7430,7 +7544,7 @@
    "cause": "technical",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Since Oct 19, low reservoirs, airlocks and burst pipes have left large parts of Johannesburg with low pressure or dry taps, some for more than 10 days. Johannesburg Water says the system hasn't collapsed but is at a critical stage, after decades of underinvestment, ageing pipes and leaks that waste roughly a third of treated water.",
+   "summary": "Since Oct 19, low reservoirs, airlocks and burst pipes have left large parts of Johannesburg with low pressure or dry taps, some for more than 10 days. Johannesburg Water says the system hasn't collapsed but is at a critical stage, blaming underinvestment, ageing infrastructure and leaks; a provincial water dashboard puts the city's non-revenue water (leaks, bursts and illegal connections) at more than 48%.",
    "impact": "Suburbs including Parktown, Yeoville, Sandton, Midrand, Randburg, Cosmo City and parts of Soweto affected; residents protested in late October. Level 2 restrictions from Nov 21 ban garden irrigation with municipal water and add flow throttling in high-use areas. No restoration date.",
    "timeline": [
     {
@@ -7454,12 +7568,20 @@
      "t": "Johannesburg Water announces Level 2 restrictions from Saturday, aiming to cut 200 million litres a day from 1.7 billion."
     },
     {
+     "d": "2026-11-30",
+     "t": "AfriForum disputes the legal basis for the Level 2 tariff increases, saying Johannesburg Water and the City cite different grounds, and says it is weighing a high court review."
+    },
+    {
      "d": "2026-12-02",
      "t": "Johannesburg Water says several supply systems are struggling with low reservoir storage, leaving parts of the south, Soweto, Randburg, Roodepoort, Midrand, Sandton and central Johannesburg with low pressure, intermittent supply or none. It cites bulk supply limits, throttling and repair delays, gives no restoration time, and Level 2 restriction tariffs took effect on Dec 1."
     },
     {
      "d": "2026-12-03",
      "t": "Johannesburg Water says municipal reservoir reserves have fallen to about eight hours of supply against the 24-hour buffer it needs, and gives no end date for the disruptions. It is cutting supply volumes by about 20% in deemed-consumption and prepaid-meter areas. The Daily Maverick reports the Level 2 restrictions are going unenforced while Johannesburg Water and the JMPD disagree over who is responsible for policing the by-laws."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: The summary previously said leaks waste roughly a third of treated water and cited 'decades' of underinvestment; no source supported either, and the Gauteng Water Security Dashboard (via GroundUp) puts Johannesburg's non-revenue water above 48%."
     }
    ],
    "sources": [
@@ -7490,15 +7612,20 @@
     {
      "n": "Daily Maverick",
      "u": "https://www.dailymaverick.co.za/article/2026-12-03-joburgs-water-restrictions-arent-being-enforced-while-jmpd-joburg-water-at-odds/"
+    },
+    {
+     "n": "GroundUp",
+     "u": "https://groundup.org.za/article/johannesburg-where-water-runs-in-streets-but-not-in-taps/"
     }
    ],
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
    "countries": [
     "ZA"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -7610,11 +7737,11 @@
    "affected": 500000,
    "affected_unit": "people",
    "affected_q": "max",
-   "actor": "Illegal armed groups (unnamed)",
+   "actor": "FARC dissident groups (per Caquetá governor)",
    "actor_conf": "suspected",
    "vector": "physical",
    "vector_detail": "Explosives on transmission towers",
-   "restored": "2026-11-18",
+   "restored": null,
    "duration_h": null,
    "duration_q": null,
    "ransom_demanded": null,
@@ -7645,29 +7772,53 @@
     ]
    ],
    "start": "2026-11-15",
-   "status": "resolved",
+   "status": "recovering",
    "cause": "malicious",
-   "confidence": "reported",
+   "confidence": "confirmed",
    "severity": 2,
    "summary": "Explosives brought down at least three transmission towers in El Pital, Huila, early on Nov 15, leaving Caquetá department without power. The attack was blamed on illegal armed groups.",
-   "impact": "Up to 500,000 people affected; most households had power back by Nov 18.",
+   "impact": "Up to 500,000 people in Caquetá affected, along with central and southern Huila. Most households had power back by Nov 18, but with the Huila line still down Caquetá stayed on rotating cuts of up to 20 hours a day into late November.",
    "timeline": [
     {
      "d": "2026-11-15",
      "t": "At least three towers downed by explosives; Caquetá loses power."
     },
     {
+     "d": "2026-11-15",
+     "t": "ElectroCaquetá says the 230 kV line to southern Huila and Caquetá is out and the older 115 kV backup cannot meet demand."
+    },
+    {
      "d": "2026-11-18",
      "t": "Power restored to most households."
+    },
+    {
+     "d": "2026-11-26",
+     "t": "Caquetá's governor says all 16 municipalities remain under power restrictions, blames FARC dissidents, and says Huila tower repairs need four to six more days."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: status changed from resolved to recovering and the Nov 18 restoration date removed; most households had power back by then, but the Huila line was still unrepaired and Caquetá remained on rotating cuts as of Nov 26."
     }
    ],
    "sources": [
     {
      "n": "The Bogotá Post",
      "u": "https://thebogotapost.com/armed-group-attack-highlights-energy-vulnerability-in-rural-colombia/56902/"
+    },
+    {
+     "n": "Semana",
+     "u": "https://www.semana.com/nacion/articulo/varias-torres-de-energia-fueron-atacadas-con-explosivos-en-huila/202627/"
+    },
+    {
+     "n": "Vanguardia",
+     "u": "https://www.vanguardia.com/colombia/2026/11/15/ataque-a-torres-de-energia-en-huila-varios-municipios-sin-luz/"
+    },
+    {
+     "n": "Vanguardia (Nov 26)",
+     "u": "https://www.vanguardia.com/colombia/2026/11/26/caqueta-enfrenta-emergencia-energetica-con-municipios-que-pasan-hasta-20-horas-sin-luz/"
     }
    ],
-   "last": "2026-11-18",
+   "last": "2026-12-04",
    "ai": null,
    "ai_detail": null,
    "ai_conf": null,
@@ -7676,7 +7827,8 @@
    ],
    "stories": [
     "colombia-grid-attacks-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 100,
@@ -7800,7 +7952,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "Fireworks AI, which hosts open-source AI models for other companies, disclosed two intrusions: one exposing environment variables and API keys, then a break-in at a cloud provider hosting its research machines. Customer billing data, resource metadata, secrets and partial model weights and datasets were accessed for a limited set of accounts.",
-   "impact": "Downstream customers were hit: Notion says data from its Insights feature in fewer than 1% of workspaces was exposed and stopped using Fireworks, and Uber says 149,346 drivers' license details were stolen. Fireworks says the intruders wanted to resell access to AI models.",
+   "impact": "Downstream customers were hit: Notion says data from its Insights feature in fewer than 1% of workspaces was exposed and stopped using Fireworks; Cursor says a key held by Fireworks let attackers reach some of its data and push a malicious Claude Code extension build to up to 5,000 users; and Uber says 149,346 drivers' license details were stolen. Fireworks says the intruders wanted to resell access to AI models.",
    "timeline": [
     {
      "d": "2026-10-06",
@@ -7819,6 +7971,10 @@
      "t": "Fireworks widens its disclosure to billing data, metadata, secrets and partial model weights and datasets; Notion confirms its Insights data was exposed and disables the feature."
     },
     {
+     "d": "2026-11-13",
+     "t": "Cursor says attackers used a Cursor access key held by Fireworks to copy agent traces and credentials, reached archived repositories and support data, and served tampered Claude Code extension builds for about 11 hours on Oct 29 to as many as 5,000 users."
+    },
+    {
      "d": "2026-11-16",
      "t": "Uber says hackers used credentials stolen from Fireworks to take 149,346 drivers' license records."
     }
@@ -7835,6 +7991,18 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/11/16/uber-confirms-hackers-stole-thousands-of-drivers-license-information-in-data-breach/"
+    },
+    {
+     "n": "BleepingComputer (Cursor)",
+     "u": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://securityweek.com/cursor-supply-chain-attack-started-at-fireworks"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/ai-company-fireworks-says-hackers-stole-data-in-oct-attacks"
     }
    ],
    "last": "2026-11-16",
@@ -7849,7 +8017,8 @@
      "v": "Fireworks AI",
      "r": "self"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -8404,7 +8573,7 @@
    "last": "2026-12-04",
    "status": "investigating",
    "cause": "malicious",
-   "confidence": "reported",
+   "confidence": "confirmed",
    "severity": 2,
    "summary": "USDA's security operations center found a security incident, and IT staff reset every database password in every environment to contain it. That forced many applications to restart, knocking them offline for days. Under Secretary Richard Fordyce says the department's cybersecurity protections worked and that no data was lost, but USDA has not said publicly what happened, who was behind it, or whether farmer files were accessed or copied.",
    "impact": "Down went financial tools that move payments between USDA and farmers and the apps people use to check loan and aid status, plus some staff VPN access. Systems named in reporting are the Farm Service Agency's loan software, the Natural Resources Conservation Service's ProTracts payment program and its Service Desk project-mapping software; employees reported problems from Nov 16. Fordyce said he expected most FSA programs back by the end of that week and that the Dec 11 deadline for 2026 ARC and PLC enrollment will not be extended, with producers who contact their local office and try to enroll before then treated as having met it. USDA has issued no formal public statement and has not confirmed that every affected application is restored.",
@@ -8424,11 +8593,19 @@
     },
     {
      "d": "2026-11-24",
-     "t": "DTN/Progressive Farmer reports the incident leaves key questions unanswered: Fordyce's statement that no data was lost does not address whether information was accessed or copied, and USDA has not disclosed the nature of the incident or whether anyone outside the department reached farmer files. Fordyce says the Dec 11 ARC/PLC enrollment deadline will not be extended — producers who miss it lose eligibility for payments issued in October 2027 — but those who contact their local office and attempt enrollment first will be put on a register and treated as having met the deadline."
+     "t": "DTN/Progressive Farmer reports the incident leaves key questions unanswered: Fordyce's statement that no data was lost does not address whether information was accessed or copied, and USDA has not disclosed the nature of the incident or whether anyone outside the department reached farmer files. Fordyce says the Dec 11 ARC/PLC enrollment deadline will not be extended — producers who miss it lose eligibility for payments issued in October 2027 — but those who contact their local office and attempt enrollment first will be put on a register and treated as having met the deadline. (The register and October 2027 payment details were first reported by AgWeb on Nov 20.)"
     },
     {
      "d": "2026-12-04",
      "t": "The New York Times, citing US officials, reports that the Agriculture Department compromise is among the intrusions officials now attribute with more confidence to China-affiliated hackers using the AI hacking framework ARTEX. USDA has not commented on attribution, and Reuters says it could not immediately verify the report."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "China's embassy in Washington rejects the hacking allegations as politically motivated; the FBI and the Agriculture Department do not respond to questions, and the FBI's Nov 13 alert on ARTEX did not link the tool to the agency breaches."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: the Nov 24 entry now credits AgWeb's Nov 20 report for the enrollment-register and October 2027 payment details."
     }
    ],
    "sources": [
@@ -8459,9 +8636,18 @@
     {
      "n": "Anadolu Agency (China-linked hackers, AI tool)",
      "u": "https://www.aa.com.tr/en/asia-pacific/china-linked-hackers-likely-breached-several-us-agencies-using-artificial-intelligence-tool-report/4148524"
+    },
+    {
+     "n": "DTN/Progressive Farmer (Nov 19, Fordyce confirms cyberthreat)",
+     "u": "https://www.dtnpf.com/agriculture/web/ag/columns/washington-insider/article/2026/11/19/usda-loan-software-systems-face-amid"
+    },
+    {
+     "n": "The National News Desk via WKRC Local 12 (NYT attribution report)",
+     "u": "https://local12.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions"
     }
    ],
-   "region": "North America"
+   "region": "North America",
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -8717,8 +8903,8 @@
    "affected": null,
    "affected_unit": null,
    "affected_q": null,
-   "actor": null,
-   "actor_conf": "unknown",
+   "actor": "Qilin",
+   "actor_conf": "claimed",
    "vector": "unknown",
    "vector_detail": null,
    "restored": null,
@@ -8751,13 +8937,13 @@
    "lat": 48.832,
    "lon": 2.355,
    "start": "2026-11-11",
-   "last": "2026-11-16",
+   "last": "2026-11-23",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
    "summary": "French market research firm Ipsos says an intruder got into one of its internal information systems. It filed a complaint with authorities on November 11 and disclosed the incident on November 16, saying it was contained and outside specialists were brought in.",
-   "impact": "Ipsos says operations and client work weren't affected. It hasn't said which system was hit or whether client, project or partner data was taken, and says it will contact anyone affected. No group has claimed the attack.",
+   "impact": "Ipsos says operations and client work weren't affected. It hasn't said which system was hit or whether client, project or partner data was taken, and says it will contact anyone affected. The Qilin ransomware group has since claimed the attack and posted screenshots of what it says are client documents; Ipsos hasn't confirmed them.",
    "timeline": [
     {
      "d": "2026-11-11",
@@ -8766,6 +8952,10 @@
     {
      "d": "2026-11-16",
      "t": "Ipsos makes the incident public: contained, specialists engaged, no impact on operations; investigation into scope ongoing."
+    },
+    {
+     "d": "2026-11-23",
+     "t": "Qilin lists Ipsos on its leak site with five screenshots of alleged contracts and proposals mentioning clients such as Roblox, KPMG, Ferrero and Metrolinx; the authenticity and scope are unconfirmed."
     }
    ],
    "sources": [
@@ -8780,8 +8970,17 @@
     {
      "n": "DH (Belga)",
      "u": "https://www.dhnet.be/dernieres-depeches/2026/11/16/le-bureau-detudes-ipsos-dit-avoir-ete-touche-par-une-cyberattaque-LMS2KCNU7JBJ3JBL2KXEJCLPKA/"
+    },
+    {
+     "n": "LeMondeInformatique",
+     "u": "https://lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-ipsos-le-groupe-qilin-revendique-un-vol-de-donnees-sensibles"
+    },
+    {
+     "n": "Cybernews",
+     "u": "https://cybernews.com/security/ipsos-data-leak-qilin-ransomware-gang/"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -10004,12 +10203,16 @@
    "cause": "malicious",
    "confidence": "claimed",
    "severity": 2,
-   "summary": "The Gentlemen ransomware group listed NVIDIA on its leak site with a countdown ending Nov 28 but published no proof. NVIDIA said it is investigating an incident that may have affected a third-party partner and found no sign its own systems or networks were affected.",
-   "impact": "No confirmed impact on NVIDIA systems; data volume claimed by the group not stated.",
+   "summary": "The Gentlemen ransomware group listed NVIDIA on its leak site with a countdown ending Nov 28. After the deadline it claimed it had breached an NVIDIA supplier and reached NVIDIA's internal network, posted screenshots of NVIDIA-marked hardware and cooling documents, and said the data was up for auction. NVIDIA has said only that it is investigating an incident that may have affected a third-party partner and found no sign its own systems were affected.",
+   "impact": "No confirmed impact on NVIDIA systems. The group's samples, unverified, appear to include confidential cooling and component documents for upcoming Vera and Rubin platforms; no data volume stated.",
    "timeline": [
     {
      "d": "2026-11-19",
      "t": "Gentlemen lists NVIDIA with a nine-day countdown; NVIDIA says it is investigating a possible third-party partner incident."
+    },
+    {
+     "d": "2026-11-28",
+     "t": "As the countdown ends, the group claims a full supplier breach with access inside NVIDIA's network, shares screenshots of NVIDIA-marked Vera and Rubin cooling and component documents, and says the data is for auction; none of it has been verified."
     }
    ],
    "sources": [
@@ -10020,10 +10223,19 @@
     {
      "n": "SecurityWeek",
      "u": "https://securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153"
+    },
+    {
+     "n": "International Business Times Singapore",
+     "u": "https://www.ibtimes.sg/nvidia-data-leak-gentlemen-claims-access-rubin-vera-chip-designs-internal-documents-96807"
     }
    ],
    "region": "North America",
-   "last": "2026-11-19"
+   "last": "2026-11-28",
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -10711,12 +10923,12 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": null,
-   "restored": null,
-   "duration_h": null,
-   "duration_q": null,
+   "restored": "2026-11-19",
+   "duration_h": 57,
+   "duration_q": "approx",
    "ransom_demanded": null,
    "ransom_paid": null,
-   "ransom_note": null,
+   "ransom_note": "Attackers left a note in files on the administration network asking to be contacted; the mayor called it an extortion attempt and the town says it did not contact them. No amount disclosed.",
    "cost_usd": null,
    "cost_note": null,
    "legal": null,
@@ -10741,25 +10953,50 @@
    "lat": 48.452,
    "lon": 7.815,
    "start": "2026-11-17",
-   "status": "investigating",
+   "status": "resolved",
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 1,
-   "summary": "The municipality of Neuried in the Ortenau district says it was hit by a cyberattack discovered on the morning of Nov 17 and shut down the affected systems as a precaution. Police and criminal investigators are involved and data-protection authorities were notified.",
-   "impact": "Email unavailable and residents warned of delays reaching the administration and handling requests; the town hall stays reachable by phone. No statement on whether data was taken and no restoration date.",
+   "summary": "The municipality of Neuried in the Ortenau district was hit by a cyberattack discovered on the morning of Nov 17 and took its IT systems offline as a precaution. Attackers left a message asking to be contacted, which the mayor called an extortion attempt; the town says it did not respond. All systems were back in operation on the afternoon of Nov 19.",
+   "impact": "Email and internal administration systems were offline for roughly 57 hours and residents could reach the town hall only by phone. The town says data was restored without loss; police are still checking whether any data was copied, and no theft has been confirmed.",
    "timeline": [
     {
      "d": "2026-11-17",
      "t": "Attack discovered Tuesday morning; affected IT systems shut down, police and Kriminalpolizei called in, data-protection authorities informed. Mayor Tobias Uhrich promises openness."
+    },
+    {
+     "d": "2026-11-18",
+     "t": "Mayor describes a contact request found in files on the administration network as an extortion attempt; the town says it has not contacted the attackers. The website is back up but email and internal systems remain offline."
+    },
+    {
+     "d": "2026-11-19",
+     "t": "All IT systems are back in operation at about 4:15 p.m., roughly 57 hours after the attack was found; the town thanks local police and criminal investigators for their support."
     }
    ],
    "sources": [
     {
      "n": "Gemeinde Neuried (official notice)",
      "u": "https://www.neuried.net/rathaus-service/neuigkeiten/331/gemeinde-neuried-von-cyberangriff-betroffen-it-systeme-derzeit-nicht-verfuegbar"
+    },
+    {
+     "n": "Wochenblatt-Reporter",
+     "u": "https://www.wochenblatt-reporter.de/c-blaulicht/neuried-nach-hackerangriff-e-mails-funktionieren-weiter-nicht_a944798"
+    },
+    {
+     "n": "Stadtanzeiger Ortenau",
+     "u": "https://www.stadtanzeiger-ortenau.de/neuried/c-lokales/gemeinde-neuried-wieder-vollstaendig-online_a129591"
+    },
+    {
+     "n": "Schwarzwälder Bote",
+     "u": "https://www.schwarzwaelder-bote.de/lokales/lahr/intensive-zusammenarbeit-gemeinde-neuried-ist-nach-dem-cyberangriff-wieder-online-79730125.html"
+    },
+    {
+     "n": "Gemeinde Neuried (official notice, back online)",
+     "u": "https://www.neuried.net/rathaus-service/neuigkeiten/332/gemeinde-neuried-wieder-vollstaendig-online-buergermeister-dankt-allen-unterstuetzern"
     }
    ],
-   "last": "2026-11-17"
+   "last": "2026-11-19",
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -11159,7 +11396,8 @@
     }
    ],
    "region": "Europe",
-   "last": "2026-11-14"
+   "last": "2026-11-14",
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -11457,7 +11695,8 @@
      "v": "Check Point",
      "r": "product"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -12462,7 +12701,7 @@
    "confidence": "confirmed",
    "severity": 2,
    "summary": "An unauthorized user got into data on myColorado, the state's app for digital IDs and documents, and Colorado's Office of Information Technology shut the whole app down on Nov 18. The state says the access mainly hit the app's myDocuments section, where users store photos and PDFs of passports, vehicle registrations and insurance cards.",
-   "impact": "About 100,000 of the app's 2.1 million users had documents involved, by the state's latest estimate (earlier 50,000 to 150,000); payment information was not involved. The app has been offline since Nov 18 with no return date, so travelers were told to carry physical IDs over Thanksgiving; direct notifications start Nov 30.",
+   "impact": "About 100,000 of the app's 2.1 million users had documents involved, by the state's latest estimate (earlier 50,000 to 150,000); payment information was not involved. The app was fully offline from Nov 18 until Dec 3, when existing users regained access to their Colorado Digital ID; new account creation, the mobile driver license used at TSA checkpoints and other features remain unavailable with no return date. Affected users are being notified by physical mail, with letters expected the week of Dec 3.",
    "timeline": [
     {
      "d": "2026-11-18",
@@ -12479,6 +12718,10 @@
     {
      "d": "2026-11-28",
      "t": "State says direct notifications to affected users will begin Monday, Nov 30, later than first planned, so each person gets a verified list of documents involved. The app stays offline while security enhancements are tested; no restoration timeline. No attacker or entry method named."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "OIT brings the Colorado Digital ID back for existing users who update to the latest app version; new sign-ups, the mobile driver license and other features stay offline. The state says letters naming each person's affected files will go out by mail that week, with credit monitoring offered."
     }
    ],
    "sources": [
@@ -12505,9 +12748,22 @@
     {
      "n": "Colorado Springs Gazette",
      "u": "https://gazette.com/2026/11/28/notifications-begin-for-100000-users-impacted-by-mycolorado-breach/"
+    },
+    {
+     "n": "StateScoop",
+     "u": "https://statescoop.com/colorado-brings-its-mobile-id-app-back-online-after-cybersecurity-incident/"
+    },
+    {
+     "n": "myColorado outage and incident notice (Colorado OIT)",
+     "u": "https://mycolorado.gov/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://securityweek.com/100000-potentially-impacted-by-colorado-data-breach"
     }
    ],
-   "last": "2026-11-28"
+   "last": "2026-12-03",
+   "checked": "2026-12-04"
   },
   {
    "affected": 1210000,
@@ -12890,7 +13146,7 @@
    "last": "2026-11-25"
   },
   {
-   "affected": 77000000,
+   "affected": 81329467,
    "affected_unit": "records",
    "affected_q": "approx",
    "actor": null,
@@ -12913,7 +13169,7 @@
    "ai_detail": null,
    "ai_conf": null,
    "id": "arara-message-breach",
-   "title": "Arara Message email-delivery platform breach exposes about 77 million addresses across Japan",
+   "title": "Arara Message email-delivery platform breach exposes about 81 million addresses across Japan",
    "org": "Arara (Paycloud Holdings)",
    "type": "breach",
    "gov": false,
@@ -12937,7 +13193,7 @@
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 3,
-   "summary": "Intruders got into Arara Message, a bulk email service used by hundreds of Japanese companies and public bodies, and used it to send up to 7.13 million phishing emails posing as card companies before the service was shut on Oct 31. Arara says about 77 million email addresses held for its clients were exposed, with fuller personal data taken for some clients.",
+   "summary": "Intruders got into Arara Message, a bulk email service used by hundreds of Japanese companies and public bodies, and used it to send up to 7.13 million phishing emails posing as card companies before the service was shut on Oct 31. Arara's later count puts the exposed records at about 81.3 million (81,329,467), up from an initial 77 million, with fuller personal data taken for some clients.",
    "impact": "About 77 million addresses (may include duplicates); 3.39 million addresses with names, birth dates, phone numbers or addresses at 61 client companies. Clients disclosing exposure include Bic Camera group (14.9 million), Asoview (15.82 million), SEGA (2.2 million) and Osaka City (1,078,713). Service suspended with no reopening date reported.",
    "timeline": [
     {
@@ -12978,6 +13234,10 @@
     {
      "n": "TechRadar",
      "u": "https://techradar.com/pro/security/yet-another-massive-cyberattack-hits-japan-city-of-osaka-latest-to-be-hit-as-more-than-a-million-email-addresses-exposed"
+    },
+    {
+     "n": "ScanNetSecurity",
+     "u": "https://scan.netsecurity.ne.jp/article/2026/11/12/56759.html"
     }
    ],
    "region": "Asia-Pacific",
@@ -12990,7 +13250,8 @@
      "v": "Arara",
      "r": "self"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": 5940000,
@@ -13298,7 +13559,8 @@
      "u": "https://www.sidae.com/article/2026113020124122831"
     }
    ],
-   "last": "2026-11-30"
+   "last": "2026-11-30",
+   "checked": "2026-12-04"
   },
   {
    "affected": 190000,
@@ -15122,7 +15384,8 @@
     }
    ],
    "region": "Latin America & Caribbean",
-   "last": "2026-11-18"
+   "last": "2026-11-18",
+   "checked": "2026-12-04"
   },
   {
    "gov": true,
@@ -15277,7 +15540,8 @@
      "v": "Barracuda Networks",
      "r": "self"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "gov": false,
@@ -17001,7 +17265,8 @@
      "n": "Sahara Reporters",
      "u": "https://saharareporters.com/2026/11/07/minister-speaks-outages-nigeria-says-power-supply-improve-72-hours"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "extra": [],
@@ -17012,7 +17277,7 @@
    "actor_conf": "unknown",
    "vector": "unknown",
    "vector_detail": null,
-   "restored": null,
+   "restored": "2026-09-28",
    "duration_h": null,
    "duration_q": null,
    "ransom_demanded": null,
@@ -17078,7 +17343,8 @@
      "n": "Internet Society Pulse (September)",
      "u": "https://pulse.internetsociety.org/shutdowns?search=sy"
     }
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "extra": [],
@@ -17348,11 +17614,15 @@
    "confidence": "reported",
    "severity": 1,
    "summary": "Ridgecrest Regional Hospital in California confirmed a cyber incident detected on Nov 9 and said it proactively took systems offline to investigate, calling the event manageable. The incident knocked out the hospital's phones and computers and stopped its pharmacy from processing new prescriptions and refills.",
-   "impact": "The pharmacy temporarily stopped filling new prescriptions and refills, and hospital phones and computers went down. The hospital has not said when all affected computer systems will return, has not described any interruption to inpatient or emergency care, and has not confirmed ransomware or any theft of patient information.",
+   "impact": "The hospital pharmacy temporarily stopped filling new prescriptions and refills, and hospital phones and computers went down. By Nov 10 the pharmacy had its software and card payments back but phones were still out, and clinics, urgent care and outpatient radiology were open while the lab draw station was closed. The hospital has not given a full restoration date or confirmed ransomware or theft of patient information.",
    "timeline": [
     {
      "d": "2026-11-09",
      "t": "The hospital detects a cyber incident and proactively takes systems offline; phones, computers and pharmacy prescription processing go down. In a statement published by the Ridgecrest Daily Independent and reported by Becker's Hospital Review, the hospital confirms the incident and calls it manageable; it has not confirmed ransomware or data theft and restoration date not reported."
+    },
+    {
+     "d": "2026-11-10",
+     "t": "The pharmacy gets its software and electronic payments working again but phones stay down and a backlog builds; clinics, urgent care and outpatient radiology stay open while the lab draw station is closed."
     }
    ],
    "sources": [
@@ -17362,7 +17632,8 @@
     }
    ],
    "region": "North America",
-   "last": "2026-11-09"
+   "last": "2026-11-10",
+   "checked": "2026-12-04"
   },
   {
    "id": "cyberav3ngers-safety-logic-2026",
@@ -17459,12 +17730,12 @@
    "lat": 10.6549,
    "lon": -61.5019,
    "start": "2026-12-01",
-   "last": "2026-12-01",
+   "last": "2026-12-04",
    "status": "resolved",
    "cause": "technical",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "First Citizens told customers on Dec 1 that its online banking platform was temporarily unavailable, and customers across Trinidad also reported being unable to withdraw cash at the bank's ATMs. The bank's switchboard played a recorded message saying it was having technical difficulties. It posted later the same day that online banking had been restored.",
+   "summary": "First Citizens told customers on Dec 1 that its online banking platform was temporarily unavailable, and several customers said on social media that they could not withdraw cash at the bank's ATMs either. The bank's switchboard played a recorded message saying it was having technical difficulties. It posted later the same day that online banking had been restored.",
    "impact": "Customers got loading errors on the online banking platform on laptops and a system error on mobile. Callers to the bank reached a recorded message about technical difficulties. Customers also reported ATMs were down - a caller to the Guardian's newsroom described about 40 elderly people waiting and unable to withdraw pension payments - but the bank's notices did not mention ATMs and it did not say whether ATM service had returned. Online banking was restored the same day.",
    "timeline": [
     {
@@ -17474,13 +17745,13 @@
     {
      "d": "2026-12-01",
      "t": "The bank posts a follow-up notice saying online banking has been restored. It does not address the reported ATM problems or give a cause."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: The summary previously said customers 'across Trinidad' reported ATM problems; reporting only describes several customers on social media and one caller's account, so the wording was narrowed."
     }
    ],
    "sources": [
-    {
-     "n": "First Citizens notice (temporary downtime)",
-     "u": "https://www.firstcitizensgroup.com/tt/news-insights/first-citizens-temporary-downtime/"
-    },
     {
      "n": "First Citizens notice (service restored)",
      "u": "https://www.firstcitizensgroup.com/tt/news-insights/temporary-downtime-online-banking-service-restored/"
@@ -17521,7 +17792,8 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": null
+   "legal": null,
+   "checked": "2026-12-04"
   },
   {
    "id": "prudential-hk-portal-breach",
@@ -18129,7 +18401,8 @@
    ],
    "stories": [
     "russia-ukraine-energy-war-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -18194,7 +18467,7 @@
     ]
    ],
    "start": "2026-10-20",
-   "last": "2026-12-01",
+   "last": "2026-12-04",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -18204,8 +18477,8 @@
    "gov": true,
    "actor": "Rapid Support Forces (RSF), per Sudan's government and the Emergency Lawyers rights group",
    "actor_conf": "official",
-   "summary": "Since late October, drones have hit power and transformer stations again and again across army-held Sudan, from Khartoum to Kassala and the Northern State, causing widespread blackouts. Sudan's government and a rights group blame the paramilitary RSF, which has denied carrying out drone attacks in the past.",
-   "impact": "Al Jazeera counted at least 18 attacks on electricity infrastructure in at least nine states between Oct 20 and Nov 2, cutting generation and worsening fuel shortages. The Oct 27 strike on Al-Markhiyat cut power across large parts of Khartoum and Al-Jazira states.",
+   "summary": "Since late October, drones have hit power and transformer stations again and again across army-held Sudan, from Khartoum to Kassala and the Northern State, causing widespread blackouts. Sudan's government and a rights group blame the paramilitary RSF, which did not respond to requests for comment.",
+   "impact": "Al Jazeera counted at least 18 attacks on electricity infrastructure in at least nine states between Oct 20 and Nov 2, cutting generation and worsening fuel shortages. The Oct 27 strike on Al-Markhiyat cut power across large parts of Khartoum and River Nile states.",
    "timeline": [
     {
      "d": "2026-10-26",
@@ -18213,7 +18486,7 @@
     },
     {
      "d": "2026-10-27",
-     "t": "A drone hits the Al-Markhiyat transformer station north-west of Omdurman, cutting power across large parts of Khartoum and Al-Jazira states."
+     "t": "A drone hits the Al-Markhiyat transformer station north-west of Omdurman, cutting power across large parts of Khartoum and River Nile states."
     },
     {
      "d": "2026-10-28",
@@ -18235,6 +18508,10 @@
     {
      "d": "2026-12-01",
      "t": "An international coalition of Western governments and the European Union, meeting in London, condemns the surge in drone strikes across Sudan, warns they are deepening famine risk and may amount to war crimes, and calls for a halt to foreign arms transfers to the warring parties. It cites UN human rights office figures that drone strikes have killed at least 1,630 civilians in Sudan this year and account for more than 70% of recorded civilian deaths nationwide."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: The Oct 27 Al-Markhiyat strike cut power in Khartoum and River Nile states, not Al-Jazira, and the summary no longer says the RSF has denied past drone attacks, which the cited reporting does not state."
     }
    ],
    "sources": [
@@ -18265,86 +18542,20 @@
     {
      "n": "Dabanga (UN warns on power infrastructure strikes)",
      "u": "https://www.dabangasudan.org/en/all-news/article/drone-attacks-kill-civilians-and-cripple-sudans-power-infrastructure-un-warns-of-growing-humanitarian-toll"
-    }
-   ],
-   "stories": [
-    "sudan-power-war-2026"
-   ]
-  },
-  {
-   "affected": null,
-   "affected_q": null,
-   "affected_unit": null,
-   "ai": null,
-   "ai_conf": null,
-   "ai_detail": null,
-   "cost_note": null,
-   "cost_usd": null,
-   "cves": [],
-   "duration_h": null,
-   "duration_q": null,
-   "hospital": false,
-   "legal": null,
-   "ransom_demanded": null,
-   "ransom_note": null,
-   "ransom_paid": null,
-   "restored": null,
-   "vector": null,
-   "vector_detail": null,
-   "id": "sudan-aroma-station-drone-strike-nov2026",
-   "type": "drone",
-   "drone": "strike",
-   "topics": [
-    "drones"
-   ],
-   "title": "Drone strike wrecks Aroma power station in eastern Sudan",
-   "org": "Aroma transformer station (Kassala State)",
-   "place": "Aroma, Kassala State, Sudan (pinned to Khartoum, the national capital, because the Kassala site falls inside the Middle East region box)",
-   "lat": 15.5007,
-   "lon": 32.5599,
-   "countries": [
-    "SD"
-   ],
-   "region": "Africa",
-   "start": "2026-11-02",
-   "last": "2026-11-02",
-   "status": "ongoing",
-   "cause": "malicious",
-   "confidence": "confirmed",
-   "severity": 2,
-   "ci": "Energy",
-   "sector": "Electricity grid",
-   "gov": true,
-   "actor": "Rapid Support Forces (RSF), per Sudanese reporting",
-   "actor_conf": "official",
-   "summary": "An early-morning drone strike on Nov 2 left the Aroma station in ruins. It's the main transformer for eastern Sudan's grid, taking high-voltage power and passing it on to Aroma and the surrounding area.",
-   "impact": "Widespread outages in Kassala State; the region relies on the station to power critical services. No repair date has been reported.",
-   "timeline": [
-    {
-     "d": "2026-11-02",
-     "t": "Drone strike destroys the Aroma transformer station, one of three distribution stations hit in Kassala and Northern states that day. Restoration not reported."
-    }
-   ],
-   "sources": [
-    {
-     "n": "Sudan Tribune",
-     "u": "https://sudantribune.com/?p=320792"
     },
     {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/news/2026/11/2/drone-attacks-extend-campaign-targeting-sudans-power-system"
+     "n": "Radio Tamazuj (Al-Markhiyat strike)",
+     "u": "https://www.radiotamazuj.org/en/news/article/drone-strike-cuts-power-to-large-parts-of-khartoum"
+    },
+    {
+     "n": "AFP via Africanews (Oct 26 strikes)",
+     "u": "https://www.africanews.com/2026/10/26/sudan-experiences-massive-power-outages-after-rsf-drone-strikes/"
     }
-   ],
-   "extra": [
-    [
-     15.82,
-     36.14,
-     "Aroma power station, Kassala State"
-    ]
    ],
    "stories": [
     "sudan-power-war-2026"
-   ]
+   ],
+   "checked": "2026-12-04"
   },
   {
    "affected": null,
@@ -19568,7 +19779,7 @@
     ]
    ],
    "start": "2026-08-09",
-   "last": "2026-12-03",
+   "last": "2026-12-05",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19624,6 +19835,10 @@
     {
      "d": "2026-12-03",
      "t": "Houthi military spokesman Yahya Saree announces four operations against Saudi Arabia: a strike on Riyadh's airport and what he calls a sensitive target in the capital, an attack on pumping station No. 10 on the East-West crude pipeline, an attack on a power station in Jazan, and attacks on military camps in Jazan and Asir. The claims are not confirmed by Saudi authorities, and Aramco issues no statement on the status of the pumping station. The pipeline carries roughly four million barrels a day of Saudi crude to Yanbu, bypassing the Strait of Hormuz."
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Coalition spokesman Turki al-Maliki says a Houthi ballistic missile struck a pier at Farasan Port in Saudi Arabia's southwest, causing material damage but no casualties; accounts differ over whether it was a floating or seafront pier. Saudi Civil Defence had issued an early warning alert in Farasan Governorate and later said the danger had passed. The coalition says it also intercepted and destroyed a Houthi drone heading for the southern region the same day, and warns that attacks on civilians will be answered. The strike follows Houthi threats against Saudi Red Sea ports including Jeddah."
     }
    ],
    "sources": [
@@ -19698,6 +19913,14 @@
     {
      "n": "Middle East Eye (Houthis say they attacked Riyadh airport and pipeline)",
      "u": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-and-saudi-oil-pipeline"
+    },
+    {
+     "n": "Anadolu Agency",
+     "u": "https://www.aa.com.tr/en/world/saudi-led-coalition-reports-houthi-missile-drone-attacks-in-farasan-southern-region/4148723"
+    },
+    {
+     "n": "Arab News",
+     "u": "https://www.arabnews.com/saudi-arabia/coalition-houthis-attack-farasan-port-with-ballistic-missile-3015302"
     }
    ],
    "stories": [
@@ -19755,7 +19978,7 @@
     ]
    ],
    "start": "2026-02-28",
-   "last": "2026-12-03",
+   "last": "2026-12-05",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19813,6 +20036,14 @@
     {
      "d": "2026-12-03",
      "t": "The New York Times reports the US military is intercepting around a dozen Iranian drones over the strait on an average day, and that since mid-November Iran has struck at least 15 merchant vessels trying to leave the strait under US protection."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "UKMTO reports a tanker anchored about nine nautical miles east of Fujairah struck by an unknown projectile. The incident is first logged as an engine-room fire and then reclassified as an attack on Dec 5 after a verified report of a projectile. Three crew of the Panama-flagged ship are injured and taken ashore, per maritime security firm Vanguard; local authorities assist and no environmental impact is reported. The projectile type, those responsible and the extent of damage are not established, and reports cannot confirm whether the vessel is the Indian-crewed MT Desh Viraat."
+    },
+    {
+     "d": "2026-12-05",
+     "t": "A second tanker is hit by an unknown projectile about 18 nautical miles east of Fujairah, starting a fire on board, according to the vessel's company security officer via UKMTO. The fire is brought under control and all crew are reported safe. No one has claimed either Fujairah strike."
     }
    ],
    "sources": [
@@ -19863,6 +20094,18 @@
     {
      "n": "Business Standard (NYT, daily drone interceptions)",
      "u": "https://www.business-standard.com/amp/world-news/iran-targets-ships-downs-us-drones-as-strait-of-hormuz-fighting-escalates-126120300294_1.html"
+    },
+    {
+     "n": "The Jerusalem Post",
+     "u": "https://www.jpost.com/middle-east/article-917176"
+    },
+    {
+     "n": "Middle East Eye",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured"
+    },
+    {
+     "n": "Gulf News",
+     "u": "https://gulfnews.com/world/asia/india/india-confirms-33-crew-safe-after-tanker-attack-near-strait-of-hormuz-1.500772180"
     }
    ],
    "stories": [
@@ -19928,7 +20171,7 @@
     ]
    ],
    "start": "2026-02-12",
-   "last": "2026-12-01",
+   "last": "2026-12-03",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -19968,6 +20211,10 @@
     {
      "d": "2026-12-01",
      "t": "Federal Wings, a drone unit allied with the resistance group Cobra Column, tells The Irrawaddy it hit the Myawaddy District Administration Department office in Karen State with two drones, killing five regime officials and wounding 11 police officers. The Irrawaddy reports the same week that resistance groups have moved from improvised bombs on commercial drones to FPV kamikaze drones used against military helicopters and headquarters in Naypyitaw, while the regime presses Thailand to curb cross-border supply of drone parts."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "A military drone strike in Demoso Township, Karenni State, kills an 11-year-old child and injures three others, The Irrawaddy reports. It also counts five regime air attacks between Nov 26 and Dec 4 that killed at least 32 children; the military denies causing civilian casualties."
     }
    ],
    "sources": [
@@ -20022,6 +20269,10 @@
     {
      "n": "The Irrawaddy",
      "u": "https://www.irrawaddy.com/news/burma/myanmar-regime-presses-thailand-on-smuggling-as-drone-war-escalates.html"
+    },
+    {
+     "n": "The Irrawaddy",
+     "u": "https://www.irrawaddy.com/news/burma/myanmar-regime-airstrikes-kill-32-children-since-genocide-verdict.html"
     }
    ]
   },
@@ -21294,7 +21545,7 @@
    "cause": "malicious",
    "confidence": "confirmed",
    "severity": 2,
-   "summary": "Australian fertility provider Monash IVF Group said a third party broke into its IT environment on Dec 1-2 and copied patient data, including health and treatment information, dates of birth, Medicare numbers and some bank account details. The company says it combined social engineering with a separate website vulnerability.",
+   "summary": "Australian fertility provider Monash IVF Group said it identified unauthorised access to its IT environment on Dec 1-2 and that a third party copied patient data, including health and treatment information, dates of birth, Medicare numbers and some bank account details. The company says the intruders got in through a successful social-engineering attempt and, separately, through a website vulnerability.",
    "impact": "Patient health and treatment records plus some financial identifiers were copied; Monash IVF says it has found no evidence the data has been published and that stored embryos, eggs and sperm were unaffected. Patients are being warned about unexpected contact claiming to come from the company.",
    "timeline": [
     {
@@ -21302,8 +21553,16 @@
      "t": "Attackers reach Monash IVF's IT environment over Dec 1-2, according to the company, using social engineering together with a separate website vulnerability, and copy patient data."
     },
     {
+     "d": "2026-12-03",
+     "t": "Monash IVF shares are placed in a trading halt ahead of the company's breach announcement."
+    },
+    {
      "d": "2026-12-04",
      "t": "Monash IVF discloses the breach, saying patients' health and treatment information was copied and that dates of birth, Medicare numbers and some bank account details may also be affected. It says stored embryos, eggs and sperm were not affected and that it has no evidence the copied data has been published. The Office of the Australian Information Commissioner confirms it has been notified. The company has not said how many patients are affected or who was responsible, and iTnews notes this is the second major Australian IVF provider to lose patient data in under two years after Genea in February 2025."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Correction: The summary now says Monash IVF identified the unauthorised access on Dec 1-2 and that social engineering and the website vulnerability were separate access routes, rather than a combined method; the ACSC notification was added to the legal field."
     }
    ],
    "sources": [
@@ -21336,7 +21595,7 @@
    "actor": null,
    "actor_conf": "unknown",
    "vector": "vulnerability",
-   "vector_detail": "Monash IVF says the intruders combined social engineering with a separate vulnerability in one of its websites to reach its IT environment for initial access. Neither the social-engineering method nor the website flaw has been named by the company or in reporting, so no CVE is recorded.",
+   "vector_detail": "Monash IVF says access came through a successful social-engineering attempt and, separately, through a vulnerability in one of its websites; it has not said whether the same attacker used both routes. Neither the social-engineering method nor the website flaw has been named, so no CVE is recorded.",
    "restored": null,
    "duration_h": null,
    "duration_q": null,
@@ -21345,7 +21604,8 @@
    "ransom_note": null,
    "cost_usd": null,
    "cost_note": null,
-   "legal": "Notified to the Office of the Australian Information Commissioner."
+   "legal": "Notified to the Office of the Australian Information Commissioner and the Australian Cyber Security Centre; ABC reports the OAIC will investigate.",
+   "checked": "2026-12-04"
   },
   {
    "id": "texas-tceq-cyber-outage",
@@ -21666,6 +21926,668 @@
      "u": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/"
     }
    ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": "attacker",
+   "ai_detail": "The ABA attributes the shutdown to a high volume of “AI-powered malicious activity” but has not described the activity or how AI was used in it.",
+   "ai_conf": "official",
+   "gov": false,
+   "extra": [],
+   "id": "aba-website-ai-attack",
+   "title": "American Bar Association website offline for 10 days after “AI-powered malicious activity”",
+   "org": "American Bar Association",
+   "type": "attack",
+   "sector": "Professional association (legal)",
+   "ci": null,
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Chicago, Illinois, US",
+   "lat": 41.888,
+   "lon": -87.6316,
+   "start": "2026-11-24",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The American Bar Association took americanbar.org offline on Nov 24 and, ten days later, still had not restored it. A FAQ page that replaced the site's generic error notice says the association proactively pulled the website down after a high volume of “AI-powered malicious activity,” and that similar incidents had hit websites worldwide in recent weeks.",
+   "impact": "The main website of a 400,000-member association has been unreachable for more than a week. Online membership renewals are paused, though the ABA says no memberships will be suspended while the site is down, and event registration still runs through a separate Cvent page. The ABA has given no restoration date and has not said whether attackers reached its systems or took any data.",
+   "timeline": [
+    {
+     "d": "2026-11-24",
+     "t": "The ABA takes americanbar.org offline. Visitors initially get only a generic error notice with no explanation."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "BleepingComputer and Law.com report the outage and the parallel decision by the State Bar of Texas, which pulled its own site on Nov 22 and has since restored it. There is no public indication the two are connected."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The ABA replaces the error page with an FAQ saying it proactively took the site down because of a high volume of “AI-powered malicious activity” and that similar incidents have affected websites worldwide in recent weeks. It gives no definitive restoration timeline, does not say what the activity was or how AI was used, and does not say whether any data was taken. Renewals are paused but memberships will not lapse."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+    },
+    {
+     "n": "Law.com Legaltech News",
+     "u": "https://law.com/legaltechnews/2026/12/03/american-bar-association-texas-bar-take-down-websites-in-light-of-cybersecurity-incidents-"
+    },
+    {
+     "n": "LawNext",
+     "u": "https://www.lawnext.com/2026/12/aba-website-goes-down-due-to-ai-powered-attacks.html"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "supply-chain",
+   "vector_detail": "Official download links on gskill.com were pointed at an attacker-controlled lookalike domain (gskill[.]cfd) serving trojanized installers. How the site or its links were changed is not disclosed and no flaw is named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "gskill-download-hijack",
+   "title": "G.SKILL download links swapped to serve a Windows backdoor",
+   "org": "G.SKILL International Enterprise",
+   "type": "attack",
+   "sector": "Computer hardware / software downloads",
+   "ci": "IT",
+   "region": "Asia-Pacific",
+   "countries": [
+    "TW"
+   ],
+   "place": "Taipei, Taiwan",
+   "lat": 25.0375,
+   "lon": 121.5637,
+   "start": "2026-12-04",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 1,
+   "summary": "All four Windows software download links on G.SKILL's official site were redirected to a lookalike domain, gskill[.]cfd, which served trojanized installers. BleepingComputer's own testing found malware in installers presented as Trident Z Lighting Control software and as a utility for the Ripjaws KM570 RGB keyboard.",
+   "impact": "Anyone who downloaded G.SKILL's Windows software through the official links may have installed a backdoor that adds itself to Windows startup and fingerprints the machine; sandbox reports tie the samples to HijackLoader. The number of downloads is unknown, G.SKILL had not responded to requests for comment, and reporting advises treating any machine that ran the installers as compromised.",
+   "timeline": [
+    {
+     "d": "2026-12-04",
+     "t": "BleepingComputer reports that the download links for versions 1.00.38, 1.00.37, 1.00.35 and 1.00.31 all pointed to gskill[.]cfd. The payload abuses a legitimately signed binary from Twake Desktop, a genuine file-sync application. When the compromise began, how many people downloaded the files and what else was deployed are all unknown; no CVE and no attacker are named.",
+     "approx": true
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    },
+    {
+     "n": "Neowin",
+     "u": "https://www.neowin.net/news/gskill-software-download-site-hacked-distributes-backdoor-malware/"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": true,
+   "extra": [],
+   "id": "poland-nizp-pzh-cyber",
+   "title": "Poland's National Institute of Public Health cuts external system links after cyber incident",
+   "org": "Narodowy Instytut Zdrowia Publicznego PZH – Państwowy Instytut Badawczy (NIZP PZH-PIB)",
+   "type": "attack",
+   "sector": "Public health research (state institute)",
+   "ci": "Healthcare",
+   "region": "Europe",
+   "countries": [
+    "PL"
+   ],
+   "place": "Warsaw, Poland",
+   "lat": 52.2098,
+   "lon": 21.02,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Poland's national public health institute detected a cybersecurity incident on Nov 30 and disconnected the integrations that link its systems to those of outside institutions, leaving access to its own systems restricted. Digital Affairs Minister Krzysztof Gawkowski said the situation is under control and that key services, including patient care, are not threatened.",
+   "impact": "Access to NIZP PZH-PIB systems is limited while the institute keeps its external integrations switched off. Its websites and the Centrum Dietetyczne Online patient services kept running. The institute is still analysing the scope and effects and says it will tell affected institutions directly; no data theft has been confirmed and no attacker named.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "The institute detects the cybersecurity incident and begins response work with CSIRT NASK and CSIRT CeZ."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "NIZP PZH-PIB publishes a statement confirming the incident, says it has disconnected integrations with external institutions' systems so access to its own systems is limited, and that its websites and Centrum Dietetyczne Online services are unaffected. It has filed a complaint with the Central Cybercrime Bureau (CBZC) and notified the data protection authority (UODO). Minister Gawkowski says the situation is under control with no threat to continuity of key services. Scope and any data loss are still being analysed."
+    }
+   ],
+   "sources": [
+    {
+     "n": "NIZP PZH-PIB (statement)",
+     "u": "https://www.pzh.gov.pl/komunikat-w-sprawie-incydentu-cyberbezpieczenstwa/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/polish-national-public-health-institute-cyber-disruption"
+    },
+    {
+     "n": "RMF24",
+     "u": "https://www.rmf24.pl/fakty/polska/news-incydent-cyberbezpieczenstwa-w-narodowym-instytucie-zdrowia-,nIdn,1028956"
+    },
+    {
+     "n": "Rynek Zdrowia",
+     "u": "https://www.rynekzdrowia.pl/E-zdrowie/Cyberatak-na-Instytut-Wykryto-incydent-i-zawiadomiono-sluzby,292091,7.html"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": "Configuration data, including environment variables that can contain credentials, copied from customer environments. How the attackers got in is not disclosed and no flaw is named.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "acquia-credential-breach",
+   "title": "Acquia says attackers may have copied customer environment variables holding credentials",
+   "org": "Acquia",
+   "type": "breach",
+   "sector": "Cloud hosting (Drupal)",
+   "ci": "IT",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Boston, Massachusetts, US",
+   "lat": 42.3584,
+   "lon": -71.0598,
+   "start": "2026-11-16",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Acquia, which hosts Drupal sites for enterprises and governments, told customers that unauthorized individuals may have copied configuration data from customer environments, including environment variables that can hold credentials. The company is asking customers to delete and reissue every stored secret rather than merely disable it.",
+   "impact": "Acquia customers are told to rotate SAML keys and certificates, SSH keys, database passwords and third-party API keys, and to permanently delete the old ones. Acquia says its preliminary findings point to credential harvesting and that it has found no evidence specific customer data on its platform was affected, while warning that could change. It has not said how many customer organizations are involved or when the forensic work will finish.",
+   "timeline": [
+    {
+     "d": "2026-11-16",
+     "t": "Earliest date given for the start of the unauthorized activity; Acquia's own notices and secondary reporting put it variously at Nov 16, 19 or 22.",
+     "approx": true
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Acquia publishes customer-action guidance saying the activity may have allowed unauthorized individuals to copy configuration data held in customer environments, including environment variables that may include credentials, and directs customers to delete and reissue stored secrets."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "SecurityWeek and CMSWire report the disclosure. Acquia says the incident appears limited to credential harvesting with no evidence that specific customer data on the platform was affected, though that finding could change. Entry method, victim count and any attacker remain undisclosed, and no CVE is named."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Acquia (customer actions)",
+     "u": "https://docs.acquia.com/resources/help/102016-customer-actions-november-2026-security-incident"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
+    },
+    {
+     "n": "CMSWire",
+     "u": "https://www.cmswire.com/digital-experience/acquia-says-attackers-may-have-copied-configuration-data-customer-credentials/"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-136858, an authentication bypass in TeamCity On-Premises, used for initial access: the attacker impersonates a build agent over the agent communication channel and takes over its assigned jobs. Exploitation requires guessing a valid build agent ID.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "teamcity-agent-impersonation-2026",
+   "title": "JetBrains TeamCity auth bypass exploited a day after disclosure to hijack build agents",
+   "org": "JetBrains TeamCity users (internet-facing On-Premises servers)",
+   "type": "attack",
+   "sector": "Software build and CI infrastructure",
+   "ci": "IT",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Online (internet-facing TeamCity On-Premises servers)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "Attackers began exploiting CVE-2026-136858, a critical authentication bypass in JetBrains TeamCity On-Premises, about a day after JetBrains disclosed it. WatchTowr says it saw exploitation attempts against its honeypot network, with attackers trying to guess the build agent IDs the exploit needs.",
+   "impact": "A successful attacker can impersonate a build agent and take over the jobs assigned to it, which puts build artifacts and the secrets a CI pipeline holds at risk. No named victim organization has been reported. JetBrains says TeamCity Cloud was patched automatically with no evidence of exploitation there; patching does not reveal whether earlier builds were tampered with, so administrators are told to hunt for suspicious agent activity.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "JetBrains discloses CVE-2026-136858, an authentication bypass in TeamCity On-Premises that lets an unauthenticated attacker impersonate a build agent, and ships fixes in 2026.1.7, 2026.2.3 and 2026.3. Reported CVSS scores differ between 9.1 and 9.2, and some outlets date the disclosure to Dec 3."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "WatchTowr reports exploitation attempts against its Attacker Eye honeypot network, with attackers brute-forcing build agent IDs. No actor is named and no victim organization is identified."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "SecurityWeek and BleepingComputer report the exploitation. The flaw is not on CISA's KEV list at this point."
+    }
+   ],
+   "sources": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+     "n": "Help Net Security",
+     "u": "https://helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-58072 (low-privileged arbitrary file write leading to remote code execution) and CVE-2026-58073 (unauthenticated managed-agent impersonation that yields the agent's credentials) in Veeam Service Provider Console, both used for initial access; patched by Veeam on Aug 4, 2026 in build 9.3.0.35057.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "veeam-vspc-exploitation-2026",
+   "title": "Canada's Cyber Centre says two Veeam Service Provider Console flaws are being exploited",
+   "org": "Veeam Service Provider Console users (managed service providers)",
+   "type": "attack",
+   "sector": "Backup and managed service provider software",
+   "ci": "IT",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Online (internet-facing Veeam Service Provider Console servers)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-23",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The Canadian Centre for Cyber Security updated its Veeam advisory AV26-777 to say CVE-2026-58072 and CVE-2026-58073, two critical flaws in the Veeam Service Provider Console that Veeam patched in August, are being exploited in the wild. The EU's ENISA vulnerability database had already flagged CVE-2026-58073 as exploited in November.",
+   "impact": "The console is used by managed service providers to run backups across many customer estates, so a compromise reaches downstream clients. CVE-2026-58072 is an arbitrary file write that can lead to remote code execution; CVE-2026-58073 lets an unauthenticated attacker impersonate a managed agent and obtain its credentials, so providers are told to rotate agent credentials after updating. No victim organization has been named and Veeam has not itself confirmed exploitation.",
+   "timeline": [
+    {
+     "d": "2026-11-23",
+     "t": "ENISA's EU vulnerability database lists CVE-2026-58073 as exploited."
+    },
+    {
+     "d": "2026-12-02",
+     "t": "The Canadian Centre for Cyber Security updates advisory AV26-777, first issued Aug 4, to say open-source reporting indicates CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild. Affected builds are Service Provider Console before 9.3.0.35057, fixed in KB4893; upgrading the console does not patch Veeam ONE."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "SecurityWeek and BleepingComputer report the warning. Veeam's August advisory still does not mark the issues exploited, and neither CVE is on CISA's KEV list at this point."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Canadian Centre for Cyber Security (AV26-777)",
+     "u": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "CVE-2026-124469, a SQL injection in the OpenEMR fee sheet (CVSS 9.4), accounted for 594 of the 1,053 recorded attacks and was used to steal database credentials and patient data; attackers then deployed webshells for persistence. Seven further flaws disclosed at the same time were also attacked but are not individually named in the reporting seen.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "massexploit"
+   ],
+   "cves": [
+    "CVE-2026-124469"
+   ],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "openemr-mass-exploitation-2026",
+   "title": "Eight OpenEMR flaws exploited within a day of disclosure for credential theft and webshells",
+   "org": "OpenEMR deployments (internet-exposed instances)",
+   "type": "attack",
+   "sector": "Electronic health records software",
+   "ci": "Healthcare",
+   "region": "Global / multi-region",
+   "countries": [],
+   "place": "Online (internet-exposed OpenEMR instances)",
+   "lat": null,
+   "lon": null,
+   "start": "2026-11-09",
+   "status": "ongoing",
+   "cause": "malicious",
+   "confidence": "reported",
+   "severity": 2,
+   "summary": "VulnCheck logged 1,053 attacks against OpenEMR, the widely used open-source electronic health record system, between Nov 9 and Nov 27, starting within a day of the public disclosure of eight vulnerabilities. Attackers stole database credentials, planted webshells and tried to establish persistence, moving from credential theft to webshell deployment in under four minutes.",
+   "impact": "OpenEMR is used by roughly 100,000 medical providers serving more than 200 million patients worldwide, and a successful exploit of the main flaw exposes patient data and bcrypt password hashes. The evidence comes from honeypot and scanning telemetry: researchers say they are not aware of any attack on a healthcare provider involving these vulnerabilities, and no compromise of an operating healthcare deployment or theft of real patient information has been confirmed. OpenEMR 8.5.0 fixes all eight issues.",
+   "timeline": [
+    {
+     "d": "2026-11-09",
+     "t": "Exploitation attempts begin, within about a day of the public disclosure of the eight flaws, according to VulnCheck telemetry."
+    },
+    {
+     "d": "2026-11-27",
+     "t": "End of the measured window: 1,053 OpenEMR-specific attacks recorded, 594 of them against CVE-2026-124469, a fee-sheet SQL injection rated 9.4 that lets an authenticated attacker extract patient data and bcrypt password hashes."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "BleepingComputer and BankInfoSecurity report VulnCheck's findings. Researchers stress no healthcare provider compromise has been confirmed. None of the eight flaws are on CISA's KEV list at this point; administrators are told to upgrade to 8.5.0 and stop exposing instances to the internet."
+    }
+   ],
+   "sources": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+     "n": "BankInfoSecurity",
+     "u": "https://www.bankinfosecurity.com/report-openemr-under-siege-as-hackers-rapidly-exploit-flaws-a-33600"
+    }
+   ],
+   "last": "2026-12-04"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": true,
+   "extra": [],
+   "id": "paraguay-contraloria-cyber",
+   "title": "Cyberattack knocks out public search of Paraguay's asset declarations",
+   "org": "Contraloría General de la República (CGR)",
+   "type": "attack",
+   "sector": "Government (audit)",
+   "ci": "Government",
+   "region": "Latin America & Caribbean",
+   "countries": [
+    "PY"
+   ],
+   "place": "Asunción, Paraguay",
+   "lat": -25.2843,
+   "lon": -57.5759,
+   "start": "2026-11-30",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "Paraguay's Comptroller General confirmed a cyberattack that took its public search of sworn asset declarations offline from the morning of Nov 30. Deputy Comptroller Armindo Torres said the Open Data section used by the public to look up declarations stopped working, while the platform public officials use to file their own declarations kept running normally.",
+   "impact": "Citizens and journalists cannot look up officials' asset declarations through the CGR's Open Data section. The outage landed exactly as the legal 15-working-day deadline expired for incoming and outgoing senior officials to file after Pedro Alliana took office. The CGR says it is still establishing the scope of the attack; no data loss, attacker or flaw has been reported.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "The public asset-declaration search stops working at about 07:30; the failure is initially put down to a server error."
+    },
+    {
+     "d": "2026-12-01",
+     "t": "Deputy Comptroller Armindo Torres tells Radio Monumental 1080 AM that the institution suffered a cyberattack that took the public declaration search offline. He says the filing platform used by public officials is unaffected and that the CGR is working to establish the attack's scope."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Última Hora",
+     "u": "https://www.ultimahora.com/en-pleno-vencimiento-de-plazos-contraloria-confirma-ataque-cibernetico-a-sistema-de-declaraciones-juradas"
+    },
+    {
+     "n": "RDN",
+     "u": "https://www.rdn.com.py/2026/12/01/ataque-al-portal-de-declaraciones-juradas-de-la-contraloria"
+    },
+    {
+     "n": "TVS Paraguay",
+     "u": "https://tvs.com.py/contraloria-confirma-ataque-cibernetico-a-su-sistema-de-declaraciones-juradas"
+    }
+   ],
+   "last": "2026-12-01"
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": null,
+   "vector_detail": "Cause of the GPS signal loss not established; Finnair could not confirm jamming and no authority has attributed it.",
+   "restored": "2026-11-30",
+   "duration_h": 0.25,
+   "duration_q": "approx",
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [
+    "gnss"
+   ],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "gov": false,
+   "extra": [],
+   "id": "finland-kuopio-gnss-nov2026",
+   "title": "GPS signal loss forces Finnair flight to go around at Kuopio",
+   "org": "Finnair / Kuopio Airport",
+   "type": "aviation",
+   "sector": "Airline",
+   "ci": "Transportation",
+   "region": "Europe",
+   "countries": [
+    "FI"
+   ],
+   "place": "Kuopio Airport, Finland",
+   "lat": 63.0071,
+   "lon": 27.7978,
+   "start": "2026-11-30",
+   "status": "resolved",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 1,
+   "summary": "Finnair flight AY361 from Helsinki had to break off its approach to Kuopio and go around on the morning of Nov 30 after briefly losing its GPS signal. It landed on the second attempt once the runway and approach direction were changed. Finland's education minister, Anders Adlercreutz, was on board.",
+   "impact": "One scheduled domestic flight made a go-around and landed on time after a runway change; no injuries and no wider disruption. Finnair's head of communications, Mia Eloranta, said she could not confirm the signal loss was jamming, and that pilots have logged an average of about 200 interference cases a month in recent months, concentrated on routes south of Helsinki and, within Finland, in eastern Finland and Lapland.",
+   "timeline": [
+    {
+     "d": "2026-11-30",
+     "t": "AY361 goes around during its approach to Kuopio after the GPS signal drops out, then lands on time after the runway and approach direction are changed. Savon Sanomat reports it first; Yle and MTV Uutiset follow. Finnair confirms the signal loss but says it cannot confirm whether it was deliberate interference, and no authority attributes it to anyone."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Yle",
+     "u": "https://yle.fi/a/74-20259780"
+    },
+    {
+     "n": "MTV Uutiset",
+     "u": "https://www.mtvuutiset.fi/artikkeli/finnair-kone-teki-ylosvedon-kuopiossa-kun-gps-signaali-katkesi-ss-n-mukaan-kyydissa-oli-ministeri/9428140"
+    },
+    {
+     "n": "Savon Sanomat",
+     "u": "https://www.savonsanomat.fi/paikalliset/9998145"
+    }
+   ],
+   "last": "2026-11-30"
   }
  ],
  "field_notes": {
