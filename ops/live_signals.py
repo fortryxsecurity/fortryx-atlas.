@@ -46,7 +46,6 @@ STATUSPAGE = [
     ("Dropbox", "status.dropbox.com"),
     ("Box", "status.box.com"),
     ("Twilio", "status.twilio.com"),
-    ("Twilio SendGrid", "status.sendgrid.com"),
     ("Coinbase", "status.coinbase.com"),
     ("Reddit", "www.redditstatus.com"),
     ("Discord", "discordstatus.com"),
@@ -411,6 +410,16 @@ def build():
         elif key == "wire":
             wire.extend(val)
 
+    # Some providers share one Statuspage org (Twilio and SendGrid, say), so the
+    # same notice can arrive twice under different names. Keep the first.
+    seen_notice, deduped = set(), []
+    for r in status:
+        k = (r.get("title", "").strip().lower(), r.get("since", ""))
+        if k in seen_notice:
+            continue
+        seen_notice.add(k)
+        deduped.append(r)
+    status = deduped
     status.sort(key=lambda r: (-SEV_RANK.get(r.get("sev", "minor"), 2),
                                r.get("provider", "")))
     wire.sort(key=lambda x: x.get("d") or "", reverse=True)
@@ -424,6 +433,7 @@ def build():
         "failed": len(errors),
         "counts": {
             "status": len(status),
+            "status_providers": len({r.get("provider") for r in status}),
             "status_major": sum(1 for r in status
                                 if SEV_RANK.get(r.get("sev"), 0) >= 3),
             "aviation": len(aviation),

@@ -1271,7 +1271,8 @@ function drawSignals(){
     +" Provider status, FAA, CISA KEV and feed headlines are the publishers' own; follow a row for the original notice.";
 
   const parts=[];
-  if(st.length)parts.push(`<strong>${st.length}</strong> provider${st.length>1?"s":""} reporting trouble`);
+  if(st.length){const np=new Set(st.map(r=>r.provider)).size;
+    parts.push(`<strong>${np}</strong> provider${np>1?"s":""} reporting trouble`+(st.length>np?` (${st.length} notices)`:""));}
   if(av.length)parts.push(`<strong>${av.length}</strong> US airport${av.length>1?"s":""} delayed or stopped`);
   if(kv.length)parts.push(`<strong>${kv.length}</strong> new exploited flaw${kv.length>1?"s":""}`);
   bar.hidden=false;bar.classList.toggle("warn",bad>0);
