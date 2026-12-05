@@ -55,7 +55,6 @@ STATUSPAGE = [
     ("Elastic", "status.elastic.co"),
     ("Grafana", "status.grafana.com"),
     ("Supabase", "status.supabase.com"),
-    ("Fastly", "status.fastly.com"),
     ("Akamai", "www.akamaistatus.com"),
     ("DigitalOcean", "status.digitalocean.com"),
     ("Squarespace", "status.squarespace.com"),
@@ -65,11 +64,7 @@ STATUSPAGE = [
     ("Netlify", "www.netlifystatus.com"),
     ("npm", "status.npmjs.org"),
     ("HubSpot", "status.hubspot.com"),
-    ("Zendesk", "status.zendesk.com"),
-    ("Notion", "status.notion.so"),
     ("Figma", "status.figma.com"),
-    ("Auth0", "status.auth0.com"),
-    ("CrowdStrike", "status.crowdstrike.com"),
 ]
 
 # Status feeds published as RSS/Atom rather than a status API. Items are only
