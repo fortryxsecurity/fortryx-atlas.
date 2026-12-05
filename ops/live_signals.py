@@ -32,6 +32,8 @@ NOW = datetime.now(timezone.utc)
 # ---------------------------------------------------------------- sources ----
 
 # Atlassian Statuspage pages. Each exposes /api/v2/summary.json.
+# A host that moves off Statuspage starts answering 404 or HTML and lands in
+# the "errors" list in auto/signals.json; prune it from here when that happens.
 STATUSPAGE = [
     ("Cloudflare", "www.cloudflarestatus.com"),
     ("GitHub", "www.githubstatus.com"),
@@ -39,30 +41,35 @@ STATUSPAGE = [
     ("Anthropic", "status.anthropic.com"),
     ("Zoom", "status.zoom.us"),
     ("Atlassian", "status.atlassian.com"),
+    ("Bitbucket", "bitbucket.status.atlassian.com"),
+    ("Trello", "trello.status.atlassian.com"),
     ("Dropbox", "status.dropbox.com"),
+    ("Box", "status.box.com"),
     ("Twilio", "status.twilio.com"),
-    ("Stripe", "status.stripe.com"),
+    ("Twilio SendGrid", "status.sendgrid.com"),
     ("Coinbase", "status.coinbase.com"),
     ("Reddit", "www.redditstatus.com"),
     ("Discord", "discordstatus.com"),
     ("Snowflake", "status.snowflake.com"),
-    ("Datadog", "status.datadoghq.com"),
-    ("Fastly", "www.fastlystatus.com"),
+    ("MongoDB Atlas", "status.cloud.mongodb.com"),
+    ("Elastic", "status.elastic.co"),
+    ("Grafana", "status.grafana.com"),
+    ("Supabase", "status.supabase.com"),
+    ("Fastly", "status.fastly.com"),
+    ("Akamai", "www.akamaistatus.com"),
     ("DigitalOcean", "status.digitalocean.com"),
     ("Squarespace", "status.squarespace.com"),
     ("Shopify", "www.shopifystatus.com"),
-    ("Okta", "status.okta.com"),
-    ("Zscaler", "trust.zscaler.com"),
-    ("Akamai", "www.akamaistatus.com"),
     ("New Relic", "status.newrelic.com"),
     ("Vercel", "www.vercel-status.com"),
     ("Netlify", "www.netlifystatus.com"),
     ("npm", "status.npmjs.org"),
-    ("PagerDuty", "status.pagerduty.com"),
-    ("Intercom", "www.intercomstatus.com"),
     ("HubSpot", "status.hubspot.com"),
-    ("Linear", "status.linear.app"),
+    ("Zendesk", "status.zendesk.com"),
+    ("Notion", "status.notion.so"),
     ("Figma", "status.figma.com"),
+    ("Auth0", "status.auth0.com"),
+    ("CrowdStrike", "status.crowdstrike.com"),
 ]
 
 # Status feeds published as RSS/Atom rather than a status API. Items are only
