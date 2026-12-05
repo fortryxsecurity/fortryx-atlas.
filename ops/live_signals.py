@@ -75,6 +75,10 @@ STATUS_RSS = [
 ]
 STATUS_RSS_HOURS = 6
 
+# Some providers leave a Statuspage incident open for months. An entry that
+# has not been updated in this many days is not a current signal.
+STATUS_MAX_AGE_DAYS = 7
+
 # Reputable news and advisory feeds. Headline, source, link and time only - no
 # article text is copied.
 WIRE = [
@@ -177,13 +181,21 @@ def feed_items(raw):
 def fetch_statuspage(name, host):
     d = get_json("https://%s/api/v2/summary.json" % host)
     ind = ((d.get("status") or {}).get("indicator") or "none").lower()
-    desc = clean((d.get("status") or {}).get("description"), 120)
-    open_inc = [i for i in (d.get("incidents") or [])
-                if (i.get("status") or "").lower() != "resolved"]
+    cutoff = NOW - timedelta(days=STATUS_MAX_AGE_DAYS)
+    open_inc = []
+    for i in (d.get("incidents") or []):
+        if (i.get("status") or "").lower() == "resolved":
+            continue
+        touched = (parse_date(i.get("updated_at"))
+                   or parse_date(i.get("started_at"))
+                   or parse_date(i.get("created_at")))
+        if touched and touched < cutoff:
+            continue          # open for weeks: not a current signal
+        open_inc.append(i)
     bad = [c for c in (d.get("components") or [])
            if (c.get("status") or "operational").lower() not in ("operational",)
            and not c.get("group")]
-    if ind in ("none", "") and not open_inc:
+    if not open_inc:
         return None
     rows = []
     for i in open_inc[:3]:
@@ -197,21 +209,19 @@ def fetch_statuspage(name, host):
             "url": (i.get("shortlink") or "https://%s" % host),
             "affected": [clean(c.get("name"), 60) for c in bad[:4]],
         })
-    if not rows:
-        rows.append({
-            "provider": name, "sev": ind, "title": desc or "Service degradation",
-            "state": "investigating", "since": "", "updated": "",
-            "url": "https://%s" % host,
-            "affected": [clean(c.get("name"), 60) for c in bad[:4]],
-        })
     return rows
 
 
 def fetch_gcp():
     d = get_json("https://status.cloud.google.com/incidents.json")
     rows = []
+    cutoff = NOW - timedelta(days=STATUS_MAX_AGE_DAYS)
     for i in d if isinstance(d, list) else []:
         if i.get("end"):
+            continue
+        touched = (parse_date((i.get("most_recent_update") or {}).get("when"))
+                   or parse_date(i.get("begin")))
+        if touched and touched < cutoff:
             continue
         rows.append({
             "provider": "Google Cloud",
@@ -247,49 +257,65 @@ def fetch_status_rss(name, url):
 
 
 def fetch_faa():
+    """Ground stops and delay programmes only.
+
+    The feed's "Airport Closures" category is mostly standing NOTAMs - an
+    airport closed to non-scheduled transient GA, or closed daily between set
+    hours, sometimes running for months. Those are routine restrictions, not
+    disruptions, so the category is skipped rather than reported as an outage.
+    """
     raw = get(FAA_URL, accept="application/xml, text/xml, */*")
     root = ET.fromstring(raw)
+    name = lambda e: e.tag.split("}")[-1].lower()
     rows = []
-    kinds = {"ground_stop": "Ground stop", "ground_delay": "Ground delay",
-             "arrival_departure_delay": "Arrival/departure delay",
-             "airport_closure": "Closure", "deicing": "De-icing"}
 
-    def walk(node, trail):
-        name = node.tag.split("}")[-1].lower()
-        here = trail + [name]
-        code = None
-        info = {}
-        for ch in node:
-            t = ch.tag.split("}")[-1].lower()
-            txt = clean(ch.text or "", 120)
-            if t in ("arpt", "airport_id", "iata") and txt:
-                code = txt
-            elif t in ("reason", "avg", "max", "endtime", "min", "hour", "minute", "trend"):
-                if txt:
-                    info[t] = txt
-        if code:
-            kind = "Delay"
-            for seg in reversed(here):
-                for key, label in kinds.items():
-                    if key in seg:
-                        kind = label
-                        break
-                else:
-                    continue
+    for dt in root.iter():
+        if name(dt) != "delay_type":
+            continue
+        label = ""
+        for ch in dt:
+            if name(ch) == "name":
+                label = clean(ch.text or "", 60)
                 break
-            delay = info.get("avg") or (
-                " ".join(x for x in (info.get("hour"), info.get("minute")) if x) or "")
+        low = label.lower()
+        if "closure" in low:
+            continue
+        kind = ("Ground stop" if "stop" in low else
+                "Ground delay" if "ground delay" in low else
+                "De-icing" if "deic" in low or "ice" in low else
+                label or "Delay")
+
+        for node in dt.iter():
+            code, info = None, {}
+            fields = ("reason", "avg", "max", "min", "endtime", "end_time",
+                      "hour", "minute", "trend")
+            for ch in node:
+                t, txt = name(ch), clean(ch.text or "", 120)
+                if t in ("arpt", "airport_id", "iata") and txt:
+                    code = txt
+                elif t in fields and txt:
+                    info.setdefault(t, txt)
+                else:
+                    # Arrival/departure delays nest Min/Max/Trend one level down.
+                    for gc in ch:
+                        gt, gtxt = name(gc), clean(gc.text or "", 120)
+                        if gt in fields and gtxt:
+                            info.setdefault(gt, gtxt)
+            if not code:
+                continue
+            delay = info.get("avg") or " to ".join(
+                x for x in (info.get("min"), info.get("max")) if x) or " ".join(
+                x for x in (info.get("hour"), info.get("minute")) if x)
+            if info.get("trend"):
+                delay = (delay + " · " + info["trend"]).strip(" · ")
             rows.append({
                 "airport": code,
                 "kind": kind,
                 "reason": info.get("reason", ""),
                 "delay": delay.strip(),
-                "until": info.get("endtime", ""),
+                "until": info.get("endtime") or info.get("end_time", ""),
             })
-        for ch in node:
-            walk(ch, here)
 
-    walk(root, [])
     seen, uniq = set(), []
     for r in rows:
         k = (r["airport"], r["kind"])
@@ -297,7 +323,7 @@ def fetch_faa():
             continue
         seen.add(k)
         uniq.append(r)
-    order = {"Closure": 0, "Ground stop": 1, "Ground delay": 2}
+    order = {"Ground stop": 0, "Ground delay": 1, "De-icing": 2}
     uniq.sort(key=lambda r: (order.get(r["kind"], 3), r["airport"]))
     return uniq[:24]
 
