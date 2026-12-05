@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:18:31-05:00",
+ "updated": "2026-12-04T21:19:22-05:00",
  "cadence_hours": 10,
  "window_start": "2026-10-09",
  "incidents": [
@@ -405,6 +405,10 @@
     {
      "d": "2026-12-04",
      "t": "The joint DWP, NCSC and Government Cyber Coordination Centre investigation reports that the attackers accessed some of the system's back-end digital credentials, while finding no evidence that customer data or passwords were accessed. The department repeats that the attack, which began on Nov 26, was deliberate and AI-enabled, that not all services will come back at once and access may be intermittent, and that claimants directly affected by the outage will not be sanctioned. It warns that scammers may try to exploit the attack. The investigation into whether any information was accessed or removed continues; what the credentials gave access to, and whether they have been revoked or rotated, has not been stated."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The DWP says online services for the State Pension and Child Maintenance are back, and that Pension Credit applications can again be made online, about a week after services were pulled offline on Nov 26. The department says not all services will return at once and access may be intermittent at first, gives no date for full normal service, and repeats that regular benefit and pension payments are being paid as normal with no indication that reported payment delays are linked to the attack."
     }
    ],
    "sources": [
@@ -503,6 +507,14 @@
     {
      "n": "Civil Service World",
      "u": "https://www.civilserviceworld.com/news/article/universal-credit-services-restored-following-dwp-cyberattack"
+    },
+    {
+     "n": "LBC (state pensions and child maintenance back online)",
+     "u": "https://www.lbc.co.uk/article/dwp-cyber-attack-services-online-5Hjdp49_2/"
+    },
+    {
+     "n": "PA via AOL (major state pension update)",
+     "u": "https://www.aol.co.uk/articles/major-state-pension-dwp-cyber-222800000.html"
     }
    ],
    "ci": "Government",
@@ -7912,6 +7924,10 @@
     {
      "d": "2026-12-02",
      "t": "Coverage of the CISA alert notes what it leaves out: CISA has not named the affected organizations, given an incident count, said which framework appeared in each case, or attributed the attacks. The FBI’s mid-November ARTEX advisory remains the most specific account, reporting intrusions that reached privileged access in under three hours."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The New York Times, citing US officials, reports that China-linked hackers were likely behind recent intrusions into US government systems including sensitive CIA and FBI networks, and that they used ARTEX. The report says officials are more confident that China-affiliated hackers breached an unclassified open-source intelligence analysis system, the FBI's National Crime Information Center and systems at the Department of Agriculture. It does not establish how significant the breaches were or whether the activity went beyond opportunistic probing, and Reuters says it could not immediately verify the report. President Trump describes the disruptions as routine espionage."
     }
    ],
    "sources": [
@@ -7958,9 +7974,21 @@
     {
      "n": "BleepingComputer (CISA warning)",
      "u": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+     "n": "Reuters via Investing.com (NYT report on China-linked hacks)",
+     "u": "https://www.investing.com/news/world-news/chineselinked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports-5067957"
+    },
+    {
+     "n": "Anadolu Agency (China-linked hackers, AI tool)",
+     "u": "https://www.aa.com.tr/en/asia-pacific/china-linked-hackers-likely-breached-several-us-agencies-using-artificial-intelligence-tool-report/4148524"
+    },
+    {
+     "n": "The Korea Times (China-linked hackers used AI)",
+     "u": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports"
     }
    ],
-   "last": "2026-12-02",
+   "last": "2026-12-04",
    "countries": [],
    "stories": [
     "artex-ai-framework-2026"
@@ -8356,9 +8384,9 @@
    "cves": [],
    "extra": [],
    "hospital": false,
-   "ai": null,
-   "ai_conf": null,
-   "ai_detail": null,
+   "ai": "attacker",
+   "ai_conf": "assessed",
+   "ai_detail": "The New York Times, citing US officials, reports the intruders used the AI hacking framework ARTEX; USDA has not confirmed this.",
    "countries": [
     "US"
    ],
@@ -8373,7 +8401,7 @@
    "lat": 38.886,
    "lon": -77.032,
    "start": "2026-11-16",
-   "last": "2026-11-24",
+   "last": "2026-12-04",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "reported",
@@ -8397,6 +8425,10 @@
     {
      "d": "2026-11-24",
      "t": "DTN/Progressive Farmer reports the incident leaves key questions unanswered: Fordyce's statement that no data was lost does not address whether information was accessed or copied, and USDA has not disclosed the nature of the incident or whether anyone outside the department reached farmer files. Fordyce says the Dec 11 ARC/PLC enrollment deadline will not be extended — producers who miss it lose eligibility for payments issued in October 2027 — but those who contact their local office and attempt enrollment first will be put on a register and treated as having met the deadline."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The New York Times, citing US officials, reports that the Agriculture Department compromise is among the intrusions officials now attribute with more confidence to China-affiliated hackers using the AI hacking framework ARTEX. USDA has not commented on attribution, and Reuters says it could not immediately verify the report."
     }
    ],
    "sources": [
@@ -8419,6 +8451,14 @@
     {
      "n": "Farm Progress",
      "u": "https://www.farmprogress.com/tv-and-radio/usda-cyberattack-knocks-out-farm-loan-systems-for-a-week"
+    },
+    {
+     "n": "Reuters via Investing.com (NYT report on China-linked hacks)",
+     "u": "https://www.investing.com/news/world-news/chineselinked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports-5067957"
+    },
+    {
+     "n": "Anadolu Agency (China-linked hackers, AI tool)",
+     "u": "https://www.aa.com.tr/en/asia-pacific/china-linked-hackers-likely-breached-several-us-agencies-using-artificial-intelligence-tool-report/4148524"
     }
    ],
    "region": "North America"
@@ -9155,9 +9195,9 @@
    "topics": [],
    "cves": [],
    "hospital": false,
-   "ai": null,
-   "ai_detail": null,
-   "ai_conf": null,
+   "ai": "attacker",
+   "ai_detail": "The New York Times, citing US officials, reports the intruders used the AI hacking framework ARTEX; the FBI has not confirmed this.",
+   "ai_conf": "assessed",
    "id": "fbi-ncic",
    "title": "FBI investigates apparent hack of national crime database NCIC",
    "org": "Federal Bureau of Investigation",
@@ -9190,6 +9230,10 @@
     {
      "d": "2026-11-23",
      "t": "Reuters says the FBI still hasn't responded; no attribution or scope has been made public."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "The New York Times, citing US officials, reports that officials are more confident China-affiliated hackers were behind the NCIC compromise, and that the intruders used the AI hacking framework ARTEX. The FBI has still made no public statement on attribution or scope, and Reuters says it could not immediately verify the report."
     }
    ],
    "sources": [
@@ -9212,10 +9256,18 @@
     {
      "n": "Reuters via Insurance Journal",
      "u": "https://www.insurancejournal.com/news/national/2026/11/23/893470.htm"
+    },
+    {
+     "n": "Reuters via Investing.com (NYT report on China-linked hacks)",
+     "u": "https://www.investing.com/news/world-news/chineselinked-hackers-said-to-have-hacked-several-us-agencies-nyt-reports-5067957"
+    },
+    {
+     "n": "Anadolu Agency (China-linked hackers, AI tool)",
+     "u": "https://www.aa.com.tr/en/asia-pacific/china-linked-hackers-likely-breached-several-us-agencies-using-artificial-intelligence-tool-report/4148524"
     }
    ],
    "region": "North America",
-   "last": "2026-11-23"
+   "last": "2026-12-04"
   },
   {
    "affected": null,
@@ -17732,6 +17784,10 @@
     {
      "d": "2026-12-04",
      "t": "Ukrenergo reports significant outages on the morning of Dec 4 after overnight strikes, with consumers in Dnipropetrovsk, Zaporizhzhia, Sumy and Kharkiv regions still without power. Emergency cuts replace the hourly outage timetables in Kharkiv, Poltava and Dnipropetrovsk regions, and are in force in the city of Dnipro as of 10:45; repair crews are to start work once the security situation allows. Local reporting says power is gradually returning in Dnipro and the surrounding districts through the day, and that most regions are expected back on scheduled outages of up to three queues on Dec 5."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Ukrenergo says planned power cuts will run around the clock in most regions of Ukraine on Saturday, Dec 5, citing the consequences of attacks on the energy system. During Dec 4 emergency restrictions replace the hourly timetables in Kharkiv and Poltava regions after shelling and are also imposed in four districts of Kyiv Oblast; reporting puts consumers without power in up to nine regions. Ukrenergo says it has at times been unable to hold to the planned schedules, which had already left many customers with about four hours of power a day."
     }
    ],
    "sources": [
@@ -17814,6 +17870,14 @@
     {
      "n": "UNN (Dnipro blackout Dec 4)",
      "u": "https://unn.ua/en/news/blackout-in-dnipro-and-the-region-on-december-4-despite-the-difficult-situation-power-is-returning-to-homes"
+    },
+    {
+     "n": "LB.ua (round-the-clock planned cuts on Dec 5)",
+     "u": "https://en.lb.ua/news/2026/12/04/52890_planned_power_cuts_run_around.html"
+    },
+    {
+     "n": "Ukrainska Pravda (emergency cuts, four Kyiv Oblast districts)",
+     "u": "https://www.pravda.com.ua/eng/news/2026/12/03/8065826/"
     }
    ],
    "stories": [
@@ -17879,7 +17943,7 @@
     ]
    ],
    "start": "2026-10-16",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "status": "ongoing",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -17931,6 +17995,10 @@
     {
      "d": "2026-12-03",
      "t": "Ukraine's Defence Ministry names the target of the overnight Nizhnekamsk strike as the Taneco refinery, saying it was the seventh attack on the plant and the fifth this year and was carried out with the Russian resistance group Chornaya Iskra using FP-1 drones. Russia's Defence Ministry claims air defences downed 918 Ukrainian fixed-wing drones overnight; interception tallies from either side cannot be independently checked. Residents told Astra the attack disrupted local electricity and water supplies."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "Drones strike the Sverdlov explosives plant in Dzerzhinsk and a nearby military arsenal in Nizhny Novgorod region, with residents of Dzerzhinsk, Kstovo and Yuganets reporting explosions and air-defence fire, according to Russian independent outlet Astra. Rosaviatsiya temporarily restricts arrivals and departures at Nizhny Novgorod's Chkalov airport during the attack. The regional governor reports damage to two unnamed enterprises; the extent of the damage and any casualties are not established. Russia's Defence Ministry claims 332 drones were downed overnight across Russian regions, occupied Crimea and the Azov and Black seas - a tally that cannot be independently checked."
     }
    ],
    "sources": [
@@ -17977,6 +18045,14 @@
     {
      "n": "Militarnyi (Nizhnekamsk industrial zone)",
      "u": "https://militarnyi.com/en/news/drones-strike-russia-s-nizhnekamsk-industrial-zone-housing-two-oil-refineries-and-petrochemical-facility/"
+    },
+    {
+     "n": "Ukrinform (drones attack explosives plant)",
+     "u": "https://www.ukrinform.net/rubric-ato/4191568-drones-attack-plant-run-by-one-of-russias-largest-explosives-manufacturers.html"
+    },
+    {
+     "n": "Kyiv Independent via Yahoo News (explosives plant, arsenal damaged)",
+     "u": "https://www.yahoo.com/news/world/articles/fires-explosions-reported-russias-nizhny-031427037.html"
     }
    ],
    "stories": [
@@ -19544,6 +19620,10 @@
     {
      "d": "2026-12-03",
      "t": "Debris from an intercepted Houthi cruise missile hits the Taawanyah Tower in Riyadh's Al-Olaya district, tearing a hole across upper floors in the first strike to reach the Saudi capital's centre in this war. Saudi civil defence says four people - two Saudis and two Egyptian residents - were hurt, with injuries described as minor to moderate. The coalition says air defences destroyed the missile over Riyadh."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Houthi military spokesman Yahya Saree announces four operations against Saudi Arabia: a strike on Riyadh's airport and what he calls a sensitive target in the capital, an attack on pumping station No. 10 on the East-West crude pipeline, an attack on a power station in Jazan, and attacks on military camps in Jazan and Asir. The claims are not confirmed by Saudi authorities, and Aramco issues no statement on the status of the pumping station. The pipeline carries roughly four million barrels a day of Saudi crude to Yanbu, bypassing the Strait of Hormuz."
     }
    ],
    "sources": [
@@ -19610,6 +19690,14 @@
     {
      "n": "Al-Monitor",
      "u": "https://www.al-monitor.com/originals/2026/12/four-injured-houthi-missile-debris-hits-riyadh-tower"
+    },
+    {
+     "n": "Reuters via Yahoo News (Houthis claim strikes on Riyadh, oil pipeline)",
+     "u": "https://www.yahoo.com/news/world/articles/yemens-houthis-claim-strikes-riyadh-175125977.html"
+    },
+    {
+     "n": "Middle East Eye (Houthis say they attacked Riyadh airport and pipeline)",
+     "u": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-and-saudi-oil-pipeline"
     }
    ],
    "stories": [
@@ -20233,7 +20321,7 @@
    "lon": 2.367,
    "extra": null,
    "start": "2026-12-01",
-   "last": "2026-12-02",
+   "last": "2026-12-04",
    "status": "recovering",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -20249,6 +20337,10 @@
     {
      "d": "2026-12-02",
      "t": "BRED confirms the cyberattack and a data leak, and says it suspended its website, the BRED Connect app and some transactions to prevent fraud. Its customer Q&A says fewer than 3% of customers are affected — identity data and, for some, IBANs — and that no financial impact or fraudulent operation has been identified so far. The bank says it has notified CNIL and that services are reopening progressively; no restoration date is given."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "BRED says the BRED Connect app and the online client area are available again from Dec 3 and that access to the portal and app has returned, with the rest of its banking services coming back progressively. Card payments in shops and via Apple Pay and Google Pay worked throughout. The bank says no financial impact or fraudulent transaction linked to the incident has been identified so far, that it has notified the CNIL and filed a criminal complaint, and that it cannot comment on the origin of the attack while investigations continue. It advises customers to change their BRED password and any place they reused it."
     }
    ],
    "sources": [
@@ -20263,6 +20355,14 @@
     {
      "n": "ToutSurMesFinances (online accounts inaccessible after data leak)",
      "u": "https://www.toutsurmesfinances.com/actualites/a/bred-banque-populaire-les-comptes-en-ligne-inaccessibles-apres-une-fuite-de-donnees"
+    },
+    {
+     "n": "BRED (official incident Q&A)",
+     "u": "https://www.bred.fr/securite/questions-reponses"
+    },
+    {
+     "n": "Imaz Press (banking services available again)",
+     "u": "https://imazpress.com/toute-l-actu/cyberattaque-banque-bred-2"
     }
    ],
    "id": "bred-banque-populaire-breach"
@@ -21103,7 +21203,7 @@
    "lat": -33.7368,
    "lon": 150.95,
    "start": "2026-12-04",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "status": "investigating",
    "cause": "malicious",
    "confidence": "confirmed",
@@ -21114,6 +21214,10 @@
     {
      "d": "2026-12-04",
      "t": "Woolworths Group issues a media release saying it is investigating a cyber security incident in which an unauthorised third party accessed a customer database of about 14 million Australian member and customer records. Exposed fields are given as first name and surname, date of birth, address, email address, phone number and Everyday Rewards card number; the company says passwords, bank account details and payment card data were not affected. Access to the Everyday Rewards app and website is restricted and the database contained and taken offline as a precaution. CEO Amanda Bardwell apologises. Woolworths says the number of affected members and customers is still being assessed, has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner, and has not said how the attackers got in."
+    },
+    {
+     "d": "2026-12-05",
+     "t": "Woolworths warns customers to brace for scams, with chief executive Amanda Bardwell saying the primary risk is targeted phishing emails, texts and scam calls impersonating Woolworths or Everyday Rewards. The company says it has not received a ransom demand and is still working out how many customers were affected, that the compromised database has been contained and will stay offline until the investigation ends, and that access to the Everyday Rewards app and website is restricted as a precaution while points balances are protected. Customers can still shop in stores and online and scan their cards. Woolworths says New Zealand customers were not affected and that passports and driver's licences were not among the data taken."
     }
    ],
    "sources": [
@@ -21136,6 +21240,14 @@
     {
      "n": "ABC News live blog (CEO apology, rewards access limited)",
      "u": "https://www.abc.net.au/news/2026-12-04/asx-markets-business-live-news/107460098"
+    },
+    {
+     "n": "ABC News (Australia) - scam warning",
+     "u": "https://abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300"
+    },
+    {
+     "n": "SBS News (scam warning after hack)",
+     "u": "https://www.sbs.com.au/news/article/woolworths-my-rewards-hack-scam/xk1258mn4"
     }
    ],
    "topics": [],
@@ -21409,6 +21521,150 @@
      10.4875,
      "Nördlingen practices"
     ]
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "unknown",
+   "vector_detail": null,
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": null,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": null,
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "ers-texas-portal-cyber",
+   "title": "Texas state pension agency pulls member portal offline after cyber incident",
+   "org": "Employees Retirement System of Texas",
+   "type": "outage",
+   "gov": true,
+   "sector": "Government",
+   "ci": "Government",
+   "region": "North America",
+   "countries": [
+    "US"
+   ],
+   "place": "Austin, Texas, US",
+   "lat": 30.276,
+   "lon": -97.739,
+   "start": "2026-12-02",
+   "last": "2026-12-04",
+   "status": "ongoing",
+   "cause": "unknown",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The Employees Retirement System of Texas, which administers retirement benefits for state employees, suspended its ERS OnLine member portal after what it describes as a cyber incident. The agency says pension payments and benefits have not been interrupted and that member data was not accessed, but it has not said what caused the incident or when the portal will return. It is the second Texas state agency to confirm a cyber incident the same week, alongside the environmental regulator TCEQ.",
+   "impact": "Members cannot use the ERS OnLine portal and are directed to telephone the agency instead; no estimate has been given for when access will be restored. Texas Cyber Command declined to comment on the ERS incident while it investigates the separate TCEQ outage.",
+   "timeline": [
+    {
+     "d": "2026-12-02",
+     "t": "The Texas Tribune reports cyber incidents disrupting operations at two Texas agencies: the Employees Retirement System of Texas, which has taken its ERS OnLine member portal offline, and the Texas Commission on Environmental Quality (tracked separately). Officials release few details."
+    },
+    {
+     "d": "2026-12-04",
+     "t": "ERS says pension payments and benefits have not been interrupted and that member data was not accessed. The portal remains unavailable with no estimate for its return and members are told to call the agency. Officials have not said what caused the incident; Texas Cyber Command says it is still investigating the TCEQ incident and declines to comment on the ERS one."
+    }
+   ],
+   "sources": [
+    {
+     "n": "The Texas Tribune (cyber incident disrupts 2 Texas agencies)",
+     "u": "https://www.texastribune.org/2026/12/02/texas-tceq-technology-outage-cybersecurity/"
+    },
+    {
+     "n": "Texas Tribune via Yahoo News (agencies confirm cyber incidents, few details)",
+     "u": "https://www.yahoo.com/news/us/articles/texas-environmental-agency-provides-few-232447232.html"
+    }
+   ]
+  },
+  {
+   "affected": null,
+   "affected_unit": null,
+   "affected_q": null,
+   "actor": null,
+   "actor_conf": "unknown",
+   "vector": "vulnerability",
+   "vector_detail": "Verivox says the attackers exploited a weakness in an interface on its website for initial access and that the weakness has since been closed. It has not named the flaw and no CVE has been published for it.",
+   "restored": null,
+   "duration_h": null,
+   "duration_q": null,
+   "ransom_demanded": false,
+   "ransom_paid": null,
+   "ransom_note": null,
+   "cost_usd": null,
+   "cost_note": null,
+   "legal": "Verivox notified the German data protection authority and filed a criminal complaint against unknown persons with the Heidelberg public prosecutor's office.",
+   "topics": [],
+   "cves": [],
+   "hospital": false,
+   "ai": null,
+   "ai_detail": null,
+   "ai_conf": null,
+   "id": "verivox-data-breach",
+   "title": "Verivox says attackers stole customer names, addresses and some bank details",
+   "org": "Verivox GmbH",
+   "type": "breach",
+   "gov": false,
+   "sector": "Price comparison portal",
+   "ci": null,
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
+   "place": "Heidelberg, Germany",
+   "lat": 49.4093,
+   "lon": 8.6947,
+   "start": "2026-10-29",
+   "last": "2026-12-03",
+   "status": "investigating",
+   "cause": "malicious",
+   "confidence": "confirmed",
+   "severity": 2,
+   "summary": "The German price-comparison portal Verivox says attackers exploited a weakness in an interface on its website and copied customer data between the evening of Oct 29 and the early hours of Oct 31, 2026. The company confirms that names, addresses, email addresses and telephone numbers were taken and that in some cases bank details including IBANs were also affected. It says account login credentials were not involved, that this was not a ransomware attack and that it has received no ransom demand.",
+   "impact": "Verivox has not said how many customers are affected, describing the scope only as limited. It warns that the stolen details could make phishing messages more convincing and advises customers to check bank statements. The company says it has seen no sign so far that the data has been misused.",
+   "timeline": [
+    {
+     "d": "2026-10-29",
+     "t": "Verivox later dates the start of the intrusion to the evening of Oct 29; attackers continue to access data until the early morning of Oct 31."
+    },
+    {
+     "d": "2026-10-30",
+     "t": "Verivox's security systems flag irregularities. The company takes the affected systems offline, closes the weakness in the website interface and brings in external IT forensic specialists."
+    },
+    {
+     "d": "2026-12-03",
+     "t": "Verivox confirms publicly that names, addresses, email addresses and phone numbers were stolen and that bank details including IBANs were affected in some cases, while account credentials were not. It says the attack was not ransomware and that no ransom was demanded, that it has notified the data protection authority and filed a criminal complaint against unknown persons with the Heidelberg public prosecutor's office, and that it has no evidence of misuse. It does not give a number of affected customers."
+    }
+   ],
+   "sources": [
+    {
+     "n": "heise online (attackers also took bank details)",
+     "u": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html"
+    },
+    {
+     "n": "heise online (English)",
+     "u": "https://www.heise.de/en/news/Verivox-cyberattack-Attackers-also-steal-bank-account-details-11549953.html"
+    },
+    {
+     "n": "GameStar (Verivox confirms IBANs among stolen data)",
+     "u": "https://www.gamestar.de/artikel/verivox-datenleck-cyberangriff-iban-namen-adressen-entwendet,3464536.html"
+    },
+    {
+     "n": "Finanztip (what affected customers can do)",
+     "u": "https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/"
+    }
    ]
   }
  ],
