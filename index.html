@@ -429,6 +429,38 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
 @media(max-width:640px){.dsAxis span.mn{display:none}}
 @media(max-width:1100px){.trGrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.trTiles{grid-template-columns:repeat(2,minmax(0,1fr))}.vcols{grid-template-columns:minmax(0,1fr)}.hrow,.dsx,.dsAxis{grid-template-columns:minmax(0,100px) minmax(0,1fr) 92px}.hrow{grid-template-columns:minmax(0,110px) minmax(0,1fr) 34px}.stGrid{grid-template-columns:minmax(0,1fr)}.focus{max-height:none}}
+/* Live signals (automated feeds) */
+.sigBar .inner{display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap;padding-block:0 12px;font-size:13px;color:var(--steel)}
+.sigBar .inner>b{font:700 10.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line2);padding:4px 7px;border-radius:2px;white-space:nowrap}
+.sigBar .inner>span{min-width:0}
+.sigBar .inner strong{font:700 13px var(--mono);color:var(--tx)}
+.sigBar .chip{min-height:28px;font-size:11px}
+.sigBar .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ok);margin-right:6px;vertical-align:1px}
+.sigBar.warn .dot{background:var(--attack)}
+.sigGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sigCol{border:1px solid var(--line);background:var(--panel2);border-radius:3px;min-width:0}
+.sigCol>h3{margin:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-bottom:1px solid var(--line);font:700 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.sigCol>h3 b{font:700 13px var(--mono);color:var(--tx)}
+.sigCol>div{max-height:290px;overflow:auto;padding:4px 0}
+.sigRow{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:9px 11px;color:var(--tx);font:inherit;text-decoration:none}
+.sigCol>div>:last-child{border-bottom:0}
+a.sigRow:hover,a.sigRow:focus-visible{background:var(--raise)}
+.sigRow .hd{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.sigRow .pv{font:700 11px var(--mono);letter-spacing:.04em;color:var(--steel)}
+.sigRow .sv{font:700 9.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid currentColor;border-radius:2px;padding:3px 5px}
+.sigRow .tt{display:block;margin-top:4px;font-size:12.5px;line-height:1.45;color:var(--mut)}
+.sigRow .mt{display:block;margin-top:4px;font:10.5px var(--mono);color:var(--dim)}
+.sigWh{margin:16px 0 8px;font:700 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.sigWire{border:1px solid var(--line);background:var(--panel2);border-radius:3px;max-height:320px;overflow:auto}
+.sigWire a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:9px 11px;border-bottom:1px solid var(--line);color:var(--tx);text-decoration:none;font-size:13px;line-height:1.45}
+.sigWire a:last-child{border-bottom:0}
+.sigWire a:hover,.sigWire a:focus-visible{background:var(--raise)}
+.sigWire .ws{font:10.5px var(--mono);color:var(--accent2);white-space:nowrap}
+.sigWire .wt{font:10.5px var(--mono);color:var(--dim);white-space:nowrap}
+.sigNote{margin:12px 0 0;font-size:12px;color:var(--dim)}
+.sigNote code{font:11px var(--mono);color:var(--mut)}
+@media(max-width:900px){.sigGrid{grid-template-columns:minmax(0,1fr)}.sigCol>div{max-height:230px}.sigWire a{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 <div class="brandbar gut"><div class="inner"><a href="https://fortryx.io" target="_blank" rel="noopener"><img src="fortryx-logo.png" alt="Fortryx" width="520" height="106"></a><span>Threat Atlas · fortryx.io</span></div></div>
 <div class="band gut"><div class="inner"><span class="cls"><b>■</b> Open-source intelligence<span class="x"> · Public sources only</span></span><span class="clk"><span>Local <b id="clkL">--:--</b></span><span>UTC <b id="clkU">--:--:--</b></span><span id="clkD">—</span></span></div></div>
@@ -438,6 +470,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
 </div></header>
 <div class="sitrep gut"><div class="inner"><span class="lbl">Sitrep</span><p id="finding">Loading incidents…</p></div></div>
 <div class="notice gut"><div class="inner"><b>Notice</b><span>Compiled from public reporting; details can change as stories develop. Being listed doesn't mean an organization was at fault, and named attackers reflect what the cited sources report. <button class="linkbtn" id="toLegal">Disclaimer and corrections</button> · <button class="linkbtn" id="toMeth">Methodology and sourcing</button></span></div></div>
+<div class="sigBar gut" id="sigBar" hidden><div class="inner"><b>Live signals</b><span id="sigBarTxt"></span><button class="chip" id="toSignals">Open live signals</button></div></div>
 <div class="fresh gut" id="freshBar" hidden><div class="inner"><b>Since last visit</b><span id="freshTxt"></span><button class="chip" id="freshShow" aria-pressed="false">Show only these</button><button class="chip" id="freshSeen">Mark all as seen</button></div></div>
 <main class="wrap gut"><div class="inner">
   <section class="kpis" id="kpis" aria-label="Counters"></section>
@@ -478,6 +511,18 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
       <div class="list" id="list"></div>
       <div class="detail" id="detail" hidden></div>
     </aside>
+  </section>
+  <section class="panel sec" id="signals" hidden>
+    <div class="ph"><span class="code">Auto</span><h2>Live signals</h2><span class="pm" id="sigMeta"></span></div>
+    <div class="body"><div class="sechead"><p>Machine-readable feeds, checked automatically every 20 minutes between the three researched updates: status pages at major cloud, platform and security providers, FAA ground stops and delays, new entries in CISA's exploited-vulnerability catalog, and headlines from national CERTs and security outlets. <b>These are raw signals, not verified incidents.</b> Nothing here is on the map, counted in the figures above, or checked against the sourcing rules. Anything that holds up is researched, sourced and added as an incident at the next scheduled update.</p></div>
+      <div class="sigGrid">
+        <div class="sigCol"><h3>Provider status <b id="sigNs">0</b></h3><div id="sigStatus"></div></div>
+        <div class="sigCol"><h3>Air traffic (US) <b id="sigNa">0</b></h3><div id="sigAir"></div></div>
+        <div class="sigCol"><h3>New exploited flaws <b id="sigNk">0</b></h3><div id="sigKev"></div></div>
+      </div>
+      <h3 class="sigWh">Incoming wire</h3>
+      <div class="sigWire" id="sigWire"></div>
+      <p class="sigNote" id="sigNote"></p></div>
   </section>
   <section class="panel sec" id="stories">
     <div class="ph"><span class="code">Story</span><h2>Linked stories</h2><span class="pm" id="stSub"></span></div>
@@ -529,7 +574,7 @@ code{font:500 12.5px var(--mono);color:var(--steel)}
     <div><h3>What's tracked</h3><p>Cyberattacks and ransomware that knock systems offline, confirmed data breaches, technical outages at major platforms, airline and air-traffic disruptions, and any government agency whose systems become inaccessible or compromised.</p><p>Drones (lime, four-rotor marker, and the Drones layer): one running entry per war where drones are used at scale, with its timeline and the main strike sites; separate pins for drone strikes that knock out power, water, transport, telecoms or hospitals; and drone sightings that close or delay airports or are reported by officials over military bases, power plants, ports or other critical sites. Single strikes on the front line and sightings that disrupt nothing are left out.</p><p>Also followed as topics: government internet shutdowns, GPS jamming and spoofing, undersea cable cuts and satellite outages, card and payment network outages, 911 and emergency-alert failures, rail and transit signalling, mass exploitation of a single software flaw, and waves of DDoS takedowns by hacktivist groups.</p></div>
     <div><h3>Sourcing</h3><p>Each entry links to its sources: official statements first, including national CERTs (CISA, NCSC, CERT-In, CERT.br and CTIR Gov, CERT-MX, South Africa's Cybersecurity Hub, ngCERT, NAM-CSIRT, the UAE Cyber Security Council, Saudi Arabia's NCA), then vendor status pages, FAA and EUROCONTROL notices, and established outlets and major local papers. Internet shutdowns are checked against NetBlocks, Cloudflare Radar and IODA measurements. Entries marked "reported" rest on a single outlet or unnamed sources and are upgraded once confirmed.</p><p>Linked stories group incidents only when the sources tie them together (the same campaign, attacker, flaw, vendor breach or war, or a run that reporting itself calls a wave). Vendor links name a supplier only when a source does, and say what part it played; they are not findings of fault.</p><p>Affected counts, attribution, entry method, downtime, ransom, cost and legal fields are filled only when a source states them; blank means not disclosed. Totals add up known counts only, and the same person can appear in more than one breach.</p></div>
     <div><h3>Confidence and severity</h3><p>Confidence: three bars means confirmed by the organization or officials, two means reported by a single outlet or unnamed sources, one means claimed only by the attackers.</p><p>Severity: one bar is local, two is a major organization or region, three is national, global or millions of people. Critical-infrastructure tags follow the US CISA sector list, applied worldwide.</p></div>
-    <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p><p>"New" and "Updated" badges compare the data with what this browser showed on your last visit. That record stays in your browser and isn't sent anywhere.</p></div>
+    <div><h3>Updates</h3><p>Each row in the log shows its confidence and how many sources are listed, so thinly sourced entries are easy to spot. Researched three times a day, at about 7 a.m., 2 p.m. and 9 p.m. US Eastern time. Between those updates, the Live signals panel pulls automated feeds every 20 minutes: provider status pages, FAA ground stops and delays, CISA's exploited-vulnerability catalog and CERT and security-outlet headlines. Those are raw signals, not verified incidents, and are kept out of the map and every count on this page until they have been researched and sourced. New and changed incidents and newly exploited flaws are pushed straight to any open copy of this page with a pop-up note, so there's no need to reload. "Disrupting" means services are still down; "Recovering" means coming back; "Investigating" means systems run but the scope is still open. "No recent reports" means nothing new has been reported for 14 days; the entry shows the last status the sources gave.</p><p>Countries are taken from each incident's location and other affected sites; global incidents have none.</p><p>"New" and "Updated" badges compare the data with what this browser showed on your last visit. That record stays in your browser and isn't sent anywhere.</p></div>
     <div><h3>Using this data</h3><p>The atlas data (incident summaries, timelines, fields and the downloads) is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener license">Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)</a>. You can share and adapt it for free, including in news reporting, research, teaching and internal security work, as long as you credit "Fortryx Threat Atlas" with a link to fortryx.io and don't use it commercially.</p><p>Commercial use, such as putting it in a product, feed or service you sell, needs permission first: get in touch through <a href="https://fortryx.io" target="_blank" rel="noopener">fortryx.io</a>. The licence covers Fortryx's own work only. Linked articles belong to their publishers, and the Fortryx name and logo aren't licensed.</p></div>
     </div>
   </section>
@@ -1124,9 +1169,10 @@ $("vQ").addEventListener("keydown",e=>{if(e.key!=="Enter")return;e.preventDefaul
 function refresh(){save();drawControls();drawKpis();drawHeader();drawList();drawCI();drawFocus();drawFresh()}
 
 document.addEventListener("click",ev=>{
-  const t=ev.target.closest("#toLegal,#toLegal2,#toMeth,#corrOpen,#corrCopy,[data-layer],[data-cvr],[data-vend],#cvRw,#cvCrit,#cvMore,[data-topic],[data-t],[data-s],#govBtn,#ciBtn,#ciClear,[data-k],[data-sec],[data-cr],[data-g],[data-more],#arcCi,.item,[data-id],#back");if(!t)return;
+  const t=ev.target.closest("#toLegal,#toLegal2,#toMeth,#corrOpen,#corrCopy,#toSignals,[data-layer],[data-cvr],[data-vend],#cvRw,#cvCrit,#cvMore,[data-topic],[data-t],[data-s],#govBtn,#ciBtn,#ciClear,[data-k],[data-sec],[data-cr],[data-g],[data-more],#arcCi,.item,[data-id],#back");if(!t)return;
   if(t.id==="toLegal"||t.id==="toLegal2"){$("legal").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.id==="toMeth"){$("method").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
+  if(t.id==="toSignals"){$("signals").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});return}
   if(t.id==="corrOpen"){const b=$("corrBody"),o=b.hidden;b.hidden=!o;t.setAttribute("aria-expanded",String(o));t.lastElementChild.textContent=o?"−":"+";return}
   if(t.id==="corrCopy"){const ta=$("corrText"),done=m=>{$("corrOk").textContent=m};try{navigator.clipboard.writeText(ta.value).then(()=>done("Copied. Paste it into your message to Fortryx."),()=>{ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")})}catch(e){ta.focus();ta.select();done("Press Ctrl+C or Cmd+C to copy the selected text.")}return}
   if(t.dataset.layer){unfocus();S.layer=t.dataset.layer;S.sel=null;if(location.hash)history.pushState("",document.title,location.pathname+location.search);drawDetail();refresh();return}
@@ -1172,6 +1218,73 @@ $("ftog").onclick=()=>{const o=$("side").classList.toggle("fo");$("ftog").setAtt
 addEventListener("hashchange",route);
 const clk=()=>{const n=new Date(),z=v=>String(v).padStart(2,"0");$("clkU").textContent=`${z(n.getUTCHours())}:${z(n.getUTCMinutes())}:${z(n.getUTCSeconds())}`;$("clkL").textContent=`${z(n.getHours())}:${z(n.getMinutes())}`;$("clkD").textContent=`${n.getUTCFullYear()}-${z(n.getUTCMonth()+1)}-${z(n.getUTCDate())}`};clk();setInterval(clk,1000);
 let lastW=0;const ro=new ResizeObserver(()=>{const w=$("fig").clientWidth;if(world&&Math.abs(w-lastW)>2){lastW=w;drawMap();mark()}drawBars()});
+
+
+/* ---- Live signals: automated feeds, read from auto/*.json ---------------- */
+const SIG_HOME="https://atlas.fortryx.io/";
+let SIG=null,SIGW=null;
+async function sigGet(p){
+  const urls=[p];if(location.origin!==SIG_HOME.slice(0,-1))urls.push(SIG_HOME+p);
+  for(const u of urls){try{const r=await fetch(u,{cache:"no-store"});if(r.ok){const d=await r.json();if(d&&d.generated)return d}}catch(e){}}
+  return null}
+const sigAgo=s=>{const d=new Date(s);if(isNaN(d))return "";const m=Math.round((Date.now()-d)/6e4);
+  return m<2?"just now":m<60?m+" min ago":m<1440?Math.round(m/60)+"h ago":Math.round(m/1440)+"d ago"};
+const SIG_SEV={critical:["Critical","var(--attack)"],major:["Major","var(--attack)"],high:["Major","var(--attack)"],
+  medium:["Minor","var(--breach)"],minor:["Minor","var(--breach)"],low:["Minor","var(--breach)"],
+  maintenance:["Maint","var(--dim)"],notice:["Notice","var(--outage)"],none:["Notice","var(--dim)"]};
+function sigRow(href,top,title,meta){
+  return `<a class="sigRow" href="${esc(href)}" target="_blank" rel="noopener">${top}${title?`<span class="tt">${title}</span>`:""}${meta?`<span class="mt">${esc(meta)}</span>`:""}</a>`}
+function drawSignals(){
+  const bar=$("sigBar"),sec=$("signals");if(!bar||!sec)return;
+  if(!SIG){bar.hidden=true;sec.hidden=true;return}
+  const st=SIG.status||[],av=SIG.aviation||[],kv=(SIG.kev&&SIG.kev.added)||[],wr=(SIGW&&SIGW.items)||[];
+  sec.hidden=false;
+  $("sigNs").textContent=st.length;$("sigNa").textContent=av.length;$("sigNk").textContent=kv.length;
+  $("sigMeta").textContent=`Checked ${sigAgo(SIG.generated)} · automated, unverified`;
+
+  $("sigStatus").innerHTML=st.length?st.map(r=>{
+    const[lb,c]=SIG_SEV[(r.sev||"minor").toLowerCase()]||SIG_SEV.minor;
+    const when=r.updated||r.since;
+    return sigRow(r.url,`<span class="hd"><span class="pv">${esc(r.provider)}</span><span class="sv" style="color:${c}">${lb}</span></span>`,
+      esc(r.title||"")+(r.affected&&r.affected.length?` <span style="color:var(--dim)">· ${esc(r.affected.join(", "))}</span>`:""),
+      [r.state,when?sigAgo(when):""].filter(Boolean).join(" · "))}).join("")
+    :`<p class="empty" style="padding:12px">No provider reporting a disruption.</p>`;
+
+  $("sigAir").innerHTML=av.length?av.map(r=>sigRow("https://nasstatus.faa.gov/",
+      `<span class="hd"><span class="pv">${esc(r.airport)}</span><span class="sv" style="color:${r.kind==="Ground stop"||r.kind==="Closure"?"var(--attack)":"var(--breach)"}">${esc(r.kind)}</span></span>`,
+      esc(r.reason||""),[r.delay?"avg "+r.delay:"",r.until?"until "+r.until:""].filter(Boolean).join(" · "))).join("")
+    :`<p class="empty" style="padding:12px">No ground stops, closures or programme delays.</p>`;
+
+  $("sigKev").innerHTML=kv.length?kv.map(r=>sigRow("https://nvd.nist.gov/vuln/detail/"+encodeURIComponent(r.id),
+      `<span class="hd"><span class="pv">${esc(r.id)}</span>${r.ransomware?`<span class="sv" style="color:var(--attack)">Ransomware</span>`:""}</span>`,
+      esc([r.vendor,r.product].filter(Boolean).join(" ")+(r.name?" — "+r.name:"")),
+      ["added "+r.added,r.due?"US agencies by "+r.due:""].filter(Boolean).join(" · "))).join("")
+    :`<p class="empty" style="padding:12px">Nothing new in the last ${esc(String((SIG.kev&&SIG.kev.window_days)||14))} days.</p>`;
+
+  $("sigWire").innerHTML=wr.length?wr.map(w=>`<a href="${esc(w.u)}" target="_blank" rel="noopener"><span>${esc(w.t)}</span><span class="wt">${esc(w.s)}${w.d?" · "+sigAgo(w.d):""}</span></a>`).join("")
+    :`<p class="empty" style="padding:12px">No headlines pulled yet.</p>`;
+
+  const bad=st.filter(r=>["critical","major","high"].includes((r.sev||"").toLowerCase())).length
+           +av.filter(r=>r.kind==="Ground stop"||r.kind==="Closure").length;
+  $("sigNote").textContent=`Feeds reached: ${SIG.checked-SIG.failed} of ${SIG.checked}.`
+    +(SIG.failed?` ${SIG.failed} unavailable this run.`:"")
+    +" Provider status, FAA, CISA KEV and feed headlines are the publishers' own; follow a row for the original notice.";
+
+  const parts=[];
+  if(st.length)parts.push(`<strong>${st.length}</strong> provider${st.length>1?"s":""} reporting trouble`);
+  if(av.length)parts.push(`<strong>${av.length}</strong> US airport${av.length>1?"s":""} delayed or stopped`);
+  if(kv.length)parts.push(`<strong>${kv.length}</strong> new exploited flaw${kv.length>1?"s":""}`);
+  bar.hidden=false;bar.classList.toggle("warn",bad>0);
+  $("sigBarTxt").innerHTML=`<span class="dot"></span>${parts.length?parts.join(" · "):"Nothing flagged on the automated feeds"} · checked ${esc(sigAgo(SIG.generated))}`;
+}
+async function loadSignals(){
+  const[s,w]=await Promise.all([sigGet("auto/signals.json"),sigGet("auto/wire.json")]);
+  if(s)SIG=s;if(w)SIGW=w;drawSignals()}
+setInterval(()=>{if(!document.hidden)loadSignals()},5*6e4);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&SIG&&(Date.now()-new Date(SIG.generated))>5*6e4)loadSignals()});
+/* Deliberately not chained to the incident boot: the signals panel must
+   still work if incidents.json or the map library fails to load. */
+loadSignals();
 
 Promise.all([fetch("incidents.json",{cache:"no-store"}).then(r=>r.json()),fetch("world-110m.json").then(r=>r.json()),fetch("archive.json").then(r=>r.ok?r.json():{incidents:[]}).catch(()=>({incidents:[]}))]).then(([inc,w,arc])=>{
   META=inc;STORIES=(inc.stories&&typeof inc.stories==="object")?inc.stories:{};const seen=new Set();DATA=[...(inc.incidents||[]),...(arc.incidents||[]).map(i=>({...i,archived:true}))].filter(i=>TYPES[i.type]&&i.start&&!seen.has(i.id)&&seen.add(i.id));world=w;

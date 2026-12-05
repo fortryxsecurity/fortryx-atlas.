@@ -1,0 +1,64 @@
+name: Live signals
+
+# Pulls automated feeds (vendor status pages, FAA delays, CISA KEV, a news
+# wire) into auto/*.json every 20 minutes. Free on GitHub Actions for public
+# repositories and uses no Claude usage. It never touches incidents.json,
+# archive.json or cves.json - those belong to the scheduled Claude refresh.
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-signals
+  cancel-in-progress: false
+
+jobs:
+  signals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch feeds
+        run: python3 ops/live_signals.py --out auto --max-age-min 60
+
+      - name: Commit and push if anything changed
+        run: |
+          set -euo pipefail
+          git config user.name  "Fortryx Atlas signals"
+          git config user.email "signals@users.noreply.github.com"
+          if git diff --quiet -- auto; then
+            echo "no change"
+            exit 0
+          fi
+          git add auto
+          SUM=$(python3 -c "
+          import json
+          d=json.load(open('auto/signals.json'))
+          c=d['counts']
+          print('%s status, %s aviation, %s new KEV (%s/%s feeds)' % (
+              c['status'], c['aviation'], c['kev_new'],
+              d['checked']-d['failed'], d['checked']))
+          ")
+          git commit -m "signals: $SUM"
+          # The Claude refresh pushes to main too, so rebase before pushing.
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "pushed"
+              exit 0
+            fi
+            echo "push rejected, rebasing (attempt $i)"
+            sleep $((i * 5))
+            git pull --rebase --autostash origin main
+          done
+          echo "could not push after 5 attempts" >&2
+          exit 1
